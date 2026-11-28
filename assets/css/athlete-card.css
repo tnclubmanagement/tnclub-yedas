@@ -70,7 +70,7 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
 }
 
 .athlete-card-name {
@@ -121,7 +121,7 @@
   margin: 1.1rem 0 0;
   padding: 0.45rem 0.9rem;
   border-radius: 999px;
-  background: linear-gradient(120deg, #0071e3, #7c4cbf);
+  background: linear-gradient(120deg, var(--accent-secondary), #7c4cbf);
   color: #fff;
 }
 
@@ -213,7 +213,7 @@
 .athlete-index-nick {
   font-size: 0.82rem;
   font-weight: 600;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
 }
 
 .athlete-index-meta {
@@ -269,7 +269,7 @@
   border-radius: 999px;
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--accent-blue);
-  background: rgba(0, 113, 227, 0.09);
-  border: 1px solid rgba(0, 113, 227, 0.18);
+  color: var(--accent-secondary);
+  background: color-mix(in srgb, var(--accent-secondary) 9%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent-secondary) 18%, transparent);
 }

@@ -23,7 +23,7 @@
   font-size: 1.05rem;
   font-weight: 500;
   color: #ffffff !important;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   border-radius: 999px;
   padding: 0.65rem 1.75rem;
   text-decoration: none;
@@ -31,7 +31,7 @@
 }
 
 .landing-cta:hover {
-  background: var(--accent-blue-hover);
+  background: var(--accent-secondary-hover);
   transform: translateY(-1px);
   color: #ffffff !important;
 }
@@ -76,7 +76,7 @@ body:has(.home-landing) .post-container {
 .home-info-kicker,
 .landing-intro-kicker {
   margin: 0 0 1rem;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.16em;
@@ -93,7 +93,7 @@ body:has(.home-landing) .post-container {
 }
 
 .home-hero-clean h1 em {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-style: normal;
 }
 
@@ -111,7 +111,7 @@ body:has(.home-landing) .post-container {
   gap: 0.75rem;
   padding: 0.75rem 1.4rem;
   border-radius: 999px;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   color: #fff !important;
   font-size: 0.85rem;
   font-weight: 700;
@@ -120,7 +120,7 @@ body:has(.home-landing) .post-container {
 }
 
 .home-hero-button:hover {
-  background: var(--accent-blue-hover);
+  background: var(--accent-secondary-hover);
   color: #fff !important;
   text-decoration: none;
   transform: translateY(-2px);
@@ -153,7 +153,7 @@ body:has(.home-landing) .post-container {
   height: 88%;
   border-radius: 48% 18% 48% 22%;
   object-fit: cover;
-  box-shadow: 1.25rem 1.25rem 0 rgba(0, 113, 227, 0.12);
+  box-shadow: 1.25rem 1.25rem 0 color-mix(in srgb, var(--accent-secondary) 12%, transparent);
   transform: rotate(2deg);
 }
 
@@ -248,7 +248,7 @@ body:has(.home-landing) .post-container {
 .landing-intro-orbit {
   position: absolute;
   display: block;
-  border: 1px solid rgba(0, 113, 227, 0.4);
+  border: 1px solid color-mix(in srgb, var(--accent-secondary) 40%, transparent);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -265,7 +265,7 @@ body:has(.home-landing) .post-container {
   bottom: 0;
   width: 4rem;
   height: 4rem;
-  border-color: rgba(0, 113, 227, 0.25);
+  border-color: color-mix(in srgb, var(--accent-secondary) 25%, transparent);
 }
 
 .landing-intro-note {
@@ -334,12 +334,12 @@ body:has(.home-landing) .post-container {
 
 .featured-filter.is-active,
 .featured-filter:hover {
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   color: #fff;
 }
 
 .featured-filter.is-active:focus {
-  outline: 2px dotted var(--accent-blue);
+  outline: 2px dotted var(--accent-secondary);
   outline-offset: 2px;
 }
 
@@ -395,7 +395,7 @@ body:has(.home-landing) .post-container {
 }
 
 .featured-story-content time {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.68rem;
   font-weight: 700;
 }
@@ -432,7 +432,7 @@ body:has(.home-landing) .post-container {
 
 .featured-story-more {
   margin-top: auto;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.75rem;
   font-weight: 800;
   text-decoration: none;
@@ -605,7 +605,7 @@ body:has(.home-landing) .post-container {
 }
 
 .home-info-link:hover {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   text-decoration: none;
 }
 
@@ -631,7 +631,7 @@ body:has(.home-landing) .post-container {
   width: 0.45rem;
   height: 0.45rem;
   border-radius: 50%;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   content: "";
 }
 
@@ -660,13 +660,13 @@ body:has(.home-landing) .post-container {
 
 .home-section-dot:hover,
 .home-section-dot.is-active {
-  border-color: var(--accent-blue);
-  background: var(--accent-blue);
+  border-color: var(--accent-secondary);
+  background: var(--accent-secondary);
   transform: scale(1.35);
 }
 
 .home-section-dot:focus-visible {
-  outline: 2px solid var(--accent-blue);
+  outline: 2px solid var(--accent-secondary);
   outline-offset: 2px;
 }
 

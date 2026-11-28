@@ -24,8 +24,10 @@ window.__runTravelSpinner = function () {
     { label: tx('t_desert', 'Sa mạc'), tags: ['Sa mạc'] }
   ];
   var MAX_SLICES = 12;
-  // Bảng màu hệ Apple — sáng vừa phải để hợp cả light/dark mode
-  var PALETTE = ['#0071e3', '#34c759', '#ff9f0a', '#af52de', '#ff375f', '#5ac8fa', '#ffd60a', '#64d2ff'];
+  // Bảng màu hệ Apple — sáng vừa phải để hợp cả light/dark mode.
+  // Màu đầu lấy theo --accent-secondary của site (fallback hex nếu CSS chưa sẵn).
+  var accentSecondary = (getComputedStyle(document.documentElement).getPropertyValue('--accent-secondary') || '').trim() || '#ff7a8a';
+  var PALETTE = [accentSecondary, '#34c759', '#ff9f0a', '#af52de', '#ff375f', '#5ac8fa', '#ffd60a', '#64d2ff'];
   var DARK_TEXT = { '#ffd60a': 1, '#5ac8fa': 1, '#64d2ff': 1 };
 
   var countrySel = document.getElementById('ts-country');

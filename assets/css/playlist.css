@@ -78,8 +78,8 @@
 }
 
 .playlist-create-page input:focus {
-  border-color: var(--accent-blue);
-  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.12);
+  border-color: var(--accent-secondary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-secondary) 12%, transparent);
 }
 
 .playlist-create-page button {
@@ -88,7 +88,7 @@
   padding: 0.65rem 1.2rem;
   font-size: 0.95rem;
   font-weight: 500;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   color: #fff;
   cursor: pointer;
 }
@@ -118,11 +118,11 @@
   height: 150px;
   border-radius: 14px;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(0, 113, 227, 0.16), rgba(120, 90, 220, 0.18));
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-secondary) 16%, transparent), rgba(120, 90, 220, 0.18));
   display: grid;
   align-items: center;
   justify-items: center;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   align-self: center;
 }
 
@@ -221,9 +221,9 @@
 }
 
 .playlist-rename-btn:hover {
-  color: var(--accent-blue);
-  border-color: var(--accent-blue);
-  background: rgba(0, 113, 227, 0.08);
+  color: var(--accent-secondary);
+  border-color: var(--accent-secondary);
+  background: color-mix(in srgb, var(--accent-secondary) 8%, transparent);
 }
 
 .playlist-delete-btn:hover,
@@ -296,7 +296,7 @@
 }
 
 .playlist-item-info:hover .playlist-item-title {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
 }
 
 .playlist-item-tags {
@@ -349,7 +349,7 @@
 .playlist-empty-state svg {
   width: 56px;
   height: 56px;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   opacity: 0.65;
 }
 
@@ -472,7 +472,7 @@
   padding: 0.55rem 0.8rem;
   border: 0;
   border-radius: 8px;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   color: #fff;
   cursor: pointer;
 }

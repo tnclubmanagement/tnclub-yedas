@@ -90,7 +90,7 @@
   padding: 0 2rem;
   border: 0;
   border-radius: 999px;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   color: #fff;
   font-size: 1rem;
   font-weight: 700;
@@ -203,7 +203,7 @@
   height: 0;
   border-left: 14px solid transparent;
   border-right: 14px solid transparent;
-  border-top: 26px solid var(--accent-blue);
+  border-top: 26px solid var(--accent-secondary);
   filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.3));
   z-index: var(--z-layer-2);
   pointer-events: none;
@@ -287,7 +287,7 @@
 .ts-result-link {
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   text-decoration: none;
 }
 

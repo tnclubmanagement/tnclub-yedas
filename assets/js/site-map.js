@@ -746,12 +746,6 @@
         b.append(text, x);
         chipsRow.appendChild(b);
       });
-      if (chips.length || typeof shown === 'number') {
-        var status = document.createElement('span');
-        status.className = 'map-filter-status';
-        status.textContent = tx('showing', 'Đang hiện %1 điểm').replace('%1', shown);
-        chipsRow.appendChild(status);
-      }
       chipsRow.hidden = !chipsRow.childElementCount;
     }
     if (chipsRow) {

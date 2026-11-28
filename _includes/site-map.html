@@ -33,7 +33,10 @@
 <section class="athlete-map-section" aria-label="{{ s.map.aria_label }}">
   <div class="athlete-map-head">
     <div class="athlete-map-filters" id="athlete-map-filters">
-      <input class="athlete-map-search" id="athlete-map-search" type="search" placeholder="{{ s.map.search_placeholder }}" aria-label="{{ s.map.search_aria }}">
+      <div class="athlete-map-search-wrap">
+        <svg class="athlete-map-search-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input class="athlete-map-search" id="athlete-map-search" type="search" placeholder="{{ s.map.search_placeholder }}" aria-label="{{ s.map.search_aria }}">
+      </div>
       {% if has_places %}
       <div class="filter-drop" id="filter-drop-travel">
         <button class="home-tab" type="button" data-filter="Du lịch" aria-haspopup="dialog" aria-controls="map-country-dialog"><span class="filter-drop-label">{{ s.map.travel }}</span> <span class="drop-caret">▾</span></button>

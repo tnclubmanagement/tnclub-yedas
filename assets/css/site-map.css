@@ -8,7 +8,10 @@
 }
 .athlete-map-head, .athlete-map-filters { display: flex; align-items: center; flex-wrap: wrap; }
 .athlete-map-head { justify-content: space-between; gap: 0.6rem; }
-.athlete-map-filters { gap: 0.4rem; margin-bottom: 0.9rem; max-width: 100%; }
+.athlete-map-filters { gap: 0.4rem; margin-bottom: 0.9rem; width: 100%; min-width: 0; }
+/* Nhóm nút filter: wrap xuống dòng cùng nhau thay vì tách lẻ từng nút */
+.athlete-map-actions { display: flex; align-items: center; gap: 0.4rem; flex: none; margin-left: auto; }
+@media (max-width: 760px) { .athlete-map-actions { margin-left: 0; flex-wrap: wrap; } }
 .athlete-map-search-wrap {
   position: relative;
   flex: 0 1 320px;

@@ -322,7 +322,8 @@
         var heading = document.createElement('div');
         var label = document.createElement('span');
         var value = document.createElement('strong');
-        label.className = index === 0 ? 'fas fa-file-alt' : 'fas fa-map-marker-alt';
+        label.className = 'map-icon';
+        label.innerHTML = window.MapIcons ? window.MapIcons.svg(index === 0 ? 'file-text' : 'map-pin') : '';
         label.setAttribute('aria-hidden', 'true');
         value.textContent = score === null ? '—' : score + '/10';
         row.tabIndex = 0;
@@ -1017,7 +1018,7 @@
       section.classList.toggle('is-max', on);
       updateNavOffset();
       document.body.style.overflow = on || section.classList.contains('is-fullscreen') ? 'hidden' : '';
-      expandBtn.textContent = on ? '↙' : '↗';
+      expandBtn.innerHTML = window.MapIcons ? window.MapIcons.svg(on ? 'minimize-2' : 'maximize-2') : (on ? '↙' : '↗');
       expandBtn.title = on ? tx('collapse', 'Thu gọn bản đồ') : tx('expand', 'Expand — Mở rộng bản đồ');
       expandBtn.setAttribute('aria-label', expandBtn.title);
       expandBtn.setAttribute('aria-pressed', String(on));

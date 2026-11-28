@@ -21,8 +21,8 @@
   color-scheme: light;
   --ink: #1d1d1f;
   --muted: #6e6e73;
-  --accent-blue: #0071e3;
-  --accent-blue-hover: #0077ed;
+  --accent-secondary: #ff7a8a;
+  --accent-secondary-hover: #f2576c;
   --bg-light: #f5f5f7;
   --bg-white: #ffffff;
   /* Bề mặt "card" nổi trên nền trang: trùng nền ở theme sáng, nhưng nhạt hơn
@@ -50,14 +50,14 @@
 }
 
 /* Theme tối (dark mode): cùng tinh thần Apple - nền đen, bề mặt xám đậm,
-   chữ trắng ngà, accent xanh sáng hơn một chút cho đủ tương phản trên nền
+   chữ trắng ngà, accent sáng hơn một chút cho đủ tương phản trên nền
    tối. data-theme được đặt sớm bởi _includes/theme-init.html. */
 [data-theme="dark"] {
   color-scheme: dark;
   --ink: #f5f5f7;
   --muted: #98989d;
-  --accent-blue: #2997ff;
-  --accent-blue-hover: #4aa5ff;
+  --accent-secondary: #ff8f9d;
+  --accent-secondary-hover: #ffa6b1;
   --bg-light: #1c1c1e;
   --bg-white: #000000;
   --surface: #1c1c1e;
@@ -136,8 +136,8 @@ body {
 }
 
 .home-search input:focus {
-  border-color: var(--accent-blue);
-  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.12);
+  border-color: var(--accent-secondary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-secondary) 12%, transparent);
 }
 
 .posts-empty {
@@ -158,7 +158,7 @@ body {
   margin-bottom: 1rem;
   border-radius: 50%;
   background: var(--surface);
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   border: 1px solid var(--hairline);
   font-size: 2rem;
 }
@@ -202,7 +202,7 @@ body {
 .home-tab.is-active,
 .home-tab:hover {
   background: var(--surface);
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
@@ -260,7 +260,7 @@ body {
 .home-mode-btn.is-active,
 .home-mode-btn:hover {
   background: var(--surface);
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
@@ -369,7 +369,7 @@ body {
 }
 
 .portrait-kicker {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -403,7 +403,7 @@ body {
 }
 
 .portrait-tip-number {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.75rem;
   font-weight: 700;
 }
@@ -434,13 +434,13 @@ body {
 
 .portrait-checklist input {
   margin-right: 0.55rem;
-  accent-color: var(--accent-blue);
+  accent-color: var(--accent-secondary);
 }
 
 .portrait-closing {
   margin-top: 2rem;
   padding: 1rem 1.25rem;
-  border-left: 3px solid var(--accent-blue);
+  border-left: 3px solid var(--accent-secondary);
 }
 
 @media (max-width: 640px) {
@@ -464,7 +464,7 @@ body {
 
 .about-kicker {
   margin: 0 0 0.75rem;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -576,7 +576,7 @@ body {
 
 .contact-kicker {
   margin-bottom: 0.75rem;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -618,7 +618,7 @@ body {
   margin-bottom: 0.8rem;
   border-radius: 50%;
   color: #fff;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
 }
 
 .contact-option h3 {
@@ -637,7 +637,7 @@ body {
   max-width: 760px;
   margin: 0 auto;
   padding: 1.2rem 1.4rem;
-  border-left: 3px solid var(--accent-blue);
+  border-left: 3px solid var(--accent-secondary);
   background: var(--bg-light);
 }
 
@@ -678,7 +678,7 @@ body {
   margin-bottom: 0.9rem;
   border-radius: 50%;
   color: #fff;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   font-size: 1.15rem;
 }
 
@@ -690,9 +690,9 @@ body {
 .contact-card-mail {
   display: inline-block;
   padding: 0.55rem 1.2rem;
-  border: 1.5px solid var(--accent-blue);
+  border: 1.5px solid var(--accent-secondary);
   border-radius: 999px;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-weight: 600;
   font-size: 0.95rem;
   text-decoration: none;
@@ -701,7 +701,7 @@ body {
 
 .contact-card-mail:hover {
   color: #fff;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   text-decoration: none;
 }
 
@@ -944,7 +944,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.06em;
   color: #fff;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
 }
 
 .store-badge-soon {
@@ -996,7 +996,7 @@ body {
   font-weight: 600;
   text-align: center;
   text-decoration: none;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
 }
 
 .store-cta:hover {
@@ -1005,14 +1005,14 @@ body {
 }
 
 .store-cta-notify {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   background: transparent;
-  border: 1.5px solid var(--accent-blue);
+  border: 1.5px solid var(--accent-secondary);
 }
 
 .store-cta-notify:hover {
   color: #fff;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   opacity: 1;
 }
 
@@ -1068,7 +1068,7 @@ body {
 
 .store-cta-kicker {
   margin: 0 0 0.5rem;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -1120,7 +1120,7 @@ body {
 .policy-points span {
   padding: 0.45rem 0.7rem;
   border-radius: 999px;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   background: #e8f0fe;
   font-size: 0.8rem;
   font-weight: 600;
@@ -1309,7 +1309,7 @@ body {
 }
 
 .footer-extra-links a:hover {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
 }
 
 .footer-extra-dot {
@@ -1445,7 +1445,7 @@ body {
   background: rgba(30, 32, 38, 0.72);
 }
 
-.post-topic-photo { background: rgba(0, 113, 227, 0.9); }
+.post-topic-photo { background: color-mix(in srgb, var(--accent-secondary) 90%, transparent); }
 .post-topic-sport { background: rgba(30, 142, 62, 0.9); }
 .post-topic-travel { background: rgba(176, 96, 0, 0.9); }
 
@@ -1714,6 +1714,9 @@ footer .footer-compact-links {
   gap: 0.8rem;
 }
 
+/* Icon Lucide inline SVG (thay Font Awesome) — span bọc svg 1em theo font-size */
+.map-icon { display: inline-flex; align-items: center; }
+
 .footer-icon-link {
   display: inline-flex;
   align-items: center;
@@ -1728,8 +1731,8 @@ footer .footer-compact-links {
 }
 
 .footer-icon-link:hover {
-  color: var(--accent-blue);
-  background: rgba(0, 113, 227, 0.12);
+  color: var(--accent-secondary);
+  background: color-mix(in srgb, var(--accent-secondary) 12%, transparent);
   text-decoration: none;
 }
 
@@ -1748,7 +1751,7 @@ footer .copyright {
   border-radius: 999px;
   font-size: 0.7rem;
   font-weight: 600;
-  background: var(--accent-blue);
+  background: var(--accent-secondary);
   color: #ffffff;
 }
 
@@ -1947,7 +1950,7 @@ footer .copyright {
 }
 
 [data-theme="dark"] footer a:hover {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
 }
 
 /* Các thành phần văn bản do theme/markdown tô màu sáng sẵn */
@@ -2018,7 +2021,7 @@ footer .copyright {
   border: 1px solid var(--hairline);
   border-radius: 999px;
   background: var(--surface);
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
@@ -2026,8 +2029,8 @@ footer .copyright {
 }
 
 .series-badge-link:hover {
-  border-color: var(--accent-blue);
-  color: var(--accent-blue-hover);
+  border-color: var(--accent-secondary);
+  color: var(--accent-secondary-hover);
   text-decoration: none;
 }
 
@@ -2055,7 +2058,7 @@ footer .copyright {
 }
 
 .series-nav-title .fa {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   margin-right: 0.4rem;
 }
 
@@ -2157,7 +2160,7 @@ footer .copyright {
 }
 
 .series-nav-item a {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
 }
 
 .series-nav-item.is-current {
@@ -2179,7 +2182,7 @@ footer .copyright {
 }
 
 .series-nav-pager-link {
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
   min-width: 0;
 }
 
@@ -2195,7 +2198,7 @@ footer .copyright {
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: var(--accent-blue);
+  color: var(--accent-secondary);
 }
 
 /* --- Nút chuyển ngôn ngữ trên navbar --- */
@@ -2246,7 +2249,7 @@ footer .copyright {
 
 .lang-switcher .lang-link:focus-visible,
 .footer-icon-link:focus-visible {
-  outline: 2px solid var(--accent-blue);
+  outline: 2px solid var(--accent-secondary);
   outline-offset: 3px;
 }
 

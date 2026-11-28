@@ -24,8 +24,8 @@ test('leaves fly only from the windy threshold', () => {
 });
 
 test('badge icon follows day and night', () => {
-  assert.equal(W.badgeIcon({ kind: 'clear', day: true }), 'fa-sun');
-  assert.equal(W.badgeIcon({ kind: 'clear', day: false }), 'fa-moon');
-  assert.equal(W.badgeIcon({ kind: 'rain', day: false }), 'fa-cloud-showers-heavy');
+  assert.equal(W.badgeIcon({ kind: 'clear', day: true }), 'sun');
+  assert.equal(W.badgeIcon({ kind: 'clear', day: false }), 'moon');
+  assert.equal(W.badgeIcon({ kind: 'rain', day: false }), 'cloud-rain');
   assert.equal(W.badgeIcon({ kind: '' }), '');
 });

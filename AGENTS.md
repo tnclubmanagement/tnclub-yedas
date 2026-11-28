@@ -112,12 +112,13 @@ mục dưới đây trước khi coi là "xong" (trừ khi người dùng nói r
   test bằng `node --test _tests/map_weather_test.js`.
 - Thời tiết quickview (chỉ địa điểm): Open-Meteo `current` (kèm `is_day`),
   cache `yedas-map-weather-v3` 6 giờ dạng `{text, kind, wind, day}`. `kind`
-  (clear/partly/cloudy/fog/drizzle/rain/snow/storm) chọn icon Font Awesome
-  trong nhãn và hiệu ứng CSS `.athlete-qv-wx-fx[data-wx]` trên ảnh (mưa,
+  (clear/partly/cloudy/fog/drizzle/rain/snow/storm) chọn icon Lucide inline
+  (`assets/js/map-icons.js`, `MapIcons.svg(name)`) trong nhãn và hiệu ứng CSS
+  `.athlete-qv-wx-fx[data-wx]` trên ảnh (mưa,
   tuyết, vệt nắng, sương qua pseudo-element) cùng hình minh hoạ `.wx-part`
   do `WX_PARTS` trong JS tạo: mặt trời (đêm đổi mặt trăng), mây trôi, mây đen
-  khi mưa, sét; gió ≥ `WX_WINDY` (20 km/h) thêm lá bay (`fa-leaf`). Mặt trời
-  và mây vẽ bằng CSS (người dùng chê icon mây Font Awesome xấu; mặt trời phải
+  khi mưa, sét; gió ≥ `WX_WINDY` (20 km/h) thêm lá bay (icon `leaf`). Mặt trời
+  và mây vẽ bằng CSS (người dùng chê icon mây vẽ sẵn xấu; mặt trời phải
   vàng tươi), mây chỉ trôi chậm một đoạn ngắn, không vụt ngang cả ảnh. Chạy 1
   lần khi mở, không loop; tắt khi `prefers-reduced-motion`. Giữ hình tránh
   nhãn (trái trên) và nút đóng (phải trên). Đổi cấu trúc cache thì tăng `-vN`.

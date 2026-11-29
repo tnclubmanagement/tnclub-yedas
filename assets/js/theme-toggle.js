@@ -1,5 +1,5 @@
 /* Nút chuyển Sáng/Tối trên navbar.
-   Lưu lựa chọn vào localStorage ('yedas-theme') và đặt lại data-theme trên
+   Lưu lựa chọn qua SiteStorage ('theme' → 'yedas-theme') và đặt lại data-theme trên
    <html>. Việc áp theme lúc tải trang nằm trong _includes/theme-init.html
    (chạy sớm trong <head> để tránh flash). */
 (function () {
@@ -10,6 +10,6 @@
       ? 'dark' : 'light';
     var next = current === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
-    try { localStorage.setItem('yedas-theme', next); } catch (e) {}
+    SiteStorage.set('theme', next);
   });
 })();

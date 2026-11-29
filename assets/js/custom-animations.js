@@ -226,7 +226,7 @@
         search.value = params.get("q") || "";
         setTag(validCategory ? category : "");
         var savedMode;
-        try { savedMode = localStorage.getItem("yedas-home-display-mode"); } catch (error) {}
+        savedMode = SiteStorage.get("home-display-mode");
         var mode = params.get("view") || savedMode;
         setDisplayMode(mode === "list" || (mode === "masonry" && supportsMasonry) ? mode : "grid");
         restoringUrl = false;
@@ -317,7 +317,7 @@
           button.classList.toggle("is-active", active);
           button.setAttribute("aria-pressed", String(active));
         });
-        try { localStorage.setItem("yedas-home-display-mode", mode); } catch (error) {}
+        SiteStorage.set("home-display-mode", mode);
         updatePostsUrl(false);
       }
 
@@ -375,8 +375,8 @@
     var postToggle = document.querySelector(".post-view-toggle-btn");
     var postBody = document.querySelector(".post-body");
     if (postToggle && postBody) {
-      var storageKey = "yedas-post-view:" + window.location.pathname;
-      var isCompact = localStorage.getItem(storageKey) === "compact";
+      var storageKey = "post-view:" + window.location.pathname;
+      var isCompact = SiteStorage.get(storageKey) === "compact";
 
       function updatePostView() {
         document.body.classList.toggle("post-compact-view", isCompact);
@@ -385,7 +385,7 @@
 
       postToggle.addEventListener("click", function () {
         isCompact = !isCompact;
-        localStorage.setItem(storageKey, isCompact ? "compact" : "full");
+        SiteStorage.set(storageKey, isCompact ? "compact" : "full");
         updatePostView();
       });
       updatePostView();

@@ -79,6 +79,12 @@ vi:
     score_aria: "Điểm biên tập tham khảo"
     not_rated: "Chưa đánh giá"
     updated: "Cập nhật"
+    settings_aria: "Cài đặt bản đồ"
+    share_pin: "Chia sẻ"
+    link_copied: "Đã sao chép link"
+    pref_weather: "Hiện thời tiết trên bản đồ"
+    pref_wxsound: "Âm thanh thời tiết"
+    pref_anim: "Hiệu ứng chuyển động"
     f_ranking: "Xếp hạng"
     f_score: "Điểm hiện tại"
     f_country: "Quốc gia"
@@ -236,6 +242,8 @@ vi:
     post_many: "%1 bài"
     limit: "%1/%2 playlist"
     save_post_title: "Lưu bài viết này vào playlist"
+    copy_url_title: "Sao chép link bài viết"
+    copy_url_done: "Đã sao chép link"
     empty_title: "Chưa có playlist nào"
     empty_hint: 'Tạo playlist đầu tiên ở ô phía trên, rồi mở một bài viết và bấm "Lưu vào playlist".'
     empty_playlist: 'Chưa có bài viết — mở một bài viết và bấm "Lưu vào playlist".'
@@ -327,6 +335,12 @@ en:
     score_aria: "Editorial reference scores"
     not_rated: "Not rated"
     updated: "Updated"
+    settings_aria: "Map settings"
+    share_pin: "Share"
+    link_copied: "Link copied"
+    pref_weather: "Show weather on map"
+    pref_wxsound: "Weather sounds"
+    pref_anim: "Motion effects"
     f_ranking: "Ranking"
     f_score: "Current score"
     f_country: "Country"
@@ -484,6 +498,8 @@ en:
     post_many: "%1 posts"
     limit: "%1/%2 playlists"
     save_post_title: "Save this post to a playlist"
+    copy_url_title: "Copy post link"
+    copy_url_done: "Link copied"
     empty_title: "No playlists yet"
     empty_hint: 'Create your first playlist above, then open a post and click "Save to playlist".'
     empty_playlist: 'No posts yet — open a post and click "Save to playlist".'

@@ -40,6 +40,40 @@
   transform: scale(0.9);
 }
 
+.playlist-copy-btn {
+  width: 2.6rem;
+  height: 2.6rem;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--hairline);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.playlist-copy-btn svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.playlist-copy-btn:hover {
+  color: var(--accent-secondary, #0d6efd);
+  border-color: var(--accent-secondary, #0d6efd);
+}
+
+.playlist-copy-btn.copied {
+  color: #1a7f37;
+  border-color: #1a7f37;
+}
+
+.playlist-copy-btn:active {
+  transform: scale(0.9);
+}
+
 .playlist-intro {
   max-width: 620px;
   margin: 2rem auto 1.25rem;

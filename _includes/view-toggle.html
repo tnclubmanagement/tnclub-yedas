@@ -11,7 +11,7 @@
 </div>
 <script>
 (function () {
-  var KEY = 'yedas-view-mode';
+  var KEY = 'view-mode'; // qua SiteStorage → key thật 'yedas-view-mode'
   var group = document.currentScript.previousElementSibling;
   document.addEventListener('DOMContentLoaded', function () {
   var sections = document.getElementById('tags-sections') || document.querySelector('.tags-sections');
@@ -23,13 +23,12 @@
     btns.forEach(function (b) {
       b.classList.toggle('active', b.dataset.view === (mode === 'grid' ? 'grid' : 'list'));
     });
-    try { localStorage.setItem(KEY, mode); } catch (e) {}
+    SiteStorage.set(KEY, mode);
   }
   btns.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.dataset.view); });
   });
-  var saved = 'list';
-  try { saved = localStorage.getItem(KEY) || 'list'; } catch (e) {}
+  var saved = SiteStorage.get(KEY, 'list');
   apply(saved);
   });
 })();

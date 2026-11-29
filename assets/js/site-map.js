@@ -62,7 +62,14 @@
       keepBuffer: 4, updateWhenZooming: false, updateWhenIdle: true
     }).addTo(map);
 
-    function close() { qv.hidden = true; }
+    function close() {
+      qv.hidden = true;
+      if (weather) weather.clear(); // dừng hiệu ứng + âm thanh thời tiết
+      currentPin = null;
+      if (location.hash.indexOf('#pin=') === 0) {
+        try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+      }
+    }
     var detail = document.getElementById('athlete-detail');
     var modal = document.getElementById('athlete-modal');
     // Đưa modal ra <body> để position:fixed thoát khỏi mọi stacking context /
@@ -72,6 +79,14 @@
     }
     var mediaContent = document.getElementById('athlete-media-content');
     var detailCache = {};
+    var currentPin = null;
+
+    // Slug định danh pin trong deep-link #pin=<slug> — lấy đoạn cuối
+    // của URL bài (permalink đã là slug sạch).
+    function slugOf(d) {
+      return String(d.url || '').split('/').filter(Boolean).pop() || '';
+    }
+    function pinHash(d) { return '#pin=' + encodeURIComponent(slugOf(d)); }
 
     function closeDetail() { detail.hidden = true; }
     function closeModal() {
@@ -168,6 +183,43 @@
           qv.querySelector('.athlete-qv-name').textContent);
       });
     });
+    // Nút chia sẻ pin: navigator.share trên mobile, fallback copy link
+    // dạng #pin=<slug> vào clipboard, đổi nhãn tạm thời làm phản hồi.
+    var shareBtn = qv.querySelector('.athlete-qv-share');
+    if (shareBtn) {
+      var shareLabel = shareBtn.innerHTML;
+      shareBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (!currentPin) return;
+        var url = location.origin + location.pathname + pinHash(currentPin);
+        var title = qv.querySelector('.athlete-qv-name').textContent;
+        function done() {
+          shareBtn.innerHTML = '<span class="map-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> ' + tx('link_copied', 'Đã sao chép link');
+          setTimeout(function () { shareBtn.innerHTML = shareLabel; }, 1600);
+        }
+        function fallbackCopy() {
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          var copied = false;
+          try { copied = document.execCommand('copy'); } catch (e) {}
+          ta.remove();
+          if (copied) done();
+          else window.prompt(tx('share_pin', 'Chia sẻ'), url);
+        }
+        if (navigator.share) {
+          navigator.share({ title: title, url: url }).catch(function () {});
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done, fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      });
+    }
     map.on('click', close);
     map.on('zoomstart', close);
     qv.querySelector('.athlete-qv-close').addEventListener('click', close);
@@ -247,8 +299,10 @@
     L.DomEvent.disableScrollPropagation(qv);
 
     var scoreHelp = document.querySelector('.map-score-help');
+    var mapSettings = document.getElementById('map-settings');
     document.addEventListener('pointerdown', function (e) {
       if (scoreHelp && !scoreHelp.contains(e.target)) scoreHelp.open = false;
+      if (mapSettings && !mapSettings.contains(e.target)) mapSettings.open = false;
       var active = document.activeElement;
       if (active && active.classList.contains('athlete-qv-score') && !active.contains(e.target)) active.blur();
     });
@@ -264,6 +318,10 @@
       }
       if (scoreHelp && scoreHelp.open) {
         scoreHelp.open = false;
+        e.preventDefault();
+      }
+      if (mapSettings && mapSettings.open) {
+        mapSettings.open = false;
         e.preventDefault();
       }
       if (!e.defaultPrevented) close();
@@ -417,6 +475,8 @@
           if (isPlace) weather.show(d); else weather.clear();
         }
         qv.hidden = false;
+        currentPin = d;
+        try { history.replaceState(null, '', pinHash(d)); } catch (e) {}
     }
 
     var entries = window.__athletePins.map(function (d, i) {
@@ -702,14 +762,12 @@
 
     // Filter mặc định + ghi nhớ lựa chọn của người dùng
     var DEFAULT_FILTER = (window.__athleteMapConfig || {}).defaultFilter || 'all';
-    var LS_KEY = 'yedas-map-filters';
+    var LS_KEY = 'map-filters';
     function saveFilters() {
-      try {
-        localStorage.setItem(LS_KEY, JSON.stringify({
-          f: activeFilter, sport: activeSport, country: activeCountry,
-          food: { country: activeFoodCountry, region: activeFoodRegion }
-        }));
-      } catch (e) {}
+      SiteStorage.setJSON(LS_KEY, {
+        f: activeFilter, sport: activeSport, country: activeCountry,
+        food: { country: activeFoodCountry, region: activeFoodRegion }
+      });
     }
     // Hàng chip dưới filter bar: hiện lựa chọn phụ đang áp dụng + số điểm.
     // Nút × trên chip gỡ lựa chọn đó mà không cần mở lại dropdown.
@@ -1033,6 +1091,48 @@
       } else if (!document.fullscreenElement && section.classList.contains('is-max')) setMax(false);
     });
 
+    // Cài đặt bản đồ (icon bánh răng cạnh nút "i"): hiện thời tiết,
+    // hiệu ứng chuyển động — lưu localStorage, áp ngay không cần reload.
+    (function initMapSettings() {
+      var box = document.getElementById('map-settings');
+      if (!box) return;
+      var weatherCb = document.getElementById('set-weather');
+      var soundCb = document.getElementById('set-wxsound');
+      var animCb = document.getElementById('set-anim');
+      // Giá trị mặc định: weather/anim đều BẬT.
+      function applyFlags() {
+        el.classList.toggle('no-weather', SiteStorage.get('map-weather', 'on') === 'off');
+        el.classList.toggle('no-anim', SiteStorage.get('map-anim', 'on') === 'off');
+      }
+      if (weatherCb) {
+        weatherCb.checked = SiteStorage.get('map-weather', 'on') !== 'off';
+        weatherCb.addEventListener('change', function () {
+          SiteStorage.set('map-weather', weatherCb.checked ? 'on' : 'off');
+          applyFlags();
+          // Tắt thời tiết thì âm thanh môi trường cũng ngừng theo
+          if (weather) weather.setSound(weatherCb.checked && soundCb && soundCb.checked);
+        });
+      }
+      // Âm thanh thời tiết mặc định TẮT — người dùng tự bật vì tiếng
+      // động bất ngờ dễ gây khó chịu (giống quy ước nhạc nền).
+      if (soundCb && weather) {
+        soundCb.checked = SiteStorage.get('map-wx-sound', 'off') === 'on';
+        weather.setSound(soundCb.checked && (!weatherCb || weatherCb.checked));
+        soundCb.addEventListener('change', function () {
+          SiteStorage.set('map-wx-sound', soundCb.checked ? 'on' : 'off');
+          weather.setSound(soundCb.checked);
+        });
+      }
+      if (animCb) {
+        animCb.checked = SiteStorage.get('map-anim', 'on') !== 'off';
+        animCb.addEventListener('change', function () {
+          SiteStorage.set('map-anim', animCb.checked ? 'on' : 'off');
+          applyFlags();
+        });
+      }
+      applyFlags();
+    })();
+
     // Đóng dropdown khi click ra ngoài
     document.addEventListener('click', function (e) {
       if (!e.target.closest('.filter-drop')) {
@@ -1042,9 +1142,13 @@
       }
     });
 
+    var deepPin = (location.hash.match(/^#pin=(.+)$/) || [])[1];
+    var deepSlug = '';
+    try { deepSlug = decodeURIComponent(deepPin || ''); } catch (e) {}
+
     // Khôi phục filter lần trước (localStorage), fallback về default
     try {
-      var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null') || {};
+      var saved = SiteStorage.getJSON(LS_KEY, {});
       saved.country = normalizeCountry(saved.country);
       if (saved.food) saved.food.country = normalizeCountry(saved.food.country);
       var f = ['all', 'Thể thao', 'Du lịch', 'Ẩm thực'].indexOf(saved.f) >= 0 ? saved.f : DEFAULT_FILTER;
@@ -1081,11 +1185,23 @@
       setMainFilter(f, initBtn); // căn khung nhìn theo filter đã lưu, giống bấm nút ◎
     } catch (e) {}
 
+    // Deep-link #pin=<slug> trong URL được chia sẻ: mở thẳng quickview
+    // pin đó — ưu tiên hơn auto-filter theo IP phía dưới (applyFilters
+    // sẽ gọi close() và đóng mất quickview).
+    if (deepSlug) {
+      var deepTarget = entries.filter(function (en) { return slugOf(en.d) === deepSlug; })[0];
+      if (deepTarget) {
+        var deepLl = deepTarget.marker.getLatLng();
+        map.setView(deepLl, Math.max(map.getZoom(), 5));
+        openQuickview(deepTarget.d);
+      }
+    }
+
     // Lần đầu vào map (chưa lưu filter): đoán quốc gia theo IP (ipwho.is,
     // cache 24h) và tự lọc "Du lịch" tới nước đó nếu trên bản đồ có điểm.
     // Không áp dụng nếu người dùng đã từng chọn filter, hoặc nước detect
     // được không có pin — khi đó giữ nguyên chế độ "Tất cả".
-    if (activeFilter === 'all' && travelDrop) {
+    if (activeFilter === 'all' && travelDrop && !deepPin) {
       var placeCountries = {};
       entries.forEach(function (en) {
         if (en.kind === 'place' && en.topic !== 'food' && en.country) placeCountries[en.country] = 1;
@@ -1095,7 +1211,7 @@
         isoToName[COUNTRY_CODE[name]] = name;
       });
 
-      var GEO_KEY = 'yedas-geo-cc';
+      var GEO_KEY = 'geo-cc';
       var GEO_TTL = 24 * 60 * 60 * 1000;
       function applyGeo(cc) {
         var name = cc && isoToName[String(cc).toLowerCase()];
@@ -1113,23 +1229,19 @@
         setMainFilter('Du lịch', travelDrop.querySelector('[data-filter="Du lịch"]'));
       }
 
-      try {
-        var gc = JSON.parse(localStorage.getItem(GEO_KEY));
-        if (gc && Date.now() - gc.t < GEO_TTL) {
-          applyGeo(gc.cc);
-        } else {
-          fetch('https://ipwho.is/')
-            .then(function (r) { return r.json(); })
-            .then(function (d) {
-              var cc = d && d.success ? d.country_code : null;
-              try {
-                localStorage.setItem(GEO_KEY, JSON.stringify({ cc: cc, t: Date.now() }));
-              } catch (e) {}
-              applyGeo(cc);
-            })
-            .catch(function () {});
-        }
-      } catch (e) {}
+      var gc = SiteStorage.getJSON(GEO_KEY);
+      if (gc && Date.now() - gc.t < GEO_TTL) {
+        applyGeo(gc.cc);
+      } else {
+        fetch('https://ipwho.is/')
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            var cc = d && d.success ? d.country_code : null;
+            SiteStorage.setJSON(GEO_KEY, { cc: cc, t: Date.now() });
+            applyGeo(cc);
+          })
+          .catch(function () {});
+      }
     }
   }
 

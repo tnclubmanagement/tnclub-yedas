@@ -85,6 +85,7 @@ site-css:
 
 # JS tuỳ biến thêm: animation fade-in khi cuộn, hero zoom nhẹ, nút đổi theme
 site-js:
+  - "/assets/js/site-storage.js"
   - "/assets/js/custom-animations.js"
   - "/assets/js/playlist.js"
   - "/assets/js/theme-toggle.js"

@@ -212,6 +212,46 @@
     btn.title = tx('save_post_title', 'Lưu bài viết này vào playlist');
     btn.addEventListener('click', function() { openPicker(url, title, tags, thumb); });
     container.appendChild(btn);
+    var copyBtn = document.createElement('button');
+    copyBtn.className = 'playlist-copy-btn';
+    copyBtn.type = 'button';
+    copyBtn.title = tx('copy_url_title', 'Sao chép link bài viết');
+    copyBtn.setAttribute('aria-label', copyBtn.title);
+    var linkIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>';
+    var checkIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+    copyBtn.innerHTML = linkIcon;
+    copyBtn.addEventListener('click', function() {
+      var link = location.origin + url;
+      function done() {
+        copyBtn.innerHTML = checkIcon;
+        copyBtn.classList.add('copied');
+        copyBtn.title = tx('copy_url_done', 'Đã sao chép link');
+        setTimeout(function() {
+          copyBtn.innerHTML = linkIcon;
+          copyBtn.classList.remove('copied');
+          copyBtn.title = tx('copy_url_title', 'Sao chép link bài viết');
+        }, 1600);
+      }
+      function fallbackCopy() {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var copied = false;
+        try { copied = document.execCommand('copy'); } catch (e) {}
+        ta.remove();
+        if (copied) done();
+        else window.prompt(tx('copy_url_title', 'Sao chép link bài viết'), link);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(done, fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    });
+    container.appendChild(copyBtn);
     updatePostButton(url);
     updateFavButton(url);
   }

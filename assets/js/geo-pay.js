@@ -3,7 +3,7 @@
 // chính, vì định vị IP có thể nhận diện sai quốc gia.
 // Dùng ipwho.is (free, không key), cache localStorage 24h.
 (function () {
-  var KEY = "yedas-geo-cc";
+  var KEY = "geo-cc"; // qua SiteStorage → key thật 'yedas-geo-cc'
   var TTL = 24 * 60 * 60 * 1000;
 
   function mark(cc) {
@@ -14,21 +14,17 @@
     }
   }
 
-  try {
-    var cached = JSON.parse(localStorage.getItem(KEY));
-    if (cached && Date.now() - cached.t < TTL) {
-      mark(cached.cc);
-      return;
-    }
-  } catch (e) {}
+  var cached = SiteStorage.getJSON(KEY);
+  if (cached && Date.now() - cached.t < TTL) {
+    mark(cached.cc);
+    return;
+  }
 
   fetch("https://ipwho.is/")
     .then(function (r) { return r.json(); })
     .then(function (d) {
       var cc = d && d.success ? d.country_code : "VN";
-      try {
-        localStorage.setItem(KEY, JSON.stringify({ cc: cc, t: Date.now() }));
-      } catch (e) {}
+      SiteStorage.setJSON(KEY, { cc: cc, t: Date.now() });
       mark(cc);
     })
     .catch(function () {});

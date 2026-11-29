@@ -413,6 +413,16 @@ body:has(.map-country-dialog[open]) { overflow: hidden; }
 .map-score-legend .map-icon { color: var(--muted); }
 .map-score-levels li { display: inline-flex; align-items: center; gap: 0.3rem; font-weight: 600; color: var(--score-color); }
 .map-score-levels i { width: 18px; height: 5px; border-radius: 999px; background: var(--score-color); }
+.map-settings { position: relative; z-index: var(--z-map-help); flex: none; }
+.map-settings summary { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--muted); cursor: pointer; list-style: none; }
+.map-settings summary:hover { background: var(--surface); color: var(--ink); }
+.map-settings summary::-webkit-details-marker { display: none; }
+.map-settings summary:focus-visible { outline: 2px solid var(--ink); border-radius: 8px; }
+.map-settings .map-settings-panel { position: absolute; top: 100%; right: 0; width: 230px; max-width: calc(100vw - 32px); margin: 0; padding: 0.7rem; border: 1px solid var(--hairline); border-radius: 10px; background: var(--surface); color: var(--ink); font-size: 0.78rem; line-height: 1.5; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); }
+.map-settings-row { display: flex; align-items: center; gap: 0.4rem; padding: 0.15rem 0; cursor: pointer; }
+.athlete-map.no-weather .athlete-qv-weather,
+.athlete-map.no-weather .athlete-qv-wx-fx { display: none !important; }
+.athlete-map.no-anim .athlete-qv-wx-fx { display: none !important; }
 .athlete-qv-more { margin-bottom: 0.8rem; border-top: 1px solid var(--hairline); }
 .athlete-qv-more summary { padding: 0.7rem 0; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
 .athlete-qv-actions { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
@@ -491,8 +501,8 @@ body:has(.map-country-dialog[open]) { overflow: hidden; }
 }
 /* Link tắt Galleries / Videos trong quick view */
 .athlete-qv-shortcuts { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
-.athlete-qv-goto, .athlete-qv-google { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.7rem; border-radius: 999px; font-size: 0.75rem; font-weight: 600; color: var(--accent-secondary); border: 1px solid color-mix(in srgb, var(--accent-secondary) 30%, transparent); text-decoration: none; transition: background-color 0.15s ease; }
-.athlete-qv-goto:hover, .athlete-qv-google:hover { background: color-mix(in srgb, var(--accent-secondary) 8%, transparent); }
+.athlete-qv-goto, .athlete-qv-google, .athlete-qv-share { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.7rem; border-radius: 999px; font-size: 0.75rem; font-weight: 600; color: var(--accent-secondary) !important; border: 1px solid color-mix(in srgb, var(--accent-secondary) 30%, transparent); text-decoration: none; transition: background-color 0.15s ease; background: none; font-family: inherit; cursor: pointer; }
+.athlete-qv-goto:hover, .athlete-qv-google:hover, .athlete-qv-share:hover { background: color-mix(in srgb, var(--accent-secondary) 8%, transparent); }
 /* Flash nhẹ vùng được nhảy tới */
 .athlete-detail-flash { outline: 3px solid color-mix(in srgb, var(--accent-secondary) 45%, transparent); outline-offset: 4px; border-radius: 8px; transition: outline-color 0.4s ease; }
 @media (max-width: 760px) {

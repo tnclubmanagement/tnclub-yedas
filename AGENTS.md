@@ -145,6 +145,11 @@ mục dưới đây trước khi coi là "xong" (trừ khi người dùng nói r
   loop). Bản gốc "Liquid Glass" còn có khối màu nền "blob" + masonry lệch
   cột — đã bỏ cả 2 khi đổi sang Apple-style vì không hợp phong cách tối
   giản.
+- Mọi truy cập localStorage đi qua `assets/js/site-storage.js`
+  (`SiteStorage.*`, tự thêm prefix `yedas-`, fallback in-memory; điểm seam
+  cho sync tài khoản sau này), KHÔNG gọi localStorage trực tiếp. Ngoại lệ:
+  `theme-init.html` (chạy trong `<head>` trước site-js) và `playlist.js`
+  (key legacy `yedas_playlists_v1` không theo prefix).
 - Theme Beautiful Jekyll dùng 2 class ảnh: `.post-image-normal` (ảnh lớn đầu
   bài) và `.post-image-small` (ảnh nhỏ 100x100 theme tự hiện khi màn hình
   <500px) — ta đã ẩn `.post-image-small` và ép `.post-image-normal` luôn hiện

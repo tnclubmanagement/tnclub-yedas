@@ -60,6 +60,18 @@ Ngày 13 tháng Giêng hằng năm là hội Lim (Tiên Du, Bắc Ninh), hội q
 - **Làng quan họ**: Diềm, Viêm Xá (Hòa Long), Bao La... nhiều làng còn sinh hoạt hằng tháng.
 - **Bắc Ninh vs Bắc Giang**: hai bên cùng một di sản ghi danh chung; nhạc khí đi kèm thường chỉ là trống, nhị và sanh để giữ nhịp.
 
+## Xem thêm qua video
+
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/jDxpDZPD1ok" title="Trèo lên quán dốc — NSƯT Khánh Hạ hát quan họ" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-caption"><em>Trèo lên quán dốc — một trong những làn điệu quan họ kinh điển. <a href="https://www.youtube.com/watch?v=jDxpDZPD1ok" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/CL13X-8o4h0" title="Bắc Bling (Bắc Ninh) — Hòa Minzy ft Xuân Hinh x Masew x Tuấn Cry" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-caption"><em>"Bắc Bling" — ca khúc mới nổi tiếng lấy cảm hứng trực tiếp từ quan họ Bắc Ninh (hơn 300 triệu lượt xem). <a href="https://www.youtube.com/watch?v=CL13X-8o4h0" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+
 ### Nguồn tham khảo
 
 - [UNESCO — Quan họ Bắc Ninh folk songs](https://ich.unesco.org/en/RL/quan-ho-bac-ninh-folk-songs-00183): hồ sơ ghi danh 2009.

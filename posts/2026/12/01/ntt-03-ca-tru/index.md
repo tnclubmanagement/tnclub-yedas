@@ -60,6 +60,18 @@ Nhờ các câu lạc bộ (Ca trù Thăng Long, các đình sinh hoạt ở Hà
 - **Câu lạc bộ Ca trù Thăng Long** và các điểm sinh hoạt quanh Hà Nội.
 - **Nghe thử trước**: tìm các bản ca trù Thăng Long có giải thích làn điệu; nghe tiếng trống chầu trước, tiếng đào nương sau.
 
+## Xem thêm qua video
+
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/XrzGeo8GQX8" title="Ca trù singing — phim giới thiệu của UNESCO" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-caption"><em>Phim UNESCO về ca trù — loại hình ghi danh cần bảo vệ khẩn cấp 2009. <a href="https://www.youtube.com/watch?v=XrzGeo8GQX8" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/tRtoJ0DQ0T0" title="Ca trù Thăng Long — bài hát mở đầu canh hát" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-caption"><em>Tam tấu Ca trù Thăng Long — câu lạc bộ giữ nghề ca trù tại Hà Nội nhắc đến trong bài. <a href="https://www.youtube.com/watch?v=tRtoJ0DQ0T0" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+
 ### Nguồn tham khảo
 
 - [UNESCO — Ca trù singing](https://ich.unesco.org/en/USL/ca-tr-singing-00309): danh sách bảo vệ khẩn cấp 2009.

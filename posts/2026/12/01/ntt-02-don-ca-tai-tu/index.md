@@ -60,6 +60,18 @@ Ngày 5/12/2013, UNESCO ghi danh "Nghệ thuật đờn ca tài tử trên nhạ
 - **Cần Thơ, Vĩnh Long**: các hội đờn sinh hoạt tối; du lịch miệt vườn thường kèm một tiết mục ngắn.
 - **Nghe thử trước**: tìm "Dạ cổ hoài lang" — cùng một bài, nghe 2–3 nghệ nhân khác nhau để cảm nhận sự tự do trong cùng khung Tổ.
 
+## Xem thêm qua video
+
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/QQ9S_vZl0bg" title="Dạ Cổ Hoài Lang — Hương Lan" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-caption"><em>"Dạ cổ hoài lang" của Cao Văn Lầu — bản ca do Hương Lan thể hiện. <a href="https://www.youtube.com/watch?v=QQ9S_vZl0bg" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/videoseries?list=PLaGx09R4_AhD-l8euzPvaFxiQJoZ6ummM" title="Độc tấu đờn kìm 20 Bài Tổ Đờn Ca Tài Tử Nam Bộ — Nhạc sư Ba Tu" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-caption"><em>Playlist độc tấu đờn kìm trọn "20 bài Tổ" của nhạc sư Ba Tu — bộ khung giai điệu nói trong bài. <a href="https://www.youtube.com/playlist?list=PLaGx09R4_AhD-l8euzPvaFxiQJoZ6ummM" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+
 ### Nguồn tham khảo
 
 - [UNESCO — Art of Đờn ca tài tử music and song](https://ich.unesco.org/en/RL/art-of-n-ca-ti-t-music-and-song-in-south-viet-nam-00733): ghi danh 2013.

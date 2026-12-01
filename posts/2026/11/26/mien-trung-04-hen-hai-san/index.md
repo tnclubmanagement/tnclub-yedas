@@ -5,7 +5,8 @@ title: "[04 · Ăn ngon miền Trung] : Cơm hến và bữa hải sản xứ Hu
 subtitle: "Một bát trộn nhỏ trong phố khác với một bữa ăn hướng ra vùng đầm biển"
 banner-img: "/posts/2026/11/26/mien-trung-04-hen-hai-san/com-hen-banner.jpg"
 cover-img: "https://thanhphohue.com/wp-content/uploads/2022/09/com_hen_hue_01.jpg"
-category: "Ăn Ngon"
+category: "Ẩm thực"
+subcategory: "Ăn Ngon"
 tags: [Ăn Ngon, Miền Trung, Huế, Cơm hến, Hải sản]
 series: "Ăn ngon miền Trung"
 series_order: 4

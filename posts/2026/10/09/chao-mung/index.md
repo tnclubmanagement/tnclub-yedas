@@ -6,7 +6,8 @@ title: "Chào mừng đến với Yedas"
 subtitle: "Nơi lưu lại mẹo chụp ảnh, thể thao và những chuyến đi"
 banner-img: "/assets/img/hero-2.jpg"
 cover-img: "/assets/img/hero-2.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Giới thiệu]
 ---
 

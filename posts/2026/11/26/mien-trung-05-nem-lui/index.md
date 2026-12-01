@@ -5,7 +5,8 @@ title: "[05 · Ăn ngon miền Trung] : Nem lụi và bánh khoái Huế"
 subtitle: "Cuốn ít nhân, thêm rau vừa tay và để nước chấm làm phần việc còn lại"
 banner-img: "https://vietnam-shoreexcursions.com/wp-content/uploads/nem-nuong-nha-trang-1.jpg"
 cover-img: "https://vietnam-shoreexcursions.com/wp-content/uploads/nem-nuong-nha-trang-1.jpg"
-category: "Ăn Ngon"
+category: "Ẩm thực"
+subcategory: "Ăn Ngon"
 tags: [Ăn Ngon, Miền Trung, Huế, Nem lụi, Bánh khoái]
 series: "Ăn ngon miền Trung"
 series_order: 5

@@ -6,7 +6,8 @@ title: "Chụp xe hơi, xe đạp, xe máy \"có hồn\" hơn là đứng yên c
 subtitle: "Mẹo chọn góc 3/4, hậu cảnh, và chụp panning tạo chuyển động"
 banner-img: "/posts/2026/10/25/chup-xe-oto-xe-dap-xe-may/cover-oto.jpg"
 cover-img: "/posts/2026/10/25/chup-xe-oto-xe-dap-xe-may/cover-oto.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Phương tiện, Bố cục]
 ---
 

@@ -6,7 +6,8 @@ title: "Chụp gấu trúc ở công viên Chengdu: 4 mẹo cho người mới"
 subtitle: "Từ chọn giờ đến cách tránh hàng rào/đông người"
 banner-img: "/posts/2026/11/01/chup-gau-truc-chengdu/cover.jpg"
 cover-img: "/posts/2026/11/01/chup-gau-truc-chengdu/cover.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Động vật, Du lịch, Bố cục]
 ---
 

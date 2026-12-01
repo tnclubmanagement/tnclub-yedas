@@ -7,7 +7,8 @@ subtitle: "Những cách tạo dáng tự nhiên khi ngồi uống cà phê, đi
 banner-img: "/assets/img/hero-2.jpg"
 cover-img: "/assets/img/hero-2.jpg"
 series: "Tạo dáng tự nhiên"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Tạo dáng, Chân dung, Du lịch, Hướng dẫn]
 ---
 

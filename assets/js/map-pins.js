@@ -75,7 +75,7 @@
       topic: isFood ? 'food' : 'travel',
       title: str(p.title) || str(p.placeName),
       lat: p.geo[0], lng: p.geo[1],
-      series: str(p.category),
+      series: str(p.subcategory) || str(p.category),
       name: str(p.placeName) || str(p.title),
       nick: '',
       subtitle: str(p.subtitle),

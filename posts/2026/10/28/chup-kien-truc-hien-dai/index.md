@@ -6,7 +6,8 @@ title: "Chụp công trình kiến trúc hiện đại: toà nhà, cây cầu, p
 subtitle: "Tận dụng đường nét thẳng, kính, và góc nhìn để ảnh \"chất\" hơn"
 banner-img: "/posts/2026/10/28/chup-kien-truc-hien-dai/cover-kientruc-hiendai.jpg"
 cover-img: "/posts/2026/10/28/chup-kien-truc-hien-dai/cover-kientruc-hiendai.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Kiến trúc, Bố cục]
 ---
 

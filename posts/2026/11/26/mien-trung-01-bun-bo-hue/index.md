@@ -5,7 +5,8 @@ title: "[01 · Ăn ngon miền Trung] : Bún bò Huế, gọi theo phần thịt
 subtitle: "Thơm sả, đậm mắm ruốc và không chỉ có thịt bò"
 banner-img: "/posts/2026/11/26/mien-trung-01-bun-bo-hue/banner-dai-noi.jpg"
 cover-img: "https://cdn.mediamart.vn/images/news/hc-cach-nu-bun-bo-hu-thom-ngon-dung-chun-huong-v_519e659c.jpg"
-category: "Ăn Ngon"
+category: "Ẩm thực"
+subcategory: "Ăn Ngon"
 tags: [Ăn Ngon, Miền Trung, Huế, Bún bò]
 series: "Ăn ngon miền Trung"
 series_order: 1

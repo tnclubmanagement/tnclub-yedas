@@ -20,7 +20,8 @@ module Yedas
     end
     # Front matter → key trong JSON (đúng tên MapPins.build đọc).
     FIELDS = {
-      'series' => 'series', 'category' => 'category', 'title' => 'title',
+      'series' => 'series', 'category' => 'category',
+      'subcategory' => 'subcategory', 'title' => 'title',
       'subtitle' => 'subtitle', 'tags' => 'tags',
       'cover-img' => 'cover', 'banner-img' => 'banner',
       'place_name' => 'placeName', 'place_region' => 'placeRegion',

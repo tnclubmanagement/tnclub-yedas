@@ -5,7 +5,8 @@ title: "[03 · Ăn ngon miền Nam] : Bánh xèo, bánh khọt và rau cuốn �
 subtitle: "Một bánh lớn chia miếng, nhiều bánh nhỏ đổ khuôn — cùng cần ăn khi vừa ra"
 banner-img: "/posts/2026/11/26/mien-nam-03-banh-xeo-banh-khot/vung-tau-banner.jpg"
 cover-img: "/posts/2026/11/26/mien-nam-03-banh-xeo-banh-khot/banh-xeo.jpg"
-category: "Ăn Ngon"
+category: "Ẩm thực"
+subcategory: "Ăn Ngon"
 tags: [Ăn Ngon, Miền Nam, Vũng Tàu, Bánh xèo, Bánh khọt]
 series: "Ăn ngon miền Nam"
 series_order: 3

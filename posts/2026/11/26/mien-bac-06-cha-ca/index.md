@@ -5,7 +5,8 @@ title: "[06 · Ăn ngon miền Bắc] : Chả cá Hà Nội và một bữa ăn 
 subtitle: "Cá nóng, thì là, hành và bún — tự ghép từng miếng thay vì trộn cả bàn"
 banner-img: "/posts/2026/11/26/mien-bac-06-cha-ca/cha-ca-la-vong.jpg"
 cover-img: "/posts/2026/11/26/mien-bac-06-cha-ca/cha-ca-la-vong.jpg"
-category: "Ăn Ngon"
+category: "Ẩm thực"
+subcategory: "Ăn Ngon"
 tags: [Ăn Ngon, Miền Bắc, Hà Nội, Chả cá]
 series: "Ăn ngon miền Bắc"
 series_order: 6

@@ -5,7 +5,8 @@ title: "[05 · Món tráng miệng từ sữa] : Bánh ngọt nướng từ sữ
 subtitle: "Cheesecake, tiramisu và bánh flan dừa — khi sữa, phô mai và kem đi vào lò nướng"
 banner-img: "/posts/2026/11/26/trang-mieng-tu-sua/banner.jpg"
 cover-img: "/posts/2026/11/26/trang-mieng-tu-sua/banner.jpg"
-category: "Tráng miệng"
+category: "Ẩm thực"
+subcategory: "Tráng miệng"
 tags: [Ăn Ngon, Bánh ngọt]
 series: "Món tráng miệng từ sữa"
 series_order: 5

@@ -50,7 +50,10 @@ title: "Tên bài của bạn"
 subtitle: "Một câu mô tả ngắn, tuỳ chọn"
 banner-img: "/posts/2027/03/01/meo-chup-do-an/cover.jpg"
 cover-img: "/posts/2027/03/01/meo-chup-do-an/cover.jpg"
-category: "Chụp ảnh"                 # chuyên mục chính: Chụp ảnh / Thể thao / Du lịch
+category: "Du lịch"                  # chuyên mục cha: Du lịch / Thể thao / Ẩm thực / Văn hóa
+subcategory: "Chụp ảnh"              # tuỳ chọn — mục con: Du lịch›Chụp ảnh;
+                                     # Ẩm thực›Ăn Ngon|Uống Ngon|Tráng miệng;
+                                     # Văn hóa›Nhạc truyền thống
 tags: [tag1, tag2]
 ---
 

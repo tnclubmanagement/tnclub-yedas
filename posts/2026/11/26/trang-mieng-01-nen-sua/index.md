@@ -5,7 +5,8 @@ title: "[01 · Món tráng miệng từ sữa] : Nền sữa: tươi, đặc, ke
 subtitle: "Mỗi loại sữa cho một kết cấu và độ ngọt khác — hiểu nền là đoán được nửa món"
 banner-img: "/posts/2026/11/26/trang-mieng-01-nen-sua/banner.jpg"
 cover-img: "/posts/2026/11/26/trang-mieng-01-nen-sua/banner.jpg"
-category: "Tráng miệng"
+category: "Ẩm thực"
+subcategory: "Tráng miệng"
 tags: [Ăn Ngon, Sữa]
 series: "Món tráng miệng từ sữa"
 series_order: 1

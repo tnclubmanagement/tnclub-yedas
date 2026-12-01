@@ -5,7 +5,8 @@ title: "[06 · Ăn ngon miền Nam] : Ăn khuya Sài Gòn với ốc, bánh mì 
 subtitle: "Chọn quán trong nhà, gọi một bữa vừa đủ và giữ đường về đơn giản"
 banner-img: "/posts/2026/11/26/mien-nam-06-an-khuya-sai-gon/mam-hai-san.jpg"
 cover-img: "/posts/2026/11/26/mien-nam-06-an-khuya-sai-gon/mam-hai-san.jpg"
-category: "Ăn Ngon"
+category: "Ẩm thực"
+subcategory: "Ăn Ngon"
 tags: [Ăn Ngon, Miền Nam, Sài Gòn, Ăn khuya]
 series: "Ăn ngon miền Nam"
 series_order: 6

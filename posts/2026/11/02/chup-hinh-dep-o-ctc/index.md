@@ -6,7 +6,8 @@ title: "Chụp hình đẹp ở CTC (Cửu Trại Câu): mẹo không thể bỏ
 subtitle: "Tận dụng hồ nước xanh, lá thu và phản chiếu"
 banner-img: "/posts/2026/11/02/chup-hinh-dep-o-ctc/cover.jpg"
 cover-img: "/posts/2026/11/02/chup-hinh-dep-o-ctc/cover.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Du lịch, Cửu Trại Câu, Bố cục, Hướng dẫn]
 ---
 

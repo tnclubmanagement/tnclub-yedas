@@ -6,7 +6,8 @@ title: "Chụp người giữa cảnh núi non sao cho vừa nổi bật vừa h
 subtitle: "Đặt nhân vật đúng chỗ để giữ được cả người và không gian"
 banner-img: "/posts/2026/10/10/chup-nui/cover-nui.jpg"
 cover-img: "/posts/2026/10/10/chup-nui/cover-nui.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Du lịch, Chân dung, Núi, Bố cục]
 ---
 

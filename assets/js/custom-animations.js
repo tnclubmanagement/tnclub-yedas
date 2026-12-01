@@ -173,6 +173,15 @@
     if (homeControls && postsList) {
       var search = document.getElementById("home-post-search");
       var tabButtons = document.querySelectorAll(".home-tab[data-tag]");
+      var subcatWrap = document.getElementById("home-subcat");
+      var subcatSel = document.getElementById("home-subcat-select");
+      var subcatMapEl = document.getElementById("home-subcat-map");
+      var subcatMap = {};
+      try { subcatMap = subcatMapEl ? JSON.parse(subcatMapEl.textContent) : {}; } catch (e) {}
+      var subcatParent = {};
+      Object.keys(subcatMap).forEach(function (parent) {
+        subcatMap[parent].forEach(function (o) { subcatParent[o.v] = parent; });
+      });
       var totalCount = document.getElementById("home-post-total");
       var modeButtons = homeControls.querySelectorAll(".home-mode-btn");
       var cards = postsList.querySelectorAll(".post-preview");
@@ -222,7 +231,7 @@
         var category = (params.get("category") || "").toLowerCase();
         var validCategory = Array.from(tabButtons).some(function (button) {
           return button.dataset.tag === category;
-        });
+        }) || !!subcatParent[category];
         search.value = params.get("q") || "";
         setTag(validCategory ? category : "");
         var savedMode;
@@ -253,11 +262,13 @@
         cards.forEach(function (card) {
           var title = (card.dataset.postTitle || "").toLowerCase();
           var category = (card.dataset.postCategory || "").toLowerCase();
+          var subcategory = (card.dataset.postSubcategory || "").toLowerCase();
           var tags = (card.dataset.postTags || "").toLowerCase();
           var matchesTag = !selectedTag || (favSet
             ? !!favSet[card.dataset.postUrl]
             : category === selectedTag ||
-              (!category && tags.split(",").indexOf(selectedTag) !== -1));
+              subcategory === selectedTag ||
+              (!category && !subcategory && tags.split(",").indexOf(selectedTag) !== -1));
           var matches = (!query || title.indexOf(query) !== -1) && matchesTag;
           card.hidden = !matches || matched >= visibleLimit;
           if (matches) matched++;
@@ -288,15 +299,46 @@
         filterPosts();
       }
 
+      function syncSubcatSelect(parent) {
+        if (!subcatWrap || !subcatSel) return;
+        var options = subcatMap[parent];
+        if (!options || !options.length) {
+          subcatWrap.hidden = true;
+          subcatSel.innerHTML = "";
+          return;
+        }
+        subcatSel.innerHTML = "";
+        var all = document.createElement("option");
+        all.value = "";
+        all.textContent = subcatSel.dataset.allLabel || "";
+        subcatSel.appendChild(all);
+        options.forEach(function (o) {
+          var el = document.createElement("option");
+          el.value = o.v;
+          el.textContent = o.l;
+          subcatSel.appendChild(el);
+        });
+        subcatSel.value = selectedTag === parent ? "" : selectedTag;
+        subcatWrap.hidden = false;
+      }
+
       function setTag(tag) {
         selectedTag = tag.toLowerCase();
+        var parent = subcatParent[selectedTag] || selectedTag;
         tabButtons.forEach(function (button) {
-          var active = button.dataset.tag === tag;
+          var active = button.dataset.tag === parent;
           button.classList.toggle("is-active", active);
           button.setAttribute("aria-pressed", String(active));
         });
+        syncSubcatSelect(parent);
         resetLimit();
         updatePostsUrl(false);
+      }
+
+      if (subcatSel) {
+        subcatSel.addEventListener("change", function () {
+          setTag(subcatSel.value || subcatParent[selectedTag] || selectedTag);
+        });
       }
 
       var emptyReset = document.getElementById("posts-empty-reset");

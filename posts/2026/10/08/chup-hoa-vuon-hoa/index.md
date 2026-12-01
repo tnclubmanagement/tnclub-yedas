@@ -6,7 +6,8 @@ title: "Chụp hoa, vườn hoa, khóm hoa sao cho không bị \"phẳng\"?"
 subtitle: "Mẹo chọn góc, chọn sáng để hoa nổi bật khỏi đám lá xanh"
 banner-img: "/posts/2026/10/08/chup-hoa-vuon-hoa/cover-hoa.jpg"
 cover-img: "/posts/2026/10/08/chup-hoa-vuon-hoa/cover-hoa.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Hoa, Bố cục, Ánh sáng]
 ---
 

@@ -6,7 +6,8 @@ title: "Chụp ảnh thiếu sáng/ban đêm bằng điện thoại sao cho đ�
 subtitle: "Hiểu ánh sáng, chọn đúng camera và giữ máy đủ vững"
 banner-img: "/posts/2026/10/12/chup-anh-thieu-sang/cover-1.jpg"
 cover-img: "/posts/2026/10/12/chup-anh-thieu-sang/cover-1.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Ánh sáng, Ban đêm, Điện thoại]
 after-content:
   - store-cta.html

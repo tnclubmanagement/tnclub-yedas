@@ -5,7 +5,8 @@ title: "[01 · Ăn ngon miền Nam] : Hủ tiếu Nam Vang, mực, sườn và k
 subtitle: "Chọn nhân và cách ăn: tô nước thanh hay phần khô trộn sốt, trong một quán ngồi thoải mái"
 banner-img: "/posts/2026/11/26/mien-nam-01-hu-tieu/nam-vang.jpg"
 cover-img: "/posts/2026/11/26/mien-nam-01-hu-tieu/nam-vang.jpg"
-category: "Ăn Ngon"
+category: "Ẩm thực"
+subcategory: "Ăn Ngon"
 tags: [Ăn Ngon, Miền Nam, Sài Gòn, Hủ tiếu]
 series: "Ăn ngon miền Nam"
 series_order: 1

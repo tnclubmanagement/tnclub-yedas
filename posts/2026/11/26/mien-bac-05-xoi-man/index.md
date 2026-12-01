@@ -5,7 +5,8 @@ title: "[05 · Ăn ngon miền Bắc] : Xôi mặn và bữa no phố cổ Hà N
 subtitle: "Xôi xéo, xôi ngô hay xôi thịt — chọn nền nếp và đồ kèm vừa bụng"
 banner-img: "/posts/2026/12/30/ha-noi/cover.jpg"
 cover-img: "https://tse2.mm.bing.net/th/id/OIP.hmCI_KthT4FyeMR8UySzBwHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
-category: "Ăn Ngon"
+category: "Ẩm thực"
+subcategory: "Ăn Ngon"
 tags: [Ăn Ngon, Miền Bắc, Hà Nội, Xôi]
 series: "Ăn ngon miền Bắc"
 series_order: 5

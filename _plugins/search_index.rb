@@ -196,9 +196,9 @@ module Yedas
       # photo-*-needs.json: danh sách bài kèm số ảnh cho photo-tool
       # extension — build sẵn để extension khỏi phải quét thư mục.
       matchers = {
-        'photo-tourism-needs.json' => ->(d) { d['category'].to_s =~ /du lịch/i },
+        'photo-tourism-needs.json' => ->(d) { d['category'].to_s =~ /du lịch/i && d['subcategory'].to_s !~ /chụp ảnh/i },
         'photo-athlete-needs.json' => ->(d) { !d['athlete'].nil? },
-        'photo-photography-needs.json' => ->(d) { d['category'].to_s =~ /chụp ảnh/i },
+        'photo-photography-needs.json' => ->(d) { "#{d['category']} #{d['subcategory']}" =~ /chụp ảnh/i },
       }
       primary_matchers = matchers.values
       matchers['photo-other-needs.json'] = ->(d) { primary_matchers.none? { |m| m.call(d) } }

@@ -7,7 +7,8 @@ subtitle: "Thêm vài cách tạo dáng có chiều sâu mà không cần đứn
 banner-img: "/posts/2026/11/05/tao-dang-tu-nhien-moi-diem-den-p2/m1-tien-canh.jpg"
 cover-img: "/posts/2026/11/05/tao-dang-tu-nhien-moi-diem-den-p2/m1-tien-canh.jpg"
 series: "Tạo dáng tự nhiên"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Tạo dáng, Chân dung, Du lịch, Hướng dẫn]
 ---
 

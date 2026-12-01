@@ -21,13 +21,24 @@
 <div class="home-tabs-row">
   <div class="home-tabs" role="group" aria-label="{{ s.filters.tabs_label }}">
     <button type="button" class="home-tab is-active" data-tag="" aria-pressed="true" data-tip="{{ s.filters.all_tip }}"><span class="fas fa-layer-group fa-fw" aria-hidden="true"></span> {{ s.filters.all }}</button>
-    <button type="button" class="home-tab" data-tag="chụp ảnh" aria-pressed="false" data-tip="{{ s.filters.tip_photo }}"><span class="fas fa-camera fa-fw" aria-hidden="true"></span> {{ s.filters.photo }}</button>
-    <button type="button" class="home-tab" data-tag="thể thao" aria-pressed="false" data-tip="{{ s.filters.tip_sport }}"><span class="fas fa-table-tennis fa-fw" aria-hidden="true"></span> {{ s.filters.sport }}</button>
     <button type="button" class="home-tab" data-tag="du lịch" aria-pressed="false" data-tip="{{ s.filters.tip_travel }}"><span class="fas fa-plane fa-fw" aria-hidden="true"></span> {{ s.filters.travel }}</button>
-    <button type="button" class="home-tab" data-tag="ăn ngon" aria-pressed="false"><span class="fas fa-utensils fa-fw" aria-hidden="true"></span> {{ s.filters.food }}</button>
-    <button type="button" class="home-tab" data-tag="uống ngon" aria-pressed="false"><span class="fas fa-mug-hot fa-fw" aria-hidden="true"></span> {{ s.filters.drinks }}</button>
-    <button type="button" class="home-tab" data-tag="tráng miệng" aria-pressed="false"><span class="fas fa-birthday-cake fa-fw" aria-hidden="true"></span> {{ s.filters.desserts }}</button>
+    <button type="button" class="home-tab" data-tag="thể thao" aria-pressed="false" data-tip="{{ s.filters.tip_sport }}"><span class="fas fa-table-tennis fa-fw" aria-hidden="true"></span> {{ s.filters.sport }}</button>
+    <button type="button" class="home-tab" data-tag="ẩm thực" aria-pressed="false"><span class="fas fa-utensils fa-fw" aria-hidden="true"></span> {{ s.filters.cuisine }}</button>
+    <button type="button" class="home-tab" data-tag="văn hóa" aria-pressed="false"><span class="fas fa-landmark fa-fw" aria-hidden="true"></span> {{ s.filters.culture }}</button>
     <button type="button" class="home-tab home-tab-fav" data-tag="__fav" aria-pressed="false" data-tip="{{ s.filters.favourites_tip }}"><span class="fas fa-heart fa-fw" aria-hidden="true"></span> {{ s.filters.favourites }}</button>
+  </div>
+  <div class="home-subcat" id="home-subcat" hidden>
+    <label class="sr-only" for="home-subcat-select">{{ s.filters.subcat_label }}</label>
+    <select id="home-subcat-select" title="{{ s.filters.subcat_label }}" data-all-label="{{ s.filters.all }}"></select>
+    <script type="application/json" id="home-subcat-map">{
+      "du lịch": [{"v": "chụp ảnh", "l": {{ s.filters.photo | jsonify }}}],
+      "ẩm thực": [
+        {"v": "ăn ngon", "l": {{ s.filters.food | jsonify }}},
+        {"v": "uống ngon", "l": {{ s.filters.drinks | jsonify }}},
+        {"v": "tráng miệng", "l": {{ s.filters.desserts | jsonify }}}
+      ],
+      "văn hóa": [{"v": "nhạc truyền thống", "l": {{ s.filters.trad_music | jsonify }}}]
+    }</script>
   </div>
   <span class="home-total" id="home-post-total" data-tip="{{ s.filters.total_tip }}" data-unit="{{ s.filters.posts_unit }}" aria-live="polite"></span>
 </div>
@@ -35,7 +46,7 @@
 <!-- role="list" needed so that `list-style: none` in Safari doesn't remove the list semantics -->
 <ul class="posts-list list-unstyled" role="list" id="posts-list">
   {% for post in all_posts %}
-  <li class="post-preview" data-post-title="{{ post.title | strip_html | escape }}" data-post-tags="{{ post.tags | join: ',' | escape }}" data-post-category="{{ post.category | escape }}" data-post-url="{{ post.url | relative_url }}">
+  <li class="post-preview" data-post-title="{{ post.title | strip_html | escape }}" data-post-tags="{{ post.tags | join: ',' | escape }}" data-post-category="{{ post.category | escape }}" data-post-subcategory="{{ post.subcategory | escape }}" data-post-url="{{ post.url | relative_url }}">
     <article>
 
       {%- capture thumbnail -%}
@@ -52,19 +63,22 @@
       {%- endcapture -%}
       {% assign thumbnail=thumbnail | strip %}
 
-      {% assign topic = post.category | default: "" %}
+      {% assign topic = post.subcategory | default: post.category | default: "" %}
       {% if topic == "" %}
         {% for tag in post.tags %}
           {% if topic == "" and tag != "Chụp ảnh" %}{% assign topic = tag %}{% endif %}
         {% endfor %}
         {% if topic == "" and post.tags.size > 0 %}{% assign topic = post.tags[0] %}{% endif %}
       {% endif %}
-      {% case topic %}
+      {% case post.category %}
         {% when "Chụp ảnh" %}{% assign topic_mod = "photo" %}
         {% when "Thể thao" %}{% assign topic_mod = "sport" %}
         {% when "Du lịch" %}{% assign topic_mod = "travel" %}
+        {% when "Ẩm thực" %}{% assign topic_mod = "cuisine" %}
+        {% when "Văn hóa" %}{% assign topic_mod = "culture" %}
         {% else %}{% assign topic_mod = "other" %}
       {% endcase %}
+      {% if post.subcategory == "Chụp ảnh" %}{% assign topic_mod = "photo" %}{% endif %}
 
       {%- assign c_level = "empty" -%}
       {%- if post.map_content_score != nil -%}
@@ -167,9 +181,9 @@
   <p id="posts-empty-description"></p>
   <button type="button" id="posts-empty-reset" class="home-tab">{{ s.filters.reset }}</button>
 </section>
-{% assign empty_topics = "ăn ngon|uống ngon|tráng miệng" | split: "|" %}
-{% assign empty_keys = "food|drinks|desserts" | split: "|" %}
-{% assign empty_icons = "utensils|mug-hot|birthday-cake" | split: "|" %}
+{% assign empty_topics = "văn hóa|nhạc truyền thống" | split: "|" %}
+{% assign empty_keys = "culture|trad_music" | split: "|" %}
+{% assign empty_icons = "landmark|music" | split: "|" %}
 {% for topic in empty_topics %}
   {% assign key = empty_keys[forloop.index0] %}
   {% assign description_key = key | append: "_intro" %}

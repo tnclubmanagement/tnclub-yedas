@@ -36,6 +36,10 @@
       "pattern": "^(/|https?://)"
     },
     "category": { "type": "string" },
+    "subcategory": {
+      "type": "string",
+      "description": "Chuyên mục con trong category, VD category 'Ẩm thực' + subcategory 'Uống Ngon'."
+    },
     "tags": {
       "type": "array",
       "items": { "type": "string" },
@@ -170,6 +174,13 @@
     {
       "if": { "required": ["map_destination_score"] },
       "then": { "required": ["map_destination_note", "map_rating_updated"] }
+    },
+    {
+      "if": { "required": ["subcategory"] },
+      "then": {
+        "required": ["category"],
+        "description": "Chuyên mục con phải nằm trong một chuyên mục cha."
+      }
     },
     {
       "if": { "required": ["geo"] },

@@ -3,7 +3,7 @@
 {% assign map_series = "" | split: "" %}
 {% assign pin_count = 0 %}
 {% assign has_places = false %}
-{% assign map_food_categories = 'ăn ngon|uống ngon|tráng miệng|ẩm thực' | split: '|' %}
+{% assign map_food_categories = 'ẩm thực' | split: '|' %}
 {% assign map_food_posts = '' | split: '' %}
 {% comment %}Raw data bài có geo xuất ra /map-pins.json bởi _plugins/map_pins_index.rb; JS fetch + MapPins.build{% endcomment %}
 {% for post in athlete_posts %}

@@ -5,7 +5,8 @@ title: "[02 · Món tráng miệng từ sữa] : Flan, panna cotta và pudding"
 subtitle: "Ba món mềm đông hay bị gọi nhầm — khác nhau ở chất làm đông, trứng và lớp sốt"
 banner-img: "/posts/2026/11/26/trang-mieng-02-flan-panna-cotta/banner.jpg"
 cover-img: "/posts/2026/11/26/trang-mieng-02-flan-panna-cotta/banner.jpg"
-category: "Tráng miệng"
+category: "Ẩm thực"
+subcategory: "Tráng miệng"
 tags: [Ăn Ngon, Flan, Panna cotta]
 series: "Món tráng miệng từ sữa"
 series_order: 2

@@ -210,6 +210,26 @@ body {
   color: #e0245e;
 }
 
+/* Select lọc chuyên mục con (ẩn khi chuyên mục cha không có con) */
+.home-subcat {
+  align-items: center;
+  margin-left: 0.4rem;
+}
+
+.home-subcat select {
+  height: 2rem;
+  padding: 0 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: normal;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
 .home-total {
   color: var(--muted);
   font-size: 0.85rem;
@@ -1448,6 +1468,8 @@ body {
 .post-topic-photo { background: color-mix(in srgb, var(--accent-secondary) 90%, transparent); }
 .post-topic-sport { background: rgba(30, 142, 62, 0.9); }
 .post-topic-travel { background: rgba(176, 96, 0, 0.9); }
+.post-topic-cuisine { background: rgba(178, 58, 72, 0.9); }
+.post-topic-culture { background: rgba(112, 74, 162, 0.9); }
 
 .post-topic-inline {
   position: static;

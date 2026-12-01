@@ -6,7 +6,8 @@ title: "Chụp biển đẹp hơn: sóng, cát, và đường chân trời"
 subtitle: "Mẹo giữ đường chân trời thẳng + bắt khoảnh khắc sóng vỗ"
 banner-img: "/posts/2026/10/07/chup-bien/cover-bien.jpg"
 cover-img: "/posts/2026/10/07/chup-bien/cover-bien.jpg"
-category: "Chụp ảnh"
+category: "Du lịch"
+subcategory: "Chụp ảnh"
 tags: [Chụp ảnh, Thiên nhiên, Bố cục, Biển]
 ---
 

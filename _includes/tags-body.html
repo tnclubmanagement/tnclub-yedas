@@ -34,12 +34,21 @@
     <span class="sr-only">{{ s.filters.tabs_label }}</span>
     <select id="tags-topic" title="{{ s.filters.tabs_label }}">
       <option value="">{{ s.filters.all }}</option>
-      <option value="Chụp ảnh">{{ s.filters.photo }}</option>
       <option value="Thể thao">{{ s.filters.sport }}</option>
-      <option value="Du lịch">{{ s.filters.travel }}</option>
-      <option value="Ăn Ngon">{{ s.filters.food }}</option>
-      <option value="Uống Ngon">{{ s.filters.drinks }}</option>
-      <option value="Tráng miệng">{{ s.filters.desserts }}</option>
+      <optgroup label="{{ s.filters.travel }}">
+        <option value="Du lịch">{{ s.filters.travel }}</option>
+        <option value="Chụp ảnh">— {{ s.filters.photo }}</option>
+      </optgroup>
+      <optgroup label="{{ s.filters.cuisine }}">
+        <option value="Ẩm thực">{{ s.filters.cuisine }}</option>
+        <option value="Ăn Ngon">— {{ s.filters.food }}</option>
+        <option value="Uống Ngon">— {{ s.filters.drinks }}</option>
+        <option value="Tráng miệng">— {{ s.filters.desserts }}</option>
+      </optgroup>
+      <optgroup label="{{ s.filters.culture }}">
+        <option value="Văn hóa">{{ s.filters.culture }}</option>
+        <option value="Nhạc truyền thống">— {{ s.filters.trad_music }}</option>
+      </optgroup>
     </select>
   </div>
 
@@ -87,7 +96,7 @@
           {%- if post.tags contains tag -%}
             {%- if card_i < 6 %}
             {% assign thumb = post.cover-img | default: post.banner-img %}
-            <a class="tag-post-card" href="{{ post.url | relative_url }}" data-card-index="{{ card_i }}" data-post-tags="{{ post.tags | join: ',' | escape }}" data-post-category="{{ post.category | escape }}">
+            <a class="tag-post-card" href="{{ post.url | relative_url }}" data-card-index="{{ card_i }}" data-post-tags="{{ post.tags | join: ',' | escape }}" data-post-category="{{ post.category | escape }}" data-post-subcategory="{{ post.subcategory | escape }}">
               {% if thumb %}
                 <div class="tag-post-thumb">
                   <img src="{{ thumb | relative_url }}" alt="{{ post.title | escape }}" loading="lazy">
@@ -116,7 +125,7 @@
 [
 {%- for post in all_posts %}
 {%- assign thumb = post.cover-img | default: post.banner-img -%}
-{"t":{{ post.title | jsonify }},"u":{{ post.url | relative_url | jsonify }}{% if thumb %},"th":{{ thumb | relative_url | jsonify }}{% endif %},"d":{{ post.date | date: site.date_format | jsonify }}{% if post.category %},"c":{{ post.category | jsonify }}{% endif %},"g":{{ post.tags | jsonify }}}{% unless forloop.last %},{% endunless %}
+{"t":{{ post.title | jsonify }},"u":{{ post.url | relative_url | jsonify }}{% if thumb %},"th":{{ thumb | relative_url | jsonify }}{% endif %},"d":{{ post.date | date: site.date_format | jsonify }}{% if post.category %},"c":{{ post.category | jsonify }}{% endif %}{% if post.subcategory %},"sc":{{ post.subcategory | jsonify }}{% endif %},"g":{{ post.tags | jsonify }}}{% unless forloop.last %},{% endunless %}
 {% endfor -%}
 ]
 </script>
@@ -155,12 +164,14 @@
   function cardMatchesTopic(c) {
     if (!topic) return true;
     if (norm(c.dataset.postCategory) === topic) return true;
+    if (norm(c.dataset.postSubcategory) === topic) return true;
     return norm(c.dataset.postTags).split(',').map(norm).indexOf(topic) !== -1;
   }
 
   function postMatchesTopic(p) {
     if (!topic) return true;
     if (norm(p.c) === topic) return true;
+    if (norm(p.sc) === topic) return true;
     return (p.g || []).map(norm).indexOf(topic) !== -1;
   }
 
@@ -184,6 +195,7 @@
       a.dataset.cardIndex = i;
       a.dataset.postTags = (p.g || []).join(',');
       a.dataset.postCategory = p.c || '';
+      a.dataset.postSubcategory = p.sc || '';
       if (i >= INITIAL_CARDS) a.hidden = true;
       if (p.th) {
         const thumb = document.createElement('div');

@@ -5,7 +5,8 @@ title: "[04 · Hiểu menu cà phê] : Espresso, Americano và cà phê đen"
 subtitle: "Ly nhỏ cô đọng hay ly đen để nhâm nhi? Phân biệt cách chiết xuất với việc thêm nước"
 banner-img: "/posts/2026/11/26/ca-phe-04-espresso/banner.jpg"
 cover-img: "/posts/2026/11/26/ca-phe-04-espresso/banner.jpg"
-category: "Uống Ngon"
+category: "Ẩm thực"
+subcategory: "Uống Ngon"
 tags: [Uống Ngon, Cà phê]
 series: "Hiểu menu cà phê"
 series_order: 4

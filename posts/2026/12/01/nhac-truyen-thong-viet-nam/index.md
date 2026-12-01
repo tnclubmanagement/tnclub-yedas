@@ -2,7 +2,7 @@
 layout: page
 title: "Nhạc truyền thống Việt Nam"
 subtitle: "3 bài về ba làn điệu đã được UNESCO ghi danh: quan họ, đờn ca tài tử và ca trù"
-banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A1c%20li%E1%BB%81n%20anh%20v%C3%A0%20li%E1%BB%81n%20ch%E1%BB%8B%20h%C3%A1t%20Quan%20H%E1%BB%8D.webp?width=1200"
+banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Quan%20Ho-Ensemble.JPG?width=1200"
 ---
 
 Ba làn điệu, ba vùng miền, ba cách người Việt ngân nga qua hàng trăm năm. Series này không phải bài khóa luận âm nhạc học — chỉ là phần nhìn lại đủ để lần tới nghe hội Lim, đờn kìm hay tiếng phách tre, mình biết đang nghe cái gì và vì sao nó quý.

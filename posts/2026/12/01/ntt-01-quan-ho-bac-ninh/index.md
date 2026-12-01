@@ -3,8 +3,8 @@ layout: post
 date: "2026-12-01 09:00:00 +0700"
 title: "[01 · Nhạc truyền thống Việt Nam] : Quan họ — hát để kết chạ"
 subtitle: "Làn điệu đối đáp giữa hai làng bên sông Cầu, được UNESCO ghi danh năm 2009"
-banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A1c%20li%E1%BB%81n%20anh%20v%C3%A0%20li%E1%BB%81n%20ch%E1%BB%8B%20h%C3%A1t%20Quan%20H%E1%BB%8D.webp?width=1200"
-cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A1c%20li%E1%BB%81n%20anh%20v%C3%A0%20li%E1%BB%81n%20ch%E1%BB%8B%20h%C3%A1t%20Quan%20H%E1%BB%8D.webp?width=1200"
+banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Quan%20Ho-Ensemble.JPG?width=1200"
+cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Quan%20Ho-Ensemble.JPG?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
 tags: [Nhạc truyền thống, Quan họ, Bắc Ninh, Miền Bắc, Di sản UNESCO]

@@ -68,9 +68,9 @@ Ngày 5/12/2013, UNESCO ghi danh "Nghệ thuật đờn ca tài tử trên nhạ
 <p class="video-caption"><em>"Dạ cổ hoài lang" của Cao Văn Lầu — bản ca do Hương Lan thể hiện. <a href="https://www.youtube.com/watch?v=QQ9S_vZl0bg" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
 
 <div class="video-embed">
-  <iframe src="https://www.youtube.com/embed/videoseries?list=PLaGx09R4_AhD-l8euzPvaFxiQJoZ6ummM" title="Độc tấu đờn kìm 20 Bài Tổ Đờn Ca Tài Tử Nam Bộ — Nhạc sư Ba Tu" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/ARGVddvBUeU" title="Cổ bản 34 câu — 20 bài bản Tổ đờn ca tài tử Nam Bộ" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
-<p class="video-caption"><em>Playlist độc tấu đờn kìm trọn "20 bài Tổ" của nhạc sư Ba Tu — bộ khung giai điệu nói trong bài. <a href="https://www.youtube.com/playlist?list=PLaGx09R4_AhD-l8euzPvaFxiQJoZ6ummM" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+<p class="video-caption"><em>Trọn "20 bài Tổ" (34 câu cổ bản) — bộ khung giai điệu nói trong bài. <a href="https://www.youtube.com/watch?v=ARGVddvBUeU" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
 
 <div class="video-embed">
   <iframe src="https://www.youtube.com/embed/J1tJwymi22g" title="Bậu ơi đừng khóc — Phi Nhung" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

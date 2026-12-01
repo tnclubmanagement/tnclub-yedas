@@ -813,27 +813,49 @@
   background: var(--ink);
 }
 
-/* Bài Văn hóa: mỗi mục (h2) là một cột riêng kiểu báo;
-   đoạn mở, gallery, video vẫn tràn ngang hai cột */
-@media (min-width: 768px) {
-  .post-style-timeline .blog-post.post-body {
-    columns: 2;
-    column-gap: 2.2rem;
-    column-rule: 1px solid var(--hairline);
+
+/* Bài Văn hóa: cột phụ "Thông tin nhanh" bên phải nội dung */
+@media (min-width: 992px) {
+  .post-columns.has-side {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 2rem;
+    align-items: start;
   }
-  .post-style-timeline .blog-post.post-body h2 {
-    break-before: column;
-    margin-top: 0.6rem;
+  .post-side-facts {
+    position: sticky;
+    top: 5.5rem;
   }
-  .post-style-timeline .blog-post.post-body > p:first-of-type,
-  .post-style-timeline .post-gallery,
-  .post-style-timeline .video-embed,
-  .post-style-timeline .blog-post.post-body > div {
-    column-span: all;
-  }
-  .post-style-timeline .blog-post.post-body figure,
-  .post-style-timeline .blog-post.post-body ul,
-  .post-style-timeline .blog-post.post-body ol {
-    break-inside: avoid;
-  }
+}
+.post-side-facts {
+  margin: 0.6rem 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--hairline);
+  border-top: 3px solid var(--ink);
+  border-radius: 10px;
+  background: var(--bg-light);
+}
+.post-facts-title {
+  margin: 0 0 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.post-facts-list {
+  margin: 0;
+}
+.post-facts-row {
+  padding: 0.45rem 0;
+  border-top: 1px dashed var(--hairline);
+}
+.post-facts-row dt {
+  font-size: 0.72rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.post-facts-row dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.9rem;
 }

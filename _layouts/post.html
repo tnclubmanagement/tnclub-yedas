@@ -63,6 +63,8 @@ layout: base
           </button>
         </div>
 
+        <div class="post-columns{% if page.category == "Văn hóa" %} has-side{% endif %}">
+        <div class="post-main">
         <article role="main" class="blog-post post-body">
           {% include athlete-card.html %}
           {{ content }}
@@ -102,6 +104,35 @@ layout: base
           {% endif %}
 
           {% include comments.html %}
+        </div>
+        </div>
+        {% if page.category == "Văn hóa" %}
+        <aside class="post-side-facts" aria-label="{{ s.facts.title }}">
+          <h2 class="post-facts-title">{{ s.facts.title }}</h2>
+          <dl class="post-facts-list">
+            <div class="post-facts-row">
+              <dt>{{ s.facts.category }}</dt>
+              <dd>{{ page.category }}{% if page.subcategory %} · {{ page.subcategory }}{% endif %}</dd>
+            </div>
+            {% if page.place_name %}
+            <div class="post-facts-row">
+              <dt>{{ s.facts.place }}</dt>
+              <dd><a href="{{ '/map/' | relative_url }}">{{ page.place_name }}</a></dd>
+            </div>
+            {% endif %}
+            {% if page.series %}
+            <div class="post-facts-row">
+              <dt>{{ s.facts.series }}</dt>
+              <dd><a href="{{ page.series_url | relative_url }}">{{ page.series }}</a></dd>
+            </div>
+            {% endif %}
+            <div class="post-facts-row">
+              <dt>{{ s.facts.date }}</dt>
+              <dd>{{ page.date | date: site.date_format }}</dd>
+            </div>
+          </dl>
+        </aside>
+        {% endif %}
         </div>
       </div>
     </div>

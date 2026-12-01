@@ -5,6 +5,7 @@
   <label class="home-search" data-tip="{{ s.filters.search_tip }}">
     <span class="sr-only">{{ s.filters.search_sr }}</span>
     <input type="search" id="home-post-search" placeholder="{{ s.filters.search_placeholder }}" autocomplete="off">
+    <span class="home-total" id="home-post-total" data-tip="{{ s.filters.total_tip }}" data-unit="{{ s.filters.posts_unit }}" aria-live="polite"></span>
   </label>
   <div class="home-display-mode" role="group" aria-label="{{ s.filters.display_label }}">
     <button type="button" class="home-mode-btn is-active" data-mode="grid" aria-label="{{ s.filters.grid }}" data-tip="{{ s.filters.grid }}" aria-pressed="true">
@@ -40,7 +41,6 @@
       "văn hóa": [{"v": "nhạc truyền thống", "l": {{ s.filters.trad_music | jsonify }}}]
     }</script>
   </div>
-  <span class="home-total" id="home-post-total" data-tip="{{ s.filters.total_tip }}" data-unit="{{ s.filters.posts_unit }}" aria-live="polite"></span>
 </div>
 
 <!-- role="list" needed so that `list-style: none` in Safari doesn't remove the list semantics -->

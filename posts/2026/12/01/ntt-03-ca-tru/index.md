@@ -72,6 +72,11 @@ Nhờ các câu lạc bộ (Ca trù Thăng Long, các đình sinh hoạt ở Hà
 </div>
 <p class="video-caption"><em>Tam tấu Ca trù Thăng Long — câu lạc bộ giữ nghề ca trù tại Hà Nội nhắc đến trong bài. <a href="https://www.youtube.com/watch?v=tRtoJ0DQ0T0" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
 
+<div class="video-embed">
+  <iframe src="https://www.youtube.com/embed/Llw9Q6akRo4" title="Lạc Trôi — Sơn Tùng M-TP" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-caption"><em>"Lạc trôi" — ca khúc trẻ kết hợp nhạc cụ dân tộc với future bass, hình ảnh cổ trang (hơn 280 triệu lượt xem). <a href="https://www.youtube.com/watch?v=Llw9Q6akRo4" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+
 ### Nguồn tham khảo
 
 - [UNESCO — Ca trù singing](https://ich.unesco.org/en/USL/ca-tr-singing-00309): danh sách bảo vệ khẩn cấp 2009.

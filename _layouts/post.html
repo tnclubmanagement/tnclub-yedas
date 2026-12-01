@@ -63,7 +63,11 @@ layout: base
           </button>
         </div>
 
-        <div class="post-columns{% if page.category == "Văn hóa" %} has-side{% endif %}">
+        {% assign show_facts = false %}
+        {% if page.category == "Văn hóa" or page.category == "Ẩm thực" %}
+          {% assign show_facts = true %}
+        {% endif %}
+        <div class="post-columns{% if show_facts %} has-side{% endif %}">
         <div class="post-main">
         <article role="main" class="blog-post post-body">
           {% include athlete-card.html %}
@@ -106,7 +110,7 @@ layout: base
           {% include comments.html %}
         </div>
         </div>
-        {% if page.category == "Văn hóa" %}
+        {% if show_facts %}
         {% assign words = content | strip_html | number_of_words %}
         {% assign read_min = words | divided_by: 200 | at_least: 1 %}
         <aside class="post-side-facts" aria-label="{{ s.facts.title }}">

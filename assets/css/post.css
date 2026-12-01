@@ -738,3 +738,77 @@
 @media (max-width: 700px) {
   .photo-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ================= Style bài theo chuyên mục =================
+   Gán tự động qua class trên <body> (xem _layouts/base.html):
+   Du lịch/Chụp ảnh → post-style-photo   (photo-essay)
+   Thể thao         → post-style-feature (magazine, dropcap)
+   Ẩm thực          → post-style-minimal (sạch, tập trung đọc)
+   Văn hóa          → post-style-timeline(kiểu báo chí) */
+
+/* --- Du lịch / Chụp ảnh: photo-essay --- */
+.post-style-photo .blog-post.post-body figure img,
+.post-style-photo .post-gallery figure img {
+  border-radius: 14px;
+}
+.post-style-photo .blog-post.post-body figcaption {
+  font-size: 0.75rem;
+  letter-spacing: 0.01em;
+}
+.post-style-photo .blog-post.post-body h2 {
+  border-bottom: 0;
+  margin-top: 2.2rem;
+}
+
+/* --- Thể thao: magazine / feature --- */
+.post-style-feature .blog-post.post-body > p:first-of-type::first-letter {
+  float: left;
+  font-size: 3.1rem;
+  line-height: 0.88;
+  padding: 0.08em 0.14em 0 0;
+  font-weight: 800;
+  color: var(--accent-secondary);
+}
+.post-style-feature .blog-post.post-body h2 {
+  border-bottom: 0;
+  border-left: 4px solid var(--accent-secondary);
+  padding-left: 0.7rem;
+}
+.post-style-feature .blog-post.post-body h2::before {
+  display: none;
+}
+
+/* --- Ẩm thực: minimal, tập trung đọc --- */
+.post-style-minimal .blog-post.post-body {
+  font-size: 0.98rem;
+}
+.post-style-minimal .blog-post.post-body h2 {
+  font-size: 1.18rem;
+  margin-top: 2rem;
+}
+.post-style-minimal .blog-post.post-body figure img,
+.post-style-minimal .post-gallery figure img {
+  border: 1px solid var(--hairline);
+  box-shadow: none;
+}
+.post-style-minimal .blog-post.post-body img:hover,
+.post-style-minimal .blog-post.post-body figure img:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* --- Văn hóa: báo chí / ký sự --- */
+.post-style-timeline .blog-post.post-body > p:first-of-type {
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+.post-style-timeline .blog-post.post-body h2 {
+  font-size: 1.08rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--ink);
+}
+.post-style-timeline .blog-post.post-body h2::before {
+  border-radius: 0;
+  background: var(--ink);
+}

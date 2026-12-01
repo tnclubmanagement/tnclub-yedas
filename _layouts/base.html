@@ -25,7 +25,16 @@ common-js:
      tải font ngoài, đúng tinh thần "Apple-style" + nhanh hơn. -->
 {% include head.html %}
 
-<body>
+{% comment %}Style bài viết tự động theo chuyên mục: Du lịch/Chụp ảnh = photo-essay,
+Thể thao = magazine, Ẩm thực = minimal, Văn hóa = báo chí.{% endcomment %}
+{% assign post_style = "" %}
+{% if page.layout == "post" %}
+  {% if page.subcategory == "Chụp ảnh" or page.category == "Du lịch" %}{% assign post_style = "post-style-photo" %}
+  {% elsif page.category == "Thể thao" %}{% assign post_style = "post-style-feature" %}
+  {% elsif page.category == "Ẩm thực" %}{% assign post_style = "post-style-minimal" %}
+  {% elsif page.category == "Văn hóa" %}{% assign post_style = "post-style-timeline" %}{% endif %}
+{% endif %}
+<body{% if post_style != "" %} class="{{ post_style }}"{% endif %}>
 
   {% include gtm_body.html %}
 

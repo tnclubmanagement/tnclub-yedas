@@ -36,6 +36,14 @@
       "pattern": "^(/|https?://)"
     },
     "category": { "type": "string" },
+    "author": {
+      "type": "string",
+      "description": "Tên tác giả hiển thị ở sidebar Thông tin nhanh; mặc định site.author."
+    },
+    "heritage": {
+      "type": "string",
+      "description": "Ghi danh di sản, VD 'UNESCO 2009 · Di sản đại diện' — hiện ở sidebar Thông tin nhanh."
+    },
     "subcategory": {
       "type": "string",
       "description": "Chuyên mục con trong category, VD category 'Ẩm thực' + subcategory 'Uống Ngon'."

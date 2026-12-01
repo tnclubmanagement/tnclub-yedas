@@ -7,6 +7,7 @@ banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Quan%20Ho-Ensem
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Quan%20Ho-Ensemble.JPG?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+heritage: "UNESCO 2009 · Di sản đại diện"
 tags: [Nhạc truyền thống, Quan họ, Bắc Ninh, Miền Bắc, Di sản UNESCO]
 series: "Nhạc truyền thống Việt Nam"
 series_order: 1

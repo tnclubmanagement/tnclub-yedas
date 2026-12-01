@@ -7,6 +7,7 @@ banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20tr%C3%B9%2
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20tr%C3%B9%20performance.jpg?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+heritage: "UNESCO 2009 · Cần bảo vệ khẩn cấp"
 tags: [Nhạc truyền thống, Ca trù, Hà Nội, Miền Bắc, Di sản UNESCO]
 series: "Nhạc truyền thống Việt Nam"
 series_order: 3

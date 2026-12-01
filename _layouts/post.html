@@ -107,13 +107,29 @@ layout: base
         </div>
         </div>
         {% if page.category == "Văn hóa" %}
+        {% assign words = content | strip_html | number_of_words %}
+        {% assign read_min = words | divided_by: 200 | at_least: 1 %}
         <aside class="post-side-facts" aria-label="{{ s.facts.title }}">
           <h2 class="post-facts-title">{{ s.facts.title }}</h2>
           <dl class="post-facts-list">
             <div class="post-facts-row">
+              <dt>{{ s.facts.author }}</dt>
+              <dd>{{ page.author | default: site.author }}</dd>
+            </div>
+            <div class="post-facts-row">
+              <dt>{{ s.facts.reading }}</dt>
+              <dd>{{ s.facts.minutes_fmt | replace: '%1', read_min }}</dd>
+            </div>
+            <div class="post-facts-row">
               <dt>{{ s.facts.category }}</dt>
               <dd>{{ page.category }}{% if page.subcategory %} · {{ page.subcategory }}{% endif %}</dd>
             </div>
+            {% if page.heritage %}
+            <div class="post-facts-row post-facts-heritage">
+              <dt>{{ s.facts.heritage }}</dt>
+              <dd>{{ page.heritage }}</dd>
+            </div>
+            {% endif %}
             {% if page.place_name %}
             <div class="post-facts-row">
               <dt>{{ s.facts.place }}</dt>

@@ -7,6 +7,7 @@ banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%B4%20h%C3%
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%B4%20h%C3%ACnh%20%C4%91%E1%BB%9Dn%20ca%20t%C3%A0i%20t%E1%BB%AD.jpg?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+heritage: "UNESCO 2013 · Di sản đại diện"
 tags: [Nhạc truyền thống, Đờn ca tài tử, Bạc Liêu, Miền Nam, Di sản UNESCO]
 series: "Nhạc truyền thống Việt Nam"
 series_order: 2

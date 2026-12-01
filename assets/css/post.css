@@ -812,3 +812,23 @@
   border-radius: 0;
   background: var(--ink);
 }
+
+/* Bài Văn hóa: văn chảy 2 cột kiểu báo, h2/ảnh/gallery tràn ngang */
+@media (min-width: 768px) {
+  .post-style-timeline .blog-post.post-body {
+    columns: 2;
+    column-gap: 2.2rem;
+    column-rule: 1px solid var(--hairline);
+  }
+  .post-style-timeline .blog-post.post-body > p:first-of-type,
+  .post-style-timeline .blog-post.post-body h2,
+  .post-style-timeline .blog-post.post-body h3,
+  .post-style-timeline .post-gallery,
+  .post-style-timeline .video-embed,
+  .post-style-timeline .blog-post.post-body > div {
+    column-span: all;
+  }
+  .post-style-timeline .blog-post.post-body figure {
+    break-inside: avoid;
+  }
+}

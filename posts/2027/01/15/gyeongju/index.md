@@ -68,7 +68,7 @@ Tại hồ Wolji, hạ nhẹ phơi sáng để giữ chi tiết lầu gỗ. Đ�
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Những gò lăng mộ phủ cỏ tại Daereungwon ở Gyeongju" loading="lazy"><figcaption>Daereungwon — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-gyeongju-noi-tieng-va-nhung-trai-nghiem-doc-dao-v17569.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Lầu gỗ cung Donggung phản chiếu trên mặt hồ Wolji" loading="lazy"><figcaption>Donggung và Wolji — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-gyeongju-noi-tieng-va-nhung-trai-nghiem-doc-dao-v17569.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

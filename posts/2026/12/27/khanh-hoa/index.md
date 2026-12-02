@@ -74,7 +74,7 @@ Nhóm đá chồng chất kỳ vĩ nhìn ra vịnh; tắm bùn khoáng Tháp Bà
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ site.baseurl }}/posts/2026/12/27/khanh-hoa/img3.webp" alt="Bãi biển Nha Trang"><figcaption>Bãi biển Nha Trang (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/27/khanh-hoa/img4.webp" alt="Toàn cảnh bờ biển Nha Trang"><figcaption>Toàn cảnh bờ biển Nha Trang (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/27/khanh-hoa/img5.webp" alt="Vịnh Nha Trang nhìn từ trên cao"><figcaption>Vịnh Nha Trang nhìn từ trên cao (ảnh: Vietravel)</figcaption></figure>

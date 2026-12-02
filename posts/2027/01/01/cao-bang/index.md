@@ -75,7 +75,7 @@ Chụp thác bằng camera chính, giảm sáng nhẹ để giữ chi tiết vù
 
 {% assign photo_titles = "Thác Bản Giốc bên cánh đồng lúa chín|Những tầng nước trắng xóa tại Bản Giốc|Thạch nhũ trong động Ngườm Ngao|Chùa Phật Tích Trúc Lâm giữa núi rừng|Nếp nhà đá ở làng Khuổi Ky|Làng nghề truyền thống vùng Cao Bằng|Bánh cuốn Cao Bằng ăn cùng nước dùng|Vịt quay bảy vị Cao Bằng" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/tin-tuc-du-lich/thac-ban-gioc-v18597.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
   <figure><img src="{{ page.url | append: photo_file | relative_url }}" alt="{{ photo_title | escape }}" loading="lazy"><figcaption>{{ photo_title }} — <a href="{{ photo_source }}" target="_blank" rel="noopener">Nguồn: Vietravel</a>.</figcaption></figure>

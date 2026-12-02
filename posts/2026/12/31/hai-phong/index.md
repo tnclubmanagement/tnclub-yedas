@@ -75,7 +75,7 @@ Trên vịnh, giữ đường chân trời thẳng và lau ống kính thường
 
 {% assign photo_titles = "Vịnh Lan Hạ với nước xanh và đảo đá vôi|Cầu Hoàng Văn Thụ rực sáng về đêm|Hoa phượng đỏ bên sông Hải Phòng|Quần đảo Cát Bà và những làng bè|Bãi biển Đồ Sơn dưới trời xanh|Kiến trúc chùa Dư Hàng|Bánh đa cua Hải Phòng|Đền thờ trên đảo Hòn Dấu" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/kinh-nghiem-du-lich/du-lich-hai-phong.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
   <figure><img src="{{ page.url | append: photo_file | relative_url }}" alt="{{ photo_title | escape }}" loading="lazy"><figcaption>{{ photo_title }} — <a href="{{ photo_source }}" target="_blank" rel="noopener">Nguồn: Vietravel</a>.</figcaption></figure>

@@ -67,7 +67,7 @@ Trong không gian tín ngưỡng, đọc quy định trước khi giơ máy. Ch�
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Pháo đài An Bình và tháp quan sát tại Đài Nam" loading="lazy"><figcaption>Pháo đài An Bình — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Kiến trúc truyền thống tại tháp Xích Khảm" loading="lazy"><figcaption>Xích Khảm — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

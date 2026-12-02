@@ -74,7 +74,7 @@ Nghe ca Huế trên thuyền rồng dọc sông Hương, ngắm tháp Phước D
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ site.baseurl }}/posts/2026/12/25/hue/img3.webp" alt="Cố đô Huế nhìn từ trên cao"><figcaption>Cố đô Huế nhìn từ trên cao (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/25/hue/img4.webp" alt="Bên trong Đại Nội"><figcaption>Bên trong Đại Nội (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/25/hue/img5.webp" alt="Đường sắt qua đèo Hải Vân"><figcaption>Đường sắt qua đèo Hải Vân (ảnh: Vietravel)</figcaption></figure>

@@ -80,7 +80,7 @@ Với mặt tiền kiến trúc, đứng đủ xa và giữ điện thoại th�
 {% assign photo_credits = "Nguồn: Vietravel|@anron.lva, qua Vietravel|Phạm Nguyễn/Báo Tiền Phong, qua Vietravel|Hải Long/Báo Dân Trí, qua Vietravel|@hoatay87, qua Vietravel|@tktmo, qua Vietravel|Nguồn: Vietravel|Nguồn: Vietravel" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/tin-tuc-du-lich/du-lich-tp-ho-chi-minh-le-30-4-diem-den-lich-su-van-hoa-v16830.aspx" %}
 {% assign weekend_source = "https://travel.com.vn/tin-tuc-du-lich/du-lich-thanh-pho-ho-chi-minh-cuoi-tuan-di-dau-trai-nghiem-moi-v17611.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
 {% assign image_source = photo_source %}{% if forloop.first or forloop.index0 == 6 %}{% assign image_source = weekend_source %}{% elsif forloop.last %}{% assign image_source = "https://travel.com.vn/tin-tuc-du-lich/trai-nghiem-cuoc-song-day-sac-mau-tai-sai-gon-v14528.aspx" %}{% endif %}

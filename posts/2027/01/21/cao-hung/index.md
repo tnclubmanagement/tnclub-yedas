@@ -67,7 +67,7 @@ Tại Đầm Liên Trì, mặt nước giúp khung hình bớt rối. Chọn m�
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Đại Phật và tám bảo tháp tại Fo Guang Shan Buddha Museum" loading="lazy"><figcaption>Fo Guang Shan Buddha Museum — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Tháp Long Hổ bên Đầm Liên Trì tại Cao Hùng" loading="lazy"><figcaption>Đầm Liên Trì — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

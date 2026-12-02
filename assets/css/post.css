@@ -119,17 +119,8 @@
   display: none;
 }
 
-.post-compact-view .post-body > .photo-grid,
 .post-compact-view .post-body > .post-gallery {
   display: grid;
-}
-
-.post-compact-view .post-body > .post-gallery.gallery-mode-stack {
-  display: block;
-}
-
-.post-compact-view .post-body > .post-gallery.gallery-mode-masonry {
-  display: block;
 }
 
 .post-compact-view .post-body > .post-gallery.gallery-mode-film {
@@ -216,80 +207,6 @@
   color: var(--accent-secondary);
 }
 
-.post-gallery.gallery-mode-single {
-  grid-template-columns: minmax(0, 640px);
-  justify-content: center;
-}
-
-.post-gallery.gallery-mode-single img {
-  aspect-ratio: auto;
-  max-height: 720px;
-}
-
-.post-gallery.gallery-mode-stack {
-  position: relative;
-  display: block;
-  min-height: 520px;
-  padding: 0.5rem 0;
-}
-
-.post-gallery.gallery-mode-stack figure {
-  position: relative;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: min(58%, 400px);
-  margin: 0;
-  border: 6px solid #fff;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
-}
-
-.post-gallery.gallery-mode-stack figure:first-child {
-  transform: translate(-50%, -50%) translateX(-42%) rotate(-10deg);
-  z-index: var(--z-layer-1);
-}
-
-.post-gallery.gallery-mode-stack figure:nth-child(2) {
-  transform: translate(-50%, -50%) translateX(-20%) rotate(6deg);
-  z-index: var(--z-layer-2);
-}
-
-.post-gallery.gallery-mode-stack figure:nth-child(3) {
-  transform: translate(-50%, -50%) rotate(-2deg);
-  z-index: var(--z-layer-3);
-}
-
-.post-gallery.gallery-mode-stack figure:nth-child(4) {
-  transform: translate(-50%, -50%) translateX(20%) rotate(8deg);
-  z-index: var(--z-layer-2);
-}
-
-.post-gallery.gallery-mode-stack figure:nth-child(n+5) {
-  transform: translate(-50%, -50%) translateX(40%) rotate(-7deg);
-  z-index: var(--z-layer-1);
-}
-
-.post-gallery.gallery-mode-stack figcaption {
-  background: #fff;
-}
-
-.post-gallery.gallery-mode-masonry {
-  display: block;
-  column-count: 3;
-  column-gap: 0.75rem;
-}
-
-.post-gallery.gallery-mode-masonry figure {
-  display: inline-block;
-  width: 100%;
-  margin: 0 0 0.75rem;
-  break-inside: avoid;
-}
-
-.post-gallery.gallery-mode-masonry img {
-  aspect-ratio: auto;
-}
-
 .post-gallery.gallery-mode-film {
   display: flex;
   overflow-x: auto;
@@ -337,22 +254,6 @@
 
 .post-gallery.gallery-mode-compare figure {
   position: relative;
-}
-
-@media (max-width: 700px) {
-  .post-gallery.gallery-mode-masonry {
-    column-count: 2;
-  }
-}
-
-@media (max-width: 700px) {
-  .post-gallery.gallery-mode-stack {
-    min-height: 400px;
-  }
-
-  .post-gallery.gallery-mode-stack figure {
-    width: min(64%, 300px);
-  }
 }
 
 .post-gallery figure {
@@ -472,16 +373,6 @@
 [data-theme="dark"] .gallery-mode-btn.is-active,
 [data-theme="dark"] .gallery-mode-btn:hover {
   background: rgba(41, 151, 255, 0.18);
-}
-
-/* Khung ảnh "polaroid" trong gallery stack: viền trắng + caption trắng đang
-   gán cứng - chuyển sang bề mặt theo theme */
-[data-theme="dark"] .post-gallery.gallery-mode-stack figure {
-  border-color: var(--surface);
-}
-
-[data-theme="dark"] .post-gallery.gallery-mode-stack figcaption {
-  background: var(--surface);
 }
 
 /* ---------- Typography nội dung bài viết (.post-body) ---------- */
@@ -717,34 +608,6 @@
   color: var(--muted);
 }
 
-/* Lưới thư viện ảnh trong bài du lịch */
-.photo-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.8rem;
-  margin: 1rem 0 1.5rem;
-  clear: both;
-}
-
-.photo-grid figure {
-  margin: 0;
-}
-
-.photo-grid figure img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border-radius: 10px;
-}
-
-.photo-grid figcaption {
-  font-size: 0.75rem;
-  text-align: center;
-}
-
-@media (max-width: 700px) {
-  .photo-grid { grid-template-columns: repeat(2, 1fr); }
-}
 
 /* ================= Style bài theo chuyên mục =================
    Gán tự động qua class trên <body> (xem _layouts/base.html):

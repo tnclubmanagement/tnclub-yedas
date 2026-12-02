@@ -67,7 +67,7 @@ Tại Dotonbori, lau ống kính rồi chạm lấy sáng vào bảng hiệu đ�
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Lâu đài Osaka phía trên tường đá và hào nước" loading="lazy"><figcaption>Lâu đài Osaka — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/kinh-nghiem-du-lich-osaka-v15470.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Biển hiệu Glico và ánh đèn phản chiếu trên kênh Dotonbori" loading="lazy"><figcaption>Dotonbori về đêm — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/kinh-nghiem-du-lich-osaka-v15470.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

@@ -69,9 +69,6 @@
       controls.className = "gallery-controls";
       controls.innerHTML = '<span>Hiển thị</span>' +
         '<button type="button" class="gallery-mode-btn is-active" data-mode="grid" title="Hiển thị dạng lưới">Lưới</button>' +
-        '<button type="button" class="gallery-mode-btn" data-mode="single" title="Xem từng ảnh một">Từng ảnh</button>' +
-        '<button type="button" class="gallery-mode-btn" data-mode="stack" title="Xếp chồng các ảnh">Xếp chồng</button>' +
-        '<button type="button" class="gallery-mode-btn" data-mode="masonry" title="Hiển thị kiểu masonry">Masonry</button>' +
         '<button type="button" class="gallery-mode-btn" data-mode="film" title="Xem dạng dải phim ngang">Film strip</button>';
       if (gallery.querySelectorAll("figure").length === 2) {
         controls.innerHTML += '<button type="button" class="gallery-mode-btn" data-mode="compare" title="So sánh 2 ảnh cạnh nhau">So sánh</button>';
@@ -81,7 +78,7 @@
       controls.querySelectorAll(".gallery-mode-btn").forEach(function (button) {
         button.addEventListener("click", function () {
           var mode = button.dataset.mode;
-          ["single", "stack", "masonry", "film", "compare"].forEach(function (name) {
+          ["film", "compare"].forEach(function (name) {
             gallery.classList.toggle("gallery-mode-" + name, mode === name);
           });
           controls.querySelectorAll(".gallery-mode-btn").forEach(function (item) {

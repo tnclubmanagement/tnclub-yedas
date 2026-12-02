@@ -68,7 +68,7 @@ Với cảnh thu, thử giảm sáng nhẹ để giữ chi tiết vùng trời. 
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ '/posts/2027/01/09/han-quoc/cover.jpg' | relative_url }}" alt="Cung điện Gyeongbokgung giữa sắc lá mùa thu" loading="lazy"><figcaption>Gyeongbokgung mùa thu — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-seoul-mua-thu-ngam-la-do-v17810.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ '/posts/2027/01/09/han-quoc/kyung-hee.jpg' | relative_url }}" alt="Kiến trúc và cây lá mùa thu tại Đại học Kyung Hee" loading="lazy"><figcaption>Đại học Kyung Hee — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-seoul-mua-thu-ngam-la-do-v17810.aspx" target="_blank" rel="noopener">Vietravel</a>; kiểm tra quy định ra vào trước khi ghé.</figcaption></figure>
 </div>

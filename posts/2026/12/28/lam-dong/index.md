@@ -74,7 +74,7 @@ Datanla với máng trượt alpine coaster xuyên rừng; Pongour — "Nam thi�
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ site.baseurl }}/posts/2026/12/28/lam-dong/img3.webp" alt="Cảnh quan Đà Lạt"><figcaption>Cảnh quan Đà Lạt (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/28/lam-dong/img4.webp" alt="Đà Lạt nhìn từ trên cao"><figcaption>Đà Lạt nhìn từ trên cao (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/28/lam-dong/img5.webp" alt="Thành phố Bảo Lộc"><figcaption>Thành phố Bảo Lộc (ảnh: Vietravel)</figcaption></figure>

@@ -72,7 +72,7 @@ Với Taipei 101, dùng camera 1×, giữ máy thẳng và tìm đường dẫn 
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Taipei 101 trên đường chân trời Đài Bắc lúc hoàng hôn" loading="lazy"><figcaption>Taipei 101 — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Bảo tàng Cung điện Quốc gia Đài Loan giữa núi xanh" loading="lazy"><figcaption>Bảo tàng Cung điện Quốc gia — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

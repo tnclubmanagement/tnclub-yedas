@@ -68,7 +68,7 @@ Với Taipei 101, thử tìm một khung hình có đường phố hoặc hàng 
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ '/posts/2027/01/10/dai-loan/cover.jpg' | relative_url }}" alt="Đường chân trời Đài Bắc với tháp Taipei 101 về đêm" loading="lazy"><figcaption>Đài Bắc về đêm — <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Nguồn đăng: Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ '/posts/2027/01/10/dai-loan/cuu-phan.jpg' | relative_url }}" alt="Nhà cổ và những dãy đèn lồng đỏ tại Cửu Phần" loading="lazy"><figcaption>Phố cổ Cửu Phần — <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Nguồn đăng: Vietravel</a>.</figcaption></figure>
 </div>

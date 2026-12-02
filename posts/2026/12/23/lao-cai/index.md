@@ -74,7 +74,7 @@ Chợ phiên lớn nhất vùng cao mỗi sáng Chủ nhật — nơi hội tụ
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ site.baseurl }}/posts/2026/12/23/lao-cai/img3.webp" alt="Bản Cát Cát"><figcaption>Bản Cát Cát (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/23/lao-cai/img4.webp" alt="Thị trấn Sa Pa trong mây"><figcaption>Thị trấn Sa Pa trong mây (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/23/lao-cai/img5.webp" alt="Đỉnh Fansipan"><figcaption>Đỉnh Fansipan (ảnh: Vietravel)</figcaption></figure>

@@ -74,7 +74,7 @@ Công viên địa chất toàn cầu UNESCO — ruộng đá, phố cổ Đồn
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ site.baseurl }}/posts/2026/12/22/ha-giang/img3.webp" alt="Sông Nho Quế xanh ngọc giữa hẻm Tu Sản"><figcaption>Sông Nho Quế xanh ngọc giữa hẻm Tu Sản (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/22/ha-giang/img4.webp" alt="Mùa hoa tam giác mạch"><figcaption>Mùa hoa tam giác mạch (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/22/ha-giang/img5.webp" alt="Cung đèo vùng cao Hà Giang"><figcaption>Cung đèo vùng cao Hà Giang (ảnh: Vietravel)</figcaption></figure>

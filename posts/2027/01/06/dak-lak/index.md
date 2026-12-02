@@ -79,7 +79,7 @@ Nhà dài có vùng sáng tối chênh nhau rõ. Chạm lấy sáng vào phần 
 {% assign photo_titles = "Bình minh và thuyền độc mộc trên hồ Lắk|Không gian Bảo tàng Thế giới Cà phê|Văn hóa cà phê tại Làng cà phê Trung Nguyên|Thác Dray Nur giữa đại ngàn|Mặt hồ Ea Kao trong xanh|Đi bộ dưới tán rừng Yok Đôn|Khám phá hệ sinh thái rừng Yok Đôn|Gà nướng, món ăn đậm vị Tây Nguyên" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-buon-ma-thuot-v14987.aspx" %}
 {% assign summer_source = "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-buon-ma-thuot-mua-he-va-nhung-trai-nghiem-hap-dan-v17206.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
 {% assign image_source = photo_source %}{% if forloop.index0 > 4 %}{% assign image_source = summer_source %}{% endif %}

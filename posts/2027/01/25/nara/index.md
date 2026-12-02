@@ -68,7 +68,7 @@ Một khung có cả cây, lối đi và hươu giúp kể chuyện Nara hơn �
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Hươu sao dưới những tán cây mùa thu tại công viên Nara" loading="lazy"><figcaption>Công viên Nara mùa thu — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-nhat-ban-mua-thu-kinh-nghiem-dia-diem-lich-trinh-v17787.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Ảnh ghép các góc hồ nước và cây lá thu tại vườn Isuien" loading="lazy"><figcaption>Ảnh ghép vườn Isuien — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/ngam-la-do-nhat-ban-v18382.aspx%26campaign%3DJNTO" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

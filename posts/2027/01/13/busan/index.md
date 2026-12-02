@@ -67,7 +67,7 @@ Tại Gwangalli, giữ đường chân trời thẳng và giảm sáng nhẹ đ�
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Bãi biển Busan với cầu Gwangandaegyo phía xa" loading="lazy"><figcaption>Biển và cầu tại Busan — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-han-quoc-2025-di-dau-an-gi-v17518.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Những ngôi nhà nhiều màu trên sườn dốc Gamcheon" loading="lazy"><figcaption>Làng văn hóa Gamcheon — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-han-quoc-2025-di-dau-an-gi-v17518.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

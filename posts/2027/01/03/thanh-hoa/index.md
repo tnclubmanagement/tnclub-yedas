@@ -77,7 +77,7 @@ Chụp ruộng từ vị trí cao có lối đi an toàn, lấy bờ ruộng là
 
 {% assign photo_titles = "Biển mây và ruộng bậc thang Pù Luông|Mùa lúa bên bản Đôn|Các tầng nước tại thác Hiêu|Nhà sàn bên ruộng lúa ở Kho Mường|Thành nhà Hồ giữa đồng xanh|Khu di tích Lam Kinh nhìn từ trên cao|Bờ biển Sầm Sơn|Hồ Sông Mực trong Vườn quốc gia Bến En" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/tin-tuc-du-lich/du-lich-thanh-hoa-kham-pha-vung-dat-dia-linh-nhan-kiet-voi-nhung-diem-den-noi-bat-v17584.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
   <figure><img src="{{ page.url | append: photo_file | relative_url }}" alt="{{ photo_title | escape }}" loading="lazy"><figcaption>{{ photo_title }} — <a href="{{ photo_source }}" target="_blank" rel="noopener">Nguồn: Vietravel</a>.</figcaption></figure>

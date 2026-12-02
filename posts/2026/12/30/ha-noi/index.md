@@ -74,7 +74,7 @@ Hai điểm này bổ sung chiều sâu lịch sử cho chuyến đi. Không nê
 
 {% assign photo_titles = "Hồ Gươm và Tháp Rùa soi bóng xuống mặt nước|Phố cổ Hà Nội với những ngôi nhà vàng|Khuê Văn Các tại Văn Miếu – Quốc Tử Giám|Đoan Môn, Hoàng thành Thăng Long|Chùa Trấn Quốc bên hồ Tây|Hoàng hôn trên cầu Long Biên|Kiến trúc Nhà thờ Lớn Hà Nội|Sắc màu phố Hàng Mã" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-ha-noi-v18484.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
   <figure><img src="{{ page.url | append: photo_file | relative_url }}" alt="{{ photo_title | escape }}" loading="lazy"><figcaption>{{ photo_title }} — <a href="{{ photo_source }}" target="_blank" rel="noopener">Nguồn: Vietravel</a>.</figcaption></figure>

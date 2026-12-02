@@ -73,7 +73,7 @@ Trên thuyền, chụp ở góc nhìn ngang tầm mắt và chờ khoảng nư�
 
 {% assign photo_titles = "Đi thuyền giữa núi đá vôi Tràng An|Tam Cốc mùa lúa chín trên sông Ngô Đồng|Đường lên đỉnh Ngọa Long tại Hang Múa|Chùa Bái Đính nhìn từ trên cao|Lối vào đền cổ ở Cố đô Hoa Lư|Cầu đá và cổng chùa Bích Động|Cây cổ thụ trong rừng Cúc Phương|Phố cổ Hoa Lư lung linh về đêm" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/tin-tuc-du-lich/dia-diem-du-lich-ninh-binh-v17760.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
   <figure><img src="{{ page.url | append: photo_file | relative_url }}" alt="{{ photo_title | escape }}" loading="lazy"><figcaption>{{ photo_title }} — <a href="{{ photo_source }}" target="_blank" rel="noopener">Nguồn: Vietravel</a>.</figcaption></figure>

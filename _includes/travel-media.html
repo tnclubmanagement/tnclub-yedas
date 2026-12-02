@@ -1,5 +1,5 @@
 {% if include.kind == 'photos' %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo in page.travel_photos %}
   {% if forloop.first %}{% assign photo_file = 'cover.jpg' %}{% else %}{% assign photo_file = 'photo-' | append: forloop.index | append: '.jpg' %}{% endif %}
   {% assign photo_source = photo[2] | default: page.photo_source %}

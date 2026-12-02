@@ -74,7 +74,7 @@ Bãi biển từng được Forbes bình chọn một trong những bãi biển 
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ site.baseurl }}/posts/2026/12/26/da-nang/img3.webp" alt="Cầu Rồng"><figcaption>Cầu Rồng — biểu tượng của Đà Nẵng (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/26/da-nang/img4.webp" alt="Khu du lịch Bà Nà Hills"><figcaption>Khu du lịch Bà Nà Hills (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/26/da-nang/img5.webp" alt="Đà Nẵng lúc hoàng hôn"><figcaption>Đà Nẵng lúc hoàng hôn (ảnh: Vietravel)</figcaption></figure>

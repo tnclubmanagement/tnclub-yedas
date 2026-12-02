@@ -65,7 +65,7 @@ Dùng camera 1× ở sân cung điện và bật lưới để giữ cột thẳ
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Kiến trúc cung điện Gyeongbokgung tại Seoul" loading="lazy"><figcaption>Gyeongbokgung — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-han-quoc-2025-di-dau-an-gi-v17518.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Những mái nhà hanok trong khu Bukchon" loading="lazy"><figcaption>Bukchon Hanok — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-han-quoc-2025-di-dau-an-gi-v17518.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

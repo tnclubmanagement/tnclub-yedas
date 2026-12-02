@@ -69,7 +69,7 @@ Chụp phố đêm bằng camera 1×, giữ máy chắc và giảm sáng nhẹ n
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ '/posts/2027/01/11/nhat-ban/cover.jpg' | relative_url }}" alt="Người đi bộ băng qua giao lộ Shibuya trước ga tàu ở Tokyo" loading="lazy"><figcaption>Giao lộ Shibuya, Tokyo — <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-nhat-ban.aspx" target="_blank" rel="noopener">Nguồn đăng: Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ '/posts/2027/01/11/nhat-ban/van-hoa.jpg' | relative_url }}" alt="Ảnh ghép ngắm hoa anh đào, trà đạo, sushi và lễ hội cosplay tại Nhật Bản" loading="lazy"><figcaption>Ảnh ghép các nét văn hóa Nhật Bản — <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-nhat-ban.aspx" target="_blank" rel="noopener">Nguồn đăng: Vietravel</a>.</figcaption></figure>
 </div>

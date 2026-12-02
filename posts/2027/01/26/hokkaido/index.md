@@ -68,7 +68,7 @@ Mang giày phù hợp mặt trơn, dừng ở chỗ đứng vững rồi mới c
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Cảnh Sapporo trong hành trình mùa đông Hokkaido" loading="lazy"><figcaption>Sapporo mùa đông — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/sapporo-mua-dong-v18533.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Không gian công viên Odori ở Sapporo vào mùa tuyết" loading="lazy"><figcaption>Odori mùa đông — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/sapporo-mua-dong-v18533.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

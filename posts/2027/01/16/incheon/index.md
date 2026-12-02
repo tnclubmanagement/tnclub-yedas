@@ -66,7 +66,7 @@ Tại Songdo, giữ điện thoại thẳng để các tòa nhà không đổ ng
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Cổng chào màu đỏ tại Chinatown Incheon vào mùa hoa anh đào" loading="lazy"><figcaption>Chinatown Incheon — ảnh sưu tầm, theo <a href="http://travel.com.vn/tin-tuc-du-lich/du-lich-incheon-va-nhung-trai-nghiem-khong-the-bo-lo-v14800.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Kênh nước và cao ốc tại Songdo Central Park" loading="lazy"><figcaption>Songdo Central Park — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-han-quoc-2025-di-dau-an-gi-v17518.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

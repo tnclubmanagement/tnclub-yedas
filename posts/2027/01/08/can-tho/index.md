@@ -77,7 +77,7 @@ Trên ghe, giữ máy bằng dây đeo và chụp khi đã ngồi vững. Lấy 
 
 {% assign photo_titles = "Cần Thơ bên sông Hậu lúc hoàng hôn|Nhịp mua bán tại chợ nổi Cái Răng|Bến Ninh Kiều lung linh về đêm|Cầu đi bộ Ninh Kiều và đài hoa sen|Mặt tiền chùa Ông với sắc đỏ đặc trưng|Kiến trúc Nhà cổ Bình Thủy|Những ghe trái cây đầy sắc màu ở Cái Răng|Lối đi dưới vườn cây Phong Điền" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/kinh-nghiem-du-lich/du-lich-can-tho.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
   <figure><img src="{{ page.url | append: photo_file | relative_url }}" alt="{{ photo_title | escape }}" loading="lazy"><figcaption>{{ photo_title }} — <a href="{{ photo_source }}" target="_blank" rel="noopener">Nguồn: Vietravel</a>.</figcaption></figure>

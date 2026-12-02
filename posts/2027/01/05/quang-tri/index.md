@@ -74,7 +74,7 @@ Dành hai ngày đầu cho tuyến Hiền Lương, Vịnh Mốc và Thành cổ 
 
 {% assign photo_titles = "Đôi bờ Hiền Lương – Bến Hải nhìn từ trên cao|Cổng Thành cổ Quảng Trị|Bên trong địa đạo Vịnh Mốc|Thuyền trên sông Son trước động Phong Nha|Thạch nhũ trong động Thiên Đường|Sông Chày xanh ngọc giữa núi rừng|Bãi biển Cửa Tùng|Đảo Cồn Cỏ giữa biển xanh" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/kinh-nghiem-du-lich/du-lich-quang-tri.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
   <figure><img src="{{ page.url | append: photo_file | relative_url }}" alt="{{ photo_title | escape }}" loading="lazy"><figcaption>{{ photo_title }} — <a href="{{ photo_source }}" target="_blank" rel="noopener">Nguồn: Vietravel</a>.</figcaption></figure>

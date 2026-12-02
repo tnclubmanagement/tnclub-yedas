@@ -74,7 +74,7 @@ Làng chài cổ Hàm Ninh, bãi Sao, nhà thùng nước mắm, vườn tiêu v
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ site.baseurl }}/posts/2026/12/29/kien-giang/img3.webp" alt="Bãi Sao Phú Quốc"><figcaption>Bãi Sao Phú Quốc (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/29/kien-giang/img4.webp" alt="Vinpearl Safari"><figcaption>Vinpearl Safari (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/29/kien-giang/img5.webp" alt="Cáp treo Sun World Hòn Thơm"><figcaption>Cáp treo Sun World Hòn Thơm (ảnh: Vietravel)</figcaption></figure>

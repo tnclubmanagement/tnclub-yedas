@@ -67,7 +67,7 @@ Giữ máy bằng dây đeo khi gió mạnh, chụp liên tiếp vài ảnh nế
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Miệng núi lửa Seongsan Ilchulbong bên biển Jeju" loading="lazy"><figcaption>Seongsan Ilchulbong — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-han-quoc-2025-di-dau-an-gi-v17518.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Những cột đá bazan tại ghềnh Jusangjeolli" loading="lazy"><figcaption>Jusangjeolli — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-han-quoc-2025-di-dau-an-gi-v17518.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

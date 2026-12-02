@@ -74,7 +74,7 @@ Quần thể di tích thiền phái Trúc Lâm trên đỉnh núi 1.068m — ch�
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ site.baseurl }}/posts/2026/12/24/quang-ninh/img3.webp" alt="Vịnh Hạ Long nhìn từ trên cao"><figcaption>Vịnh Hạ Long nhìn từ trên cao (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/24/quang-ninh/img4.webp" alt="Du thuyền tham quan vịnh"><figcaption>Du thuyền tham quan vịnh (ảnh: Vietravel)</figcaption></figure>
   <figure><img src="{{ site.baseurl }}/posts/2026/12/24/quang-ninh/img5.webp" alt="Du thuyền giữa các đảo đá vôi"><figcaption>Du thuyền giữa các đảo đá vôi (ảnh: Vietravel)</figcaption></figure>

@@ -72,7 +72,7 @@ mục dưới đây trước khi coi là "xong" (trừ khi người dùng nói r
   - `assets/css/header.css`: ảnh bìa/header và banner controls, khi có
     `page.banner-img` hoặc `page.banner-nav`.
   - `assets/css/post.css`: chế độ rút gọn, gallery/lightbox, before/after,
-    typography, ảnh, video và `.photo-grid`, khi `page.layout == 'post'`.
+    typography, ảnh, video và `.post-gallery`, khi `page.layout == 'post'`.
   - `assets/css/tags-series.css`: toolbar, tag cloud, danh sách/grid và
     dark-mode tag, khi `page.url` là `/tags/` hoặc `/series/`.
   - `.tag-section-title` và `.tag-pill-count` vẫn ở CSS chung vì bản đồ

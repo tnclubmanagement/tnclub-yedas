@@ -66,7 +66,7 @@ Với tường màu, cho người mặc trang phục đơn giản đứng lệch
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Hoàng hôn trên vùng đất ngập nước Cao Mỹ tại Đài Trung" loading="lazy"><figcaption>Cao Mỹ — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Những bức tường được vẽ nhiều màu tại Làng Cầu Vồng" loading="lazy"><figcaption>Làng Cầu Vồng — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

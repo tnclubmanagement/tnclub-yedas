@@ -33,7 +33,7 @@ html = <<~HTML
       <p id="tip-text">Tip instructions</p>
       <p><img id="tip-image" alt="Tip"></p>
       <figure id="standalone"><img id="standalone-image" alt="Standalone"></figure>
-      <div class="photo-grid" id="grid"><figure><img id="grid-image" alt="Grid"></figure></div>
+      <div class="post-gallery" id="grid"><figure><img id="grid-image" alt="Grid"></figure></div>
       <div class="post-gallery" id="gallery"><figure><img id="gallery-image" alt="Gallery"><figcaption id="gallery-credit">Credit</figcaption></figure></div>
       <div class="gallery-controls" id="controls">Controls</div>
     </article>

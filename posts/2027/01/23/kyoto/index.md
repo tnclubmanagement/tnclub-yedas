@@ -67,7 +67,7 @@ Với cảnh lá đỏ, giữ một chút mảng xanh hoặc màu gỗ trong ả
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Chùa Kiyomizu-dera giữa những tán lá thu ở Kyoto" loading="lazy"><figcaption>Kiyomizu-dera mùa thu — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-nhat-ban-mua-thu-kinh-nghiem-dia-diem-lich-trinh-v17787.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Kim Các Tự Kinkaku-ji phản chiếu trên mặt hồ mùa thu" loading="lazy"><figcaption>Kinkaku-ji mùa thu — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-nhat-ban-mua-thu-kinh-nghiem-dia-diem-lich-trinh-v17787.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

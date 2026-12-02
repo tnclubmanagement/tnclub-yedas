@@ -67,7 +67,7 @@ Chạm lấy sáng vào đèn lồng và giảm sáng một chút để giữ m�
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Nhà cổ và đèn lồng đỏ tại Cửu Phần ở Tân Bắc" loading="lazy"><figcaption>Cửu Phần — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Thác Thập Phần đổ giữa rừng cây xanh" loading="lazy"><figcaption>Thác Thập Phần — ảnh sưu tầm, theo <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-dai-loan.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

@@ -49,7 +49,7 @@ Với **mực, tôm, cua**: hỏi nguyên con hay đã tách, giá theo đĩa ha
 
 Bộ ảnh dưới đây minh họa các kiểu món hải sản thường gặp — từ ốc hấp đến cua tách đĩa:
 
-<div class="photo-grid">
+<div class="post-gallery">
 <figure>
   <img src="{{ '/posts/2026/11/26/mien-nam-06-an-khuya-sai-gon/oc-nuoc-cham.jpg' | relative_url }}" alt="Ốc biển đã chế biến bày trên đĩa trắng cạnh hai chén nước chấm" loading="lazy">
   <figcaption>02 · Ốc biển và nước chấm riêng. Ảnh: <a href="https://www.pexels.com/photo/close-up-of-cooked-sea-snails-with-dipping-sauce-35471644/" target="_blank" rel="noopener">FOX / Pexels</a>.</figcaption>
@@ -106,7 +106,7 @@ Món nướng gọi một đĩa nhỏ trước rồi thêm. Đã ăn tối rồi
 
 Vài kiểu bánh mì thường gặp — nhân và giá tùy tiệm:
 
-<div class="photo-grid">
+<div class="post-gallery">
 <figure>
   <img src="{{ '/posts/2026/11/26/mien-nam-06-an-khuya-sai-gon/bm-thit-nuong.jpg' | relative_url }}" alt="Bánh mì thịt nướng với cà chua, hành và sốt chấm bên cạnh" loading="lazy">
   <figcaption>Bánh mì thịt nướng. Ảnh: <a href="https://chus.vn/banh-mi-viet-nam-ngon-tru-danh-ban-nen-thu-it-nhat-mot-lan/" target="_blank" rel="noopener">CHUS</a>.</figcaption>

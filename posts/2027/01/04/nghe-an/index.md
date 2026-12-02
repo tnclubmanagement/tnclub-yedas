@@ -73,7 +73,7 @@ Có thể dành một ngày hoặc nghỉ qua đêm để đi dạo biển và t
 
 {% assign photo_titles = "Biển Cửa Lò và những con thuyền nhìn từ trên cao|Nếp nhà tại Khu di tích Kim Liên|Mặt nước xanh giữa rừng Pù Mát|Đảo chè Thanh Chương|Cánh đồng hoa hướng dương Nghĩa Đàn|Đảo Lan Châu bên biển Cửa Lò|Bãi Lữ và bờ biển xanh|Cháo lươn xứ Nghệ" | split: "|" %}
 {% assign photo_source = "https://travel.com.vn/kinh-nghiem-du-lich/du-lich-nghe-an.aspx" %}
-<div class="photo-grid">
+<div class="post-gallery">
 {% for photo_title in photo_titles %}
 {% capture photo_file %}{% if forloop.first %}cover.jpg{% else %}img{{ forloop.index0 }}.jpg{% endif %}{% endcapture %}
   <figure><img src="{{ page.url | append: photo_file | relative_url }}" alt="{{ photo_title | escape }}" loading="lazy"><figcaption>{{ photo_title }} — <a href="{{ photo_source }}" target="_blank" rel="noopener">Nguồn: Vietravel</a>.</figcaption></figure>

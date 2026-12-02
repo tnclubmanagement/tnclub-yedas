@@ -68,7 +68,7 @@ Buổi tối, giảm sáng nhẹ để biển hiệu không cháy trắng. Với
 
 ## Thư viện ảnh
 
-<div class="photo-grid">
+<div class="post-gallery">
   <figure><img src="{{ page.url | append: 'cover.jpg' | relative_url }}" alt="Người đi bộ qua giao lộ Shibuya trước ga tàu tại Tokyo" loading="lazy"><figcaption>Shibuya — <a href="https://travel.com.vn/kinh-nghiem-du-lich/du-lich-nhat-ban.aspx" target="_blank" rel="noopener">Nguồn đăng: Vietravel</a>.</figcaption></figure>
   <figure><img src="{{ page.url | append: 'detail.jpg' | relative_url }}" alt="Mặt hồ và cây lá thu tại vườn Rikugien" loading="lazy"><figcaption>Rikugien mùa thu — ảnh sưu tầm, theo <a href="https://travel.com.vn/tin-tuc-du-lich/du-lich-nhat-ban-mua-thu-kinh-nghiem-dia-diem-lich-trinh-v17787.aspx" target="_blank" rel="noopener">Vietravel</a>.</figcaption></figure>
 </div>

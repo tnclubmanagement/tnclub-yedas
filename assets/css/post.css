@@ -464,6 +464,95 @@
   margin: 1.5rem auto 1.8rem;
 }
 
+.blog-post.post-body .music-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+  column-gap: 2rem;
+  align-items: start;
+  clear: both;
+  margin: 2.5rem 0;
+  padding-top: 2rem;
+  border-top: 1px solid var(--hairline);
+}
+
+.music-feature > :not(figure) {
+  grid-column: 1;
+}
+
+.blog-post.post-body .music-feature > h3 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+.blog-post.post-body .music-feature > p {
+  margin: 0 0 1rem;
+}
+
+.music-feature-label {
+  color: var(--accent-secondary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.blog-post.post-body .music-feature > figure {
+  grid-column: 2;
+  grid-row: 1 / span 5;
+  width: 100%;
+  margin: 0;
+}
+
+.blog-post.post-body .music-feature figcaption {
+  text-align: left;
+  line-height: 1.6;
+}
+
+.blog-post.post-body .music-feature-reverse {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+}
+
+.music-feature-reverse > :not(figure) {
+  grid-column: 2;
+}
+
+.blog-post.post-body .music-feature-reverse > figure {
+  grid-column: 1;
+}
+
+.blog-post.post-body .music-feature-wide {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.blog-post.post-body .music-feature-wide > figure {
+  grid-column: 1;
+  grid-row: auto;
+}
+
+.post-compact-view .post-body > .music-feature {
+  display: grid;
+}
+
+.post-compact-view .music-feature > p {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .blog-post.post-body .music-feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin: 2rem 0;
+    padding-top: 1.5rem;
+  }
+
+  .music-feature > :not(figure),
+  .blog-post.post-body .music-feature > figure {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
 .coffee-media-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 240px);
@@ -541,6 +630,8 @@
 .blog-post.post-body img,
 .blog-post.post-body figure img {
   display: block;
+  max-width: 100%;
+  height: auto;
   margin: 0 auto;
   border-radius: 14px;
   border: 1px solid var(--hairline);
@@ -571,7 +662,9 @@
     max-width: 100%;
   }
   .blog-post.post-body figure.fig-left,
-  .blog-post.post-body figure.fig-right {
+  .blog-post.post-body figure.fig-right,
+  .blog-post.post-body figure.fig-left:has(+ figure.fig-right),
+  .blog-post.post-body figure.fig-left + figure.fig-right {
     float: none;
     width: 100%;
     margin-left: 0;

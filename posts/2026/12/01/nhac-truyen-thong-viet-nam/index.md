@@ -76,6 +76,7 @@ Bài 15 nhìn sang **dân gian đương đại**: những sáng tác mới khai 
 
 <div class="menu-series">
   <a class="menu-series-card" href="{{ '/posts/2026/12/02/ntt-15-dan-gian-duong-dai/' | relative_url }}">
+    <img src="{{ '/posts/2026/12/02/ntt-15-dan-gian-duong-dai/hoang-thuy-linh.jpg' | relative_url }}" alt="Hoàng Thùy Linh — ảnh từ VOV, nguồn ghi trong bài" loading="lazy">
     <div class="menu-series-card-body"><span class="menu-series-num">Bài 15 · Phần mở rộng</span><h3 class="menu-series-title"><span>Dân gian đương đại</span></h3><p class="menu-series-desc">Chất liệu truyền thống kể chuyện hôm nay — không chỉ một ca khúc, không chỉ một cách phối.</p></div>
   </a>
 </div>

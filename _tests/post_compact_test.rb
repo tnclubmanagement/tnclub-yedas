@@ -29,10 +29,18 @@ html = <<~HTML
         <div class="coffee-media-text" id="left-text"><p>Instructions</p></div>
         <figure><img id="left-image" alt="Food"></figure>
       </div>
+      <div class="music-feature music-feature-reverse" id="music-feature">
+        <p id="music-label"><span class="music-feature-label">Culture × Pop</span></p>
+        <h3 id="music-heading">Artist heading</h3>
+        <p id="music-text">Artist introduction</p>
+        <figure id="music-figure"><img id="music-image" alt="Artist"><figcaption id="music-credit">Credit</figcaption></figure>
+      </div>
       <h3 id="tip-heading">Tip heading</h3>
       <p id="tip-text">Tip instructions</p>
       <p><img id="tip-image" alt="Tip"></p>
       <figure id="standalone"><img id="standalone-image" alt="Standalone"></figure>
+      <figure style="width: 180px"><img id="portrait" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='874'%3E%3C/svg%3E" width="640" height="874" style="max-width: 100%" alt="Portrait"></figure>
+      <figure style="width: 180px"><img id="landscape" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1170' height='780'%3E%3C/svg%3E" width="1170" height="780" style="max-width: 100%" alt="Landscape"></figure>
       <div class="post-gallery" id="grid"><figure><img id="grid-image" alt="Grid"></figure></div>
       <div class="post-gallery" id="gallery"><figure><img id="gallery-image" alt="Gallery"><figcaption id="gallery-credit">Credit</figcaption></figure></div>
       <div class="gallery-controls" id="controls">Controls</div>
@@ -55,7 +63,15 @@ html = <<~HTML
         ['intro', 'food-heading', 'food-image', 'food-text', 'food-credit', 'left-image', 'left-text', 'tip-heading', 'tip-text', 'tip-image', 'standalone-image', 'grid-image', 'gallery-image', 'gallery-credit'].forEach(function(id) { expect(id, true); });
       }
       checkFull();
+      ['music-heading', 'music-text', 'music-label', 'music-image', 'music-credit'].forEach(function(id) { expect(id, true); });
+      var musicFigure = getComputedStyle(document.getElementById('music-figure'));
+      var musicHeading = getComputedStyle(document.getElementById('music-heading'));
+      var mobile = window.innerWidth <= 640;
+      if (musicFigure.gridColumnStart !== '1') failures.push('Music figure column');
+      if (musicHeading.gridColumnStart !== (mobile ? '1' : '2')) failures.push('Music heading column');
       document.body.classList.add('post-compact-view');
+      ['music-heading', 'music-image'].forEach(function(id) { expect(id, true); });
+      ['music-text', 'music-label', 'music-credit'].forEach(function(id) { expect(id, false); });
       ['food-heading', 'food-image', 'left-heading', 'left-image', 'tip-heading', 'tip-image', 'standalone-image', 'grid-image', 'gallery-image', 'controls'].forEach(function(id) { expect(id, true); });
       ['meta', 'intro', 'food-text', 'food-credit', 'left-text', 'tip-text', 'gallery-credit'].forEach(function(id) { expect(id, false); });
       ['stack', 'masonry', 'film'].forEach(function(mode) {
@@ -63,6 +79,13 @@ html = <<~HTML
         expect('gallery-image', true);
       });
       checkFull();
+      ['portrait', 'landscape'].forEach(function(id) {
+        var image = document.getElementById(id);
+        var style = getComputedStyle(image);
+        var ratio = parseFloat(style.width) / parseFloat(style.height);
+        var expected = Number(image.getAttribute('width')) / Number(image.getAttribute('height'));
+        if (Math.abs(ratio - expected) > 0.01) failures.push(id + ': distorted aspect ratio');
+      });
       expect('breadcrumb', true);
       document.body.classList.add('post-compact-view');
       expect('breadcrumb', true);

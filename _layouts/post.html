@@ -128,7 +128,11 @@ layout: base
             {% if page.place_name %}
             <div class="post-facts-row">
               <dt>{{ s.facts.place }}</dt>
-              <dd><a href="{{ '/map/' | relative_url }}">{{ page.place_name }}</a></dd>
+              {% if page.geo %}
+              <dd><a href="{{ '/map/' | relative_url }}#pin={{ page.url | split: '/' | last | url_encode }}">{{ page.place_name }}</a></dd>
+              {% else %}
+              <dd>{{ page.place_name }}</dd>
+              {% endif %}
             </div>
             {% endif %}
             {% if page.series %}

@@ -26,6 +26,12 @@
 {% endfor %}
 {% assign map_series = map_series | uniq | sort %}
 
+{% unless page.layout == 'post' %}
+<link rel="stylesheet" href="{{ '/assets/css/post.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% endunless %}
+{% unless page.athlete or page.url == '/series/' %}
+<link rel="stylesheet" href="{{ '/assets/css/athlete-card.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% endunless %}
 <link rel="stylesheet" href="{{ '/assets/css/site-map.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/map-weather.css' | relative_url }}">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css">
@@ -175,7 +181,7 @@
       </div>
     </div>
   </div>
-  <div class="athlete-detail" id="athlete-detail" hidden></div>
+  <div class="athlete-detail" id="athlete-detail" role="region" aria-label="{{ s.map.view_post }}" hidden></div>
 
   <div class="athlete-modal" id="athlete-modal" hidden>
     <div class="athlete-modal-backdrop"></div>

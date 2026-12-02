@@ -74,6 +74,7 @@ mục dưới đây trước khi coi là "xong" (trừ khi người dùng nói r
     `page.banner-img` hoặc `page.banner-nav`.
   - `assets/css/post.css`: chế độ rút gọn, gallery/lightbox, before/after,
     typography, ảnh, video và `.post-gallery`, khi `page.layout == 'post'`.
+    `_includes/site-map.html` cũng nạp CSS này và `athlete-card.css` cho khung đọc bài inline trên bản đồ; khung giữ tiêu đề, subtitle, class `post-style-*` và link mở trang riêng ở đầu/cuối bài.
   - `assets/css/tags-series.css`: toolbar, tag cloud, danh sách/grid và
     dark-mode tag, khi `page.url` là `/tags/` hoặc `/series/`.
   - `.tag-section-title` và `.tag-pill-count` vẫn ở CSS chung vì bản đồ

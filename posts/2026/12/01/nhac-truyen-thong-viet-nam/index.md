@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Nhạc truyền thống Việt Nam"
-subtitle: "15 bài: 13 loại hình truyền thống, một bài so sánh và phần mở rộng về dân gian đương đại"
+subtitle: "16 bài: 13 loại hình truyền thống, một bài so sánh và hai phần mở rộng về dân gian đương đại"
 banner-img: "https://thethaovanhoa.mediacdn.vn/372676912336973824/2023/5/21/vnapotaltphochiminhlienhoanvanhoanghethuatdangianvietnamlanthuhai-nam20236707928-1684634292204992163961.jpg"
 ---
 
@@ -72,12 +72,16 @@ Thứ tự bài xếp theo năm UNESCO ghi danh: chín loại hình đã có tê
 
 ## Mở rộng: chất liệu truyền thống trong âm nhạc hôm nay
 
-Bài 15 nhìn sang **dân gian đương đại**: những sáng tác mới khai thác chất liệu dân gian, không phải một loại hình truyền thống bổ sung vào bảng bên dưới. Từ Ngọc Khuê, Tùng Dương đến Hoàng Thùy Linh, Hòa Minzy và tiết mục “Xúy Vân” của Heo Má Hồng, đây là một vài lối nghe để tìm về nguồn cảm hứng cũ trong âm nhạc mới.
+Hai bài mở rộng nhìn sang **dân gian đương đại**: những sáng tác mới khai thác chất liệu dân gian, không phải những loại hình truyền thống bổ sung vào bảng bên dưới. **Bài 15** giải thích cách phân biệt và gợi ý nghe từ Phó Đức Phương đến Ngọc Khuê, Tùng Dương. **Bài 16** tiếp tục với nhạc trẻ, từ Hoàng Thùy Linh đến Hòa Minzy và Heo Má Hồng.
 
 <div class="menu-series">
   <a class="menu-series-card" href="{{ '/posts/2026/12/02/ntt-15-dan-gian-duong-dai/' | relative_url }}">
-    <img src="{{ '/posts/2026/12/02/ntt-15-dan-gian-duong-dai/hoang-thuy-linh.jpg' | relative_url }}" alt="Hoàng Thùy Linh — ảnh từ VOV, nguồn ghi trong bài" loading="lazy">
-    <div class="menu-series-card-body"><span class="menu-series-num">Bài 15 · Phần mở rộng</span><h3 class="menu-series-title"><span>Dân gian đương đại</span></h3><p class="menu-series-desc">Chất liệu truyền thống kể chuyện hôm nay — không chỉ một ca khúc, không chỉ một cách phối.</p></div>
+    <img src="{{ '/posts/2026/12/02/ntt-15-dan-gian-duong-dai/ngoc-khue.jpg' | relative_url }}" alt="Ngọc Khuê — ảnh từ VOV, nguồn ghi trong bài" loading="lazy">
+    <div class="menu-series-card-body"><span class="menu-series-num">Bài 15 · Phần mở rộng 1</span><h3 class="menu-series-title"><span>Dân gian đương đại</span> qua các thế hệ</h3><p class="menu-series-desc">Khác nhạc truyền thống ở đâu? Từ Phó Đức Phương đến Ngọc Khuê, Tùng Dương.</p></div>
+  </a>
+  <a class="menu-series-card" href="{{ '/posts/2026/12/02/ntt-16-dan-gian-trong-nhac-tre/' | relative_url }}">
+    <img src="{{ '/posts/2026/12/02/ntt-16-dan-gian-trong-nhac-tre/hoang-thuy-linh.jpg' | relative_url }}" alt="Hoàng Thùy Linh — ảnh từ VOV, nguồn ghi trong bài" loading="lazy">
+    <div class="menu-series-card-body"><span class="menu-series-num">Bài 16 · Phần mở rộng 2</span><h3 class="menu-series-title"><span>Dân gian</span> trong nhạc trẻ</h3><p class="menu-series-desc">Năm lối nghe từ “Để Mị nói cho mà nghe”, “Chân ái” đến “Bắc Bling”, “Xúy Vân”.</p></div>
   </a>
 </div>
 

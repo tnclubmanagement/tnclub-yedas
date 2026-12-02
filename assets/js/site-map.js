@@ -79,6 +79,7 @@
     }
     var mediaContent = document.getElementById('athlete-media-content');
     var detailCache = {};
+    var detailRequest = 0;
     var currentPin = null;
 
     // Slug định danh pin trong deep-link #pin=<slug> — lấy đoạn cuối
@@ -88,7 +89,11 @@
     }
     function pinHash(d) { return '#pin=' + encodeURIComponent(slugOf(d)); }
 
-    function closeDetail() { detail.hidden = true; }
+    function closeDetail() {
+      detailRequest++;
+      detail.hidden = true;
+      detail.innerHTML = '';
+    }
     function closeModal() {
       if (modal.hidden) return;
       modal.hidden = true;
@@ -108,7 +113,10 @@
     // Fetch + parse bài viết, cache lại Document
     function fetchDoc(url) {
       if (detailCache[url]) return Promise.resolve(detailCache[url]);
-      return fetch(url).then(function (r) { return r.text(); }).then(function (html) {
+      return fetch(url).then(function (r) {
+        if (!r.ok) throw new Error('Post request failed');
+        return r.text();
+      }).then(function (html) {
         var doc = new DOMParser().parseFromString(html, 'text/html');
         detailCache[url] = doc;
         return doc;
@@ -118,17 +126,63 @@
     // Panel hồ sơ inline dưới bản đồ
     function loadPost(url) {
       close();
+      var request = ++detailRequest;
       detail.hidden = false;
+      detail.className = 'athlete-detail';
+      detail.replaceChildren();
+      var toolbar = document.createElement('div');
+      toolbar.className = 'athlete-detail-toolbar';
+      var openLink = document.createElement('a');
+      openLink.className = 'athlete-detail-open';
+      openLink.href = url;
+      openLink.target = '_blank';
+      openLink.rel = 'noopener';
+      openLink.textContent = tx('open_post_page', 'Mở bài viết ở tab mới') + ' ↗';
+      var closeButton = document.createElement('button');
+      closeButton.className = 'athlete-detail-close';
+      closeButton.type = 'button';
+      closeButton.setAttribute('aria-label', tx('close_article', 'Đóng bài viết'));
+      closeButton.innerHTML = CLOSE_ICON;
+      toolbar.append(openLink, closeButton);
+      var content = document.createElement('div');
+      content.className = 'athlete-detail-content';
+      content.setAttribute('aria-live', 'polite');
+      content.textContent = tx('loading', 'Đang tải…');
+      detail.append(toolbar, content);
       detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      detail.innerHTML = '<p class="athlete-detail-loading">' + tx('loading_profile', 'Đang tải hồ sơ…') + '</p>';
       fetchDoc(url).then(function (doc) {
+        if (request !== detailRequest) return;
         var body = doc.querySelector('.post-body');
-        detail.innerHTML = '<button class="athlete-detail-close" type="button" aria-label="' + tx('close_profile', 'Đóng hồ sơ') + '">' + CLOSE_ICON + '</button>' +
-          (body ? '<div class="blog-post post-body">' + body.innerHTML + '</div>'
-                : '<p>' + tx('no_content', 'Không đọc được nội dung bài viết.') + '</p>');
+        if (!body) throw new Error('Post content missing');
+        var header = document.createElement('header');
+        header.className = 'athlete-detail-header';
+        var title = document.createElement('h2');
+        title.textContent = (doc.querySelector('.post-heading h1, h1') || doc.querySelector('title')).textContent;
+        header.appendChild(title);
+        var subtitle = doc.querySelector('.post-subheading');
+        if (subtitle) {
+          var intro = document.createElement('p');
+          intro.textContent = subtitle.textContent;
+          header.appendChild(intro);
+        }
+        var article = document.importNode(body, true);
+        article.removeAttribute('role');
+        article.querySelectorAll('[src], [href], [poster]').forEach(function (node) {
+          ['src', 'href', 'poster'].forEach(function (attr) {
+            var value = node.getAttribute(attr);
+            if (value && value.charAt(0) !== '#') node.setAttribute(attr, new URL(value, url).href);
+          });
+        });
+        Array.prototype.forEach.call(doc.body.classList, function (name) {
+          if (/^post-style-/.test(name)) detail.classList.add(name);
+        });
+        var footer = document.createElement('footer');
+        footer.className = 'athlete-detail-footer';
+        footer.appendChild(openLink.cloneNode(true));
+        content.replaceChildren(header, article, footer);
       }).catch(function () {
-        detail.innerHTML = '<button class="athlete-detail-close" type="button" aria-label="' + tx('close_profile', 'Đóng hồ sơ') + '">' + CLOSE_ICON + '</button>' +
-          '<p class="athlete-detail-loading"><a href="' + url + '">' + tx('load_failed', 'Không tải được bài viết — mở trang riêng.') + '</a></p>';
+        if (request !== detailRequest) return;
+        content.textContent = tx('load_failed', 'Không tải được bài viết — mở trang riêng.');
       });
     }
 

@@ -61,6 +61,17 @@ Ngày 13 tháng Giêng hằng năm là hội Lim (Tiên Du, Bắc Ninh), hội q
 - **Làng quan họ**: Diềm, Viêm Xá (Hòa Long), Bao La... nhiều làng còn sinh hoạt hằng tháng.
 - **Bắc Ninh vs Bắc Giang**: hai bên cùng một di sản ghi danh chung; nhạc khí đi kèm thường chỉ là trống, nhị và sanh để giữ nhịp.
 
+## Nghe quan họ qua “Ngồi tựa mạn thuyền”
+
+**“Ngồi tựa mạn thuyền”** là một bài quan họ có thể chọn để bắt đầu nghe: hình ảnh con thuyền, trăng in mặt nước và tiếng đàn tạo nên một không gian trữ tình. Khi nghe, thử chú ý những tiếng đệm và cách kéo dài, luyến nối câu hát — phần âm thanh không chỉ nằm ở lời ca có nghĩa.
+
+Bản dưới đây do **Nhà hát Dân ca Quan họ Bắc Ninh** trình bày, ghép “Ngồi tựa mạn thuyền” với **“Lúng liếng”**. Trang tư liệu Quan họ Bắc Ninh xếp bản này vào nhóm **hát quan họ có nhạc đệm**: đây là cách trình diễn có dàn dựng, không nên coi là bản ghi nguyên một cuộc hát đối đáp không nhạc đệm giữa hai làng.
+
+<div class="video-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/HimFRrfR7Xw" title="Ngồi tựa mạn thuyền – Lúng liếng — Nhà hát Dân ca Quan họ Bắc Ninh" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<p class="video-caption"><em>“Ngồi tựa mạn thuyền – Lúng liếng” — Nhà hát Dân ca Quan họ Bắc Ninh. Video trên kênh Đạo diễn Nguyễn Anh Dũng, được <a href="https://quanhobacninh.vn/video/ngoi-tua-man-thuyen-lung-lieng/" target="_blank" rel="noopener">trang tư liệu Quan họ Bắc Ninh</a> giới thiệu. <a href="https://www.youtube.com/watch?v=HimFRrfR7Xw" target="_blank" rel="noopener">Xem trên YouTube</a>.</em></p>
+
 ## Xem thêm qua video
 
 <div class="video-embed">
@@ -77,6 +88,7 @@ Ngày 13 tháng Giêng hằng năm là hội Lim (Tiên Du, Bắc Ninh), hội q
 
 - [UNESCO — Quan họ Bắc Ninh folk songs](https://ich.unesco.org/en/RL/quan-ho-bac-ninh-folk-songs-00183): hồ sơ ghi danh 2009.
 - [Wikipedia — Dân ca quan họ](https://vi.wikipedia.org/wiki/D%C3%A2n_ca_quan_h%E1%BB%8D): 49 làng quan họ, kết chạ, hội Lim 13 tháng Giêng.
+- [Quan họ Bắc Ninh — Ngồi tựa mạn thuyền – Lúng liếng](https://quanhobacninh.vn/video/ngoi-tua-man-thuyen-lung-lieng/): nguồn giới thiệu bản diễn, phân loại hát có nhạc đệm và video minh họa.
 - Ảnh: Wikimedia Commons (Nguyễn Đông Sơn và các tác giả khác, CC BY-SA), link từng file trong caption.
 
 [Mở trang tổng quan Nhạc truyền thống Việt Nam]({{ page.series_url | relative_url }})

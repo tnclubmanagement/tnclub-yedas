@@ -4,7 +4,8 @@ require 'tmpdir'
 require 'cgi'
 
 chrome = ENV.fetch('CHROME_BIN', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
-css = File.read(File.expand_path('../assets/css/post.css', __dir__))
+css = File.read(File.expand_path('../assets/css/post.css', __dir__)) +
+  File.read(File.expand_path('../assets/css/site-map.css', __dir__))
 html = <<~HTML
   <!doctype html>
   <html><head><meta charset="utf-8"><style>#{css}</style></head><body>
@@ -35,6 +36,10 @@ html = <<~HTML
         <p id="music-text">Artist introduction</p>
         <figure id="music-figure"><img id="music-image" alt="Artist"><figcaption id="music-credit">Credit</figcaption></figure>
       </div>
+      <div class="music-video-grid" id="music-videos">
+        <figure><div class="video-embed" id="music-video"><iframe title="Video test" src="about:blank"></iframe></div><figcaption>Video credit</figcaption></figure>
+        <figure><div class="video-embed"></div><figcaption>Video credit</figcaption></figure>
+      </div>
       <h3 id="tip-heading">Tip heading</h3>
       <p id="tip-text">Tip instructions</p>
       <p><img id="tip-image" alt="Tip"></p>
@@ -45,8 +50,24 @@ html = <<~HTML
       <div class="post-gallery" id="gallery"><figure><img id="gallery-image" alt="Gallery"><figcaption id="gallery-credit">Credit</figcaption></figure></div>
       <div class="gallery-controls" id="controls">Controls</div>
     </article>
+    <section class="athlete-detail" id="reader">
+      <div class="athlete-detail-toolbar" id="reader-toolbar">
+        <a class="athlete-detail-open" href="/posts/example/" target="_blank" rel="noopener">Mở bài viết ở tab mới ↗</a>
+        <button class="athlete-detail-close" id="reader-close">×</button>
+      </div>
+      <div class="athlete-detail-content">
+        <header class="athlete-detail-header"><h2>Tiêu đề bài viết trong khung đọc trên bản đồ</h2><p>Phần giới thiệu</p></header>
+        <article class="blog-post post-body"><figure><img alt="Reader image" width="640" height="874" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='874'%3E%3C/svg%3E"></figure></article>
+      </div>
+    </section>
     <script>
       var failures = [];
+      var reader = document.getElementById('reader');
+      if (reader.scrollWidth > reader.clientWidth) failures.push('Map reader overflows');
+      if (getComputedStyle(document.getElementById('reader-toolbar')).display !== 'flex') failures.push('Reader toolbar layout');
+      if (getComputedStyle(document.getElementById('reader-close')).position !== 'static') failures.push('Reader close button overlaps title');
+      var readerImage = reader.querySelector('img');
+      if (Math.abs(readerImage.width / readerImage.height - 640 / 874) > 0.02) failures.push('Reader image distorted');
       function visible(id) {
         var node = document.getElementById(id);
         while (node) {
@@ -67,6 +88,12 @@ html = <<~HTML
       var musicFigure = getComputedStyle(document.getElementById('music-figure'));
       var musicHeading = getComputedStyle(document.getElementById('music-heading'));
       var mobile = window.innerWidth <= 640;
+      var videoGrid = document.getElementById('music-videos');
+      var videoColumns = getComputedStyle(videoGrid).gridTemplateColumns.trim().split(/ +/).length;
+      if (videoColumns !== (mobile ? 1 : 2)) failures.push('Video grid column count');
+      var videoRect = document.getElementById('music-video').getBoundingClientRect();
+      if (Math.abs(videoRect.width / videoRect.height - 16 / 9) > 0.02) failures.push('Video aspect ratio');
+      if (videoGrid.scrollWidth > videoGrid.clientWidth) failures.push('Video grid overflow');
       if (musicFigure.gridColumnStart !== '1') failures.push('Music figure column');
       if (musicHeading.gridColumnStart !== (mobile ? '1' : '2')) failures.push('Music heading column');
       document.body.classList.add('post-compact-view');

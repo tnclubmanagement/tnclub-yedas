@@ -699,6 +699,36 @@
   }
 }
 
+.music-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.blog-post.post-body .music-video-grid > figure {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+.blog-post.post-body .music-video-grid .video-embed {
+  width: 100%;
+  margin: 0;
+}
+
+.blog-post.post-body .music-video-grid figcaption {
+  text-align: left;
+  font-style: normal;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .music-video-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .blog-post.post-body .video-caption {
   margin: -1rem 0 1.8rem;
   text-align: center;

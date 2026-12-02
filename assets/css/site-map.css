@@ -457,6 +457,67 @@ body:has(.map-country-dialog[open]) { overflow: hidden; }
   background: var(--surface);
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.08);
   animation: athlete-qv-in 0.25s ease;
+  scroll-margin-top: 80px;
+}
+.athlete-detail-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--hairline);
+}
+.athlete-detail-open {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  background: var(--bg-light);
+  color: var(--accent-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.athlete-detail-toolbar .athlete-detail-close {
+  position: static;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+}
+.athlete-detail-content {
+  max-width: 900px;
+  margin: 0 auto;
+  overflow-wrap: anywhere;
+}
+.athlete-detail-header {
+  padding: 2rem 0 1.5rem;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 2rem;
+}
+.athlete-detail-header h2 {
+  margin: 0 0 1rem;
+  color: var(--ink);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 750;
+  line-height: 1.25;
+}
+.athlete-detail-header p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.athlete-detail .post-body {
+  line-height: 1.85;
+}
+.athlete-detail .post-body > p {
+  margin-bottom: 1.3rem;
+}
+.athlete-detail-footer {
+  clear: both;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline);
 }
 /* ---------- Modal Galleries / Videos ---------- */
 .athlete-modal { position: fixed; inset: 0; z-index: var(--z-modal); }

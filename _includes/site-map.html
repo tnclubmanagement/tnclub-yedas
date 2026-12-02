@@ -4,7 +4,9 @@
 {% assign pin_count = 0 %}
 {% assign has_places = false %}
 {% assign map_food_categories = 'ẩm thực' | split: '|' %}
+{% assign map_culture_categories = 'văn hóa' | split: '|' %}
 {% assign map_food_posts = '' | split: '' %}
+{% assign map_culture_posts = '' | split: '' %}
 {% comment %}Raw data bài có geo xuất ra /map-pins.json bởi _plugins/map_pins_index.rb; JS fetch + MapPins.build{% endcomment %}
 {% for post in athlete_posts %}
   {% if post.athlete and post.athlete.geo %}
@@ -15,6 +17,8 @@
     {% assign map_category = post.category | default: '' | downcase | strip %}
     {% if map_food_categories contains map_category %}
       {% assign map_food_posts = map_food_posts | push: post %}
+    {% elsif map_culture_categories contains map_category %}
+      {% assign map_culture_posts = map_culture_posts | push: post %}
     {% else %}
       {% assign has_places = true %}
     {% endif %}
@@ -96,6 +100,9 @@
           </div>
         </dialog>
       </div>
+      {% endif %}
+      {% if map_culture_posts.size > 0 %}
+      <button class="home-tab" type="button" data-filter="Văn hóa"><span class="filter-drop-label">{{ s.map.culture }}</span></button>
       {% endif %}
       <details class="map-score-help">
         <summary aria-label="{{ s.map.score_help_aria }}" aria-describedby="map-score-help-tooltip"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></summary>
@@ -189,7 +196,8 @@ window.__athleteMapConfig = {
   base: {{ '/' | relative_url | jsonify }},
   lang: {{ site.active_lang | jsonify }},
   defaultLang: {{ site.default_lang | jsonify }},
-  foodCategories: {{ map_food_categories | jsonify }}
+  foodCategories: {{ map_food_categories | jsonify }},
+  cultureCategories: {{ map_culture_categories | jsonify }}
 };
 window.__mapStrings = {{ s.map | jsonify }};
 window.__spinnerStrings = {{ s.spinner | jsonify }};

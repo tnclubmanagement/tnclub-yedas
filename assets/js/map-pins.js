@@ -67,12 +67,12 @@
     });
   }
 
-  function placePin(p, isFood, base) {
+  function placePin(p, topic, base) {
     var region = String(p.placeRegion || '').trim();
-    if (!region && isFood) region = canonicalRegion(p.tags);
+    if (!region && topic === 'food') region = canonicalRegion(p.tags);
     return ratingFields(p, {
       kind: 'place',
-      topic: isFood ? 'food' : 'travel',
+      topic: topic,
       title: str(p.title) || str(p.placeName),
       lat: p.geo[0], lng: p.geo[1],
       series: str(p.subcategory) || str(p.category),
@@ -105,13 +105,18 @@
     (opts.foodCategories || []).forEach(function (c) {
       foodCategories[String(c).toLowerCase().trim()] = true;
     });
+    var cultureCategories = {};
+    (opts.cultureCategories || []).forEach(function (c) {
+      cultureCategories[String(c).toLowerCase().trim()] = true;
+    });
     var pins = [];
     (posts || []).forEach(function (p) {
       var a = p.athlete;
       if (a && a.geo) pins.push(athletePin(p, a, base));
       else if (p.geo) {
-        var isFood = !!foodCategories[String(p.category || '').toLowerCase().trim()];
-        pins.push(placePin(p, isFood, base));
+        var cat = String(p.category || '').toLowerCase().trim();
+        var topic = foodCategories[cat] ? 'food' : cultureCategories[cat] ? 'culture' : 'travel';
+        pins.push(placePin(p, topic, base));
       }
     });
     return pins;

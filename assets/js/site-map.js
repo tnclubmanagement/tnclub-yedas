@@ -845,8 +845,10 @@
         else if (activeFilter === 'Ẩm thực')
           on = en.topic === 'food' && (activeFoodCountry === 'all' || en.country === activeFoodCountry) &&
             (activeFoodRegion === 'all' || en.region === activeFoodRegion);
+        else if (activeFilter === 'Văn hóa')
+          on = en.topic === 'culture';
         else if (activeFilter === 'Du lịch')
-          on = en.kind === 'place' && en.topic !== 'food' &&
+          on = en.kind === 'place' && en.topic === 'travel' &&
             (activeCountry === 'all' ||
              (activeCountry.indexOf('continent:') === 0
                ? COUNTRY_CONTINENT[en.country] === activeCountry.slice(10)
@@ -1151,7 +1153,7 @@
       var saved = SiteStorage.getJSON(LS_KEY, {});
       saved.country = normalizeCountry(saved.country);
       if (saved.food) saved.food.country = normalizeCountry(saved.food.country);
-      var f = ['all', 'Thể thao', 'Du lịch', 'Ẩm thực'].indexOf(saved.f) >= 0 ? saved.f : DEFAULT_FILTER;
+      var f = ['all', 'Thể thao', 'Du lịch', 'Ẩm thực', 'Văn hóa'].indexOf(saved.f) >= 0 ? saved.f : DEFAULT_FILTER;
       if ((f === 'Du lịch' && !travelDrop) || (f === 'Ẩm thực' && !foodDrop)) f = 'all';
       if (saved.food && foodDialog && Object.prototype.hasOwnProperty.call(foodCountries, saved.food.country)) {
         activeFoodCountry = saved.food.country;
@@ -1180,7 +1182,7 @@
         gb.classList.add('drop-group-title-active');
         travelLabel.textContent = tx('travel', 'Du lịch');
       }
-      var initBtn = f === 'all' ? filterBar.querySelector('[data-filter="all"]')
+      var initBtn = f === 'all' || f === 'Văn hóa' ? filterBar.querySelector('[data-filter="' + f + '"]')
         : (f === 'Thể thao' ? sportDrop : f === 'Ẩm thực' ? foodDrop : travelDrop).querySelector(':scope > .home-tab');
       setMainFilter(f, initBtn); // căn khung nhìn theo filter đã lưu, giống bấm nút ◎
     } catch (e) {}
@@ -1191,6 +1193,8 @@
     if (deepSlug) {
       var deepTarget = entries.filter(function (en) { return slugOf(en.d) === deepSlug; })[0];
       if (deepTarget) {
+        // Pin đích đang bị filter ẩn → mở lại ở 'all' để marker xuất hiện
+        if (deepTarget._vis === false) setMainFilter('all', null);
         var deepLl = deepTarget.marker.getLatLng();
         map.setView(deepLl, Math.max(map.getZoom(), 5));
         openQuickview(deepTarget.d);
@@ -1204,7 +1208,7 @@
     if (activeFilter === 'all' && travelDrop && !deepPin) {
       var placeCountries = {};
       entries.forEach(function (en) {
-        if (en.kind === 'place' && en.topic !== 'food' && en.country) placeCountries[en.country] = 1;
+        if (en.kind === 'place' && en.topic === 'travel' && en.country) placeCountries[en.country] = 1;
       });
       var isoToName = {};
       Object.keys(COUNTRY_CODE).forEach(function (name) {

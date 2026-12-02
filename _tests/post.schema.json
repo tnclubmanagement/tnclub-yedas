@@ -54,6 +54,12 @@
       "minItems": 1,
       "description": "Bài có geo PHẢI có tag miền (Miền Bắc/Miền Trung/Miền Nam) hoặc place_region."
     },
+    "other_names": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "description": "Tên gọi khác của loại hình/chủ đề bài, hiển thị ở khối Thông tin nhanh."
+    },
     "geo": {
       "type": "array",
       "items": { "type": "number" },

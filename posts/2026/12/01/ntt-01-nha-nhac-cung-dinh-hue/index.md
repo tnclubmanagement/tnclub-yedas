@@ -1,16 +1,17 @@
 ---
 layout: post
-date: "2026-12-01 09:40:00 +0700"
-title: "[04 · Nhạc truyền thống Việt Nam] : Nhã nhạc cung đình Huế — nhạc của lễ"
+date: "2026-12-01 09:00:00 +0700"
+title: "[01 · Nhạc truyền thống] : Nhã nhạc cung đình Huế — nhạc của lễ"
 subtitle: "Dàn nhạc của triều Nguyễn, chỉ cất lên khi có đại lễ"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Nh%C3%A3%20nh%E1%BA%A1c%20cung%20%C4%91%C3%ACnh%20Hu%E1%BA%BF.JPG?width=1200"
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Nh%C3%A3%20nh%E1%BA%A1c%20cung%20%C4%91%C3%ACnh%20Hu%E1%BA%BF.JPG?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+other_names: ["Nhã nhạc", "Nhạc cung đình Việt Nam"]
 heritage: "UNESCO 2003 · Kiệt tác truyền khẩu"
 tags: [Nhạc truyền thống, Nhã nhạc, Huế, Miền Trung, Di sản UNESCO]
 series: "Nhạc truyền thống Việt Nam"
-series_order: 4
+series_order: 1
 series_url: "/posts/2026/12/01/nhac-truyen-thong-viet-nam/"
 place_name: "Duyệt Thị Đường, Đại Nội Huế"
 place_country: "Vietnam"

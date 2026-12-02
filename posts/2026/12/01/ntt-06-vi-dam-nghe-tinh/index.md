@@ -1,12 +1,13 @@
 ---
 layout: post
 date: "2026-12-01 10:00:00 +0700"
-title: "[06 · Nhạc truyền thống Việt Nam] : Ví, dặm — tiếng hát Nghệ Tĩnh"
+title: "[06 · Nhạc truyền thống] : Ví, dặm — tiếng hát Nghệ Tĩnh"
 subtitle: "Lời tình ca và bài kể dài của đồng bằng xứ Nghệ, hát không cần nhạc đệm"
-banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B4ng%20Lam%20%C4%91o%E1%BA%A1n%20qua%20Nghi%20Xu%C3%A2n.jpg?width=1200"
-cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B4ng%20Lam%20%C4%91o%E1%BA%A1n%20qua%20Nghi%20Xu%C3%A2n.jpg?width=1200"
+banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B4ng%20Lam%2C%20%C4%91o%E1%BA%A1n%20qua%20Nghi%20Xu%C3%A2n%2C%20H%C3%A0%20T%C4%A9nh.JPG?width=1200"
+cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B4ng%20Lam%2C%20%C4%91o%E1%BA%A1n%20qua%20Nghi%20Xu%C3%A2n%2C%20H%C3%A0%20T%C4%A9nh.JPG?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+other_names: ["Ví giặm"]
 heritage: "UNESCO 2014 · Đại diện"
 tags: [Nhạc truyền thống, Ví dặm, Nghệ Tĩnh, Miền Trung, Di sản UNESCO]
 series: "Nhạc truyền thống Việt Nam"
@@ -33,8 +34,8 @@ Năm 2014, UNESCO đưa ví dặm Nghệ Tĩnh vào **Danh sách Di sản văn h
 
 <div class="post-gallery">
   <figure>
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B4ng%20Lam%20%C4%91o%E1%BA%A1n%20qua%20Nghi%20Xu%C3%A2n.jpg?width=800" alt="Sông Lam đoạn qua Nghi Xuân, Hà Tĩnh" loading="lazy">
-    <figcaption>Sông Lam đoạn qua đất Nghi Xuân — quê hương của ví dặm. Ảnh: <a href="https://commons.wikimedia.org/wiki/File:S%C3%B4ng_Lam_%C4%91o%E1%BA%A1n_qua_Nghi_Xu%C3%A2n.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption>
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B4ng%20Lam%2C%20%C4%91o%E1%BA%A1n%20qua%20Nghi%20Xu%C3%A2n%2C%20H%C3%A0%20T%C4%A9nh.JPG?width=800" alt="Sông Lam đoạn qua Nghi Xuân, Hà Tĩnh" loading="lazy">
+    <figcaption>Sông Lam đoạn qua đất Nghi Xuân — quê hương của ví dặm. Ảnh: <a href="https://commons.wikimedia.org/wiki/File:S%C3%B4ng_Lam,_%C4%91o%E1%BA%A1n_qua_Nghi_Xu%C3%A2n,_H%C3%A0_T%C4%A9nh.JPG" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption>
   </figure>
   <figure>
     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vinh%20City.jpg?width=800" alt="Thành phố Vinh, Nghệ An" loading="lazy">

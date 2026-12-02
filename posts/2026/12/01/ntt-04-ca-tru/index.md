@@ -1,16 +1,17 @@
 ---
 layout: post
-date: "2026-12-01 09:20:00 +0700"
-title: "[03 · Nhạc truyền thống Việt Nam] : Ca trù — hát trong nhà trò"
+date: "2026-12-01 09:40:00 +0700"
+title: "[04 · Nhạc truyền thống] : Ca trù — hát trong nhà trò"
 subtitle: "Đào nương, đàn đáy, trống chầu và những thẻ trù bằng tre của quan chầu"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20tr%C3%B9%20performance.jpg?width=1200"
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20tr%C3%B9%20performance.jpg?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+other_names: ["Hát ả đào", "Hát nhà trò"]
 heritage: "UNESCO 2009 · Cần bảo vệ khẩn cấp"
 tags: [Nhạc truyền thống, Ca trù, Hà Nội, Miền Bắc, Di sản UNESCO]
 series: "Nhạc truyền thống Việt Nam"
-series_order: 3
+series_order: 4
 series_url: "/posts/2026/12/01/nhac-truyen-thong-viet-nam/"
 place_name: "Đình Kim Ngân, Hàng Bạc, Hà Nội"
 place_country: "Vietnam"

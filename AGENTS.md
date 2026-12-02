@@ -59,6 +59,7 @@ mục dưới đây trước khi coi là "xong" (trừ khi người dùng nói r
   - `_layouts/base.html` override lại front matter của theme để bỏ 2 dòng
     tải Google Fonts (Lora, Open Sans) — không cần nữa vì dùng font hệ
     thống, đỡ tải thêm request.
+- Bảng so sánh dùng chung: bọc bảng Markdown bằng `<div class="comparison-table" markdown="1" role="region" aria-label="Tên bảng" tabindex="0">` với dòng trống trước/sau bảng và trước `</div>`. Style ở `assets/css/custom-styles.css`, dùng chung nền/ô/header với bảng tổng quan `.music-comparison`; mobile cuộn ngang trong khung, ghim cột tiêu chí đầu tiên. Không viết CSS riêng cho từng bài.
 - CSS trang chủ tách riêng trong `assets/css/home.css` (hero, intro,
   bài tiêu biểu, info cards, dots và responsive), chỉ tải qua
   `_includes/head.html` khi `page.url` là `/` hoặc `/index.html`, cả VI/EN.

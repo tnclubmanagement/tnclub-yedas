@@ -1,16 +1,17 @@
 ---
 layout: post
-date: "2026-12-01 09:00:00 +0700"
-title: "[01 · Nhạc truyền thống Việt Nam] : Quan họ — hát để kết chạ"
+date: "2026-12-01 09:20:00 +0700"
+title: "[03 · Nhạc truyền thống] : Quan họ — hát để kết chạ"
 subtitle: "Làn điệu đối đáp giữa hai làng bên sông Cầu, được UNESCO ghi danh năm 2009"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Quan%20Ho-Ensemble.JPG?width=1200"
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Quan%20Ho-Ensemble.JPG?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+other_names: ["Hát quan họ", "Dân ca quan họ Kinh Bắc"]
 heritage: "UNESCO 2009 · Di sản đại diện"
 tags: [Nhạc truyền thống, Quan họ, Bắc Ninh, Miền Bắc, Di sản UNESCO]
 series: "Nhạc truyền thống Việt Nam"
-series_order: 1
+series_order: 3
 series_url: "/posts/2026/12/01/nhac-truyen-thong-viet-nam/"
 place_name: "Hội Lim, Tiên Du, Bắc Ninh"
 place_country: "Vietnam"

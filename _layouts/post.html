@@ -107,10 +107,12 @@ layout: base
         <aside class="post-side-facts" aria-label="{{ s.facts.title }}">
           <h2 class="post-facts-title">{{ s.facts.title }}</h2>
           <dl class="post-facts-list">
+            {% if page.other_names %}
             <div class="post-facts-row">
-              <dt>{{ s.facts.author }}</dt>
-              <dd>{{ page.author | default: site.author }}</dd>
+              <dt>{{ s.facts.other_names }}</dt>
+              <dd>{{ page.other_names | join: ", " }}</dd>
             </div>
+            {% endif %}
             <div class="post-facts-row">
               <dt>{{ s.facts.reading }}</dt>
               <dd>{{ s.facts.minutes_fmt | replace: '%1', read_min }}</dd>

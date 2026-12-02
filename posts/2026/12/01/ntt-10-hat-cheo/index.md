@@ -1,15 +1,16 @@
 ---
 layout: post
-date: "2026-12-01 09:50:00 +0700"
-title: "[05 · Nhạc truyền thống Việt Nam] : Hát chèo — hát để kể chuyện"
+date: "2026-12-01 10:40:00 +0700"
+title: "[10 · Nhạc truyền thống] : Hát chèo — hát để kể chuyện"
 subtitle: "Nghệ thuật sân khấu dân gian của đồng bằng Bắc Bộ, vui từ trăm năm trước"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Cheo3.jpg?width=1200"
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Cheo3.jpg?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+other_names: ["Chèo cổ", "Hát cười"]
 tags: [Nhạc truyền thống, Chèo, Thái Bình, Đồng bằng Bắc Bộ]
 series: "Nhạc truyền thống Việt Nam"
-series_order: 5
+series_order: 10
 series_url: "/posts/2026/12/01/nhac-truyen-thong-viet-nam/"
 place_name: "Nhà hát Chèo Việt Nam, Hà Nội"
 place_country: "Vietnam"

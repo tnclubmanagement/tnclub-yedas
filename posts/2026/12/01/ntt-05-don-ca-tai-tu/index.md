@@ -1,16 +1,17 @@
 ---
 layout: post
-date: "2026-12-01 09:10:00 +0700"
-title: "[02 · Nhạc truyền thống Việt Nam] : Đờn ca tài tử — hơi thở Nam Bộ"
+date: "2026-12-01 09:50:00 +0700"
+title: "[05 · Nhạc truyền thống] : Đờn ca tài tử — hơi thở Nam Bộ"
 subtitle: "Đàn kìm, câu vọng cổ và nghi thức rao của những ông đờn miệt vườn"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%B4%20h%C3%ACnh%20%C4%91%E1%BB%9Dn%20ca%20t%C3%A0i%20t%E1%BB%AD.jpg?width=1200"
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%B4%20h%C3%ACnh%20%C4%91%E1%BB%9Dn%20ca%20t%C3%A0i%20t%E1%BB%AD.jpg?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+other_names: ["Nhạc tài tử Nam Bộ"]
 heritage: "UNESCO 2013 · Di sản đại diện"
 tags: [Nhạc truyền thống, Đờn ca tài tử, Bạc Liêu, Miền Nam, Di sản UNESCO]
 series: "Nhạc truyền thống Việt Nam"
-series_order: 2
+series_order: 5
 series_url: "/posts/2026/12/01/nhac-truyen-thong-viet-nam/"
 place_name: "Khu lưu niệm Cao Văn Lầu, Bạc Liêu"
 place_country: "Vietnam"

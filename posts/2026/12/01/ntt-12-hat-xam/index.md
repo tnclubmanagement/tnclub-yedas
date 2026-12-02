@@ -1,15 +1,16 @@
 ---
 layout: post
-date: "2026-12-01 10:10:00 +0700"
-title: "[07 · Nhạc truyền thống Việt Nam] : Hát xẩm — tiếng hát rong"
+date: "2026-12-01 11:00:00 +0700"
+title: "[12 · Nhạc truyền thống] : Hát xẩm — tiếng hát rong"
 subtitle: "Làn điệu của người khiếm thị đi bộ phố cổ Hà Nội, từng tưởng đã mất"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20xam%20artists.jpg?width=1200"
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamese%20xam%20artists.jpg?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc truyền thống"
+other_names: ["Ca xẩm", "Hát xầm"]
 tags: [Nhạc truyền thống, Xẩm, Hà Nội, Hát rong, Đồng bằng Bắc Bộ]
 series: "Nhạc truyền thống Việt Nam"
-series_order: 7
+series_order: 12
 series_url: "/posts/2026/12/01/nhac-truyen-thong-viet-nam/"
 place_name: "Chợ Đồng Xuân, phố cổ Hà Nội"
 place_country: "Vietnam"

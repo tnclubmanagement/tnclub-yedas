@@ -59,8 +59,8 @@ Bài này giới thiệu **mười lăm nhóm giống, thương hiệu và dạn
 ## 2. Nho đỏ không hạt — ngọt và màu sắc đãi khách
 
 <figure>
-  <img src="{{ '/posts/2026/12/13/trai-nho/pexels-7890085.jpg' | relative_url }}" alt="Chùm nho đỏ không hạt trong bát trắng trên nền tối" loading="lazy" width="1200" height="1800">
-  <figcaption>Nho đỏ trong bát; không xác định giống từ ảnh. Ảnh: MART PRODUCTION / <a href="https://www.pexels.com/photo/red-grapes-in-a-white-bowl-7890085/" target="_blank" rel="noopener">Pexels</a>, theo Pexels License; đã thu nhỏ và nén.</figcaption>
+  <img src="{{ '/posts/2026/12/13/trai-nho/crimson-seedless.jpg' | relative_url }}" alt="Chùm nho Crimson Seedless quả đỏ thuôn chín trên giàn" loading="lazy" width="1187" height="1800">
+  <figcaption>Chùm nho Crimson Seedless đúng giống — một trong các giống nho đỏ không hạt phổ biến của California. Ảnh: Bob Nichols, USDA ARS / <a href="https://commons.wikimedia.org/wiki/File:Crimson_seedless_on_the_vine.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain; đã thu nhỏ.</figcaption>
 </figure>
 
 Flame Seedless (quả tròn vừa, mùa sớm tháng 5–10), Crimson Seedless và Scarlet Royal (quả to, thuôn, mùa cuối năm) là những cái tên hay nằm sau nhãn “nho đỏ”. Về khẩu vị, nho đỏ không hạt thường ngọt rõ và giòn; nhiều người chọn nó cho đĩa trái cây vì màu đẹp trên bàn tiệc.

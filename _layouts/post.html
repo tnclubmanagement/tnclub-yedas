@@ -105,7 +105,8 @@ layout: base
         {% assign words = content | strip_html | number_of_words %}
         {% assign read_min = words | divided_by: 200 | at_least: 1 %}
         <aside class="post-side-facts" aria-label="{{ s.facts.title }}">
-          <h2 class="post-facts-title">{{ s.facts.title }}</h2>
+          <details class="post-facts-toggle">
+          <summary class="post-facts-title" aria-label="{{ s.facts.title }}" title="{{ s.facts.title }}"><span class="post-facts-label">{{ s.facts.title }}</span><svg class="lucide lucide-play post-facts-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></summary>
           <dl class="post-facts-list">
             {% if page.other_names %}
             <div class="post-facts-row">
@@ -148,6 +149,7 @@ layout: base
               <dd>{{ page.date | date: site.date_format }}</dd>
             </div>
           </dl>
+          </details>
         </aside>
         {% endif %}
         </div>

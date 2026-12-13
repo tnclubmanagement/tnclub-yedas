@@ -7,6 +7,9 @@ banner-img: "https://images.pexels.com/photos/1132047/pexels-photo-1132047.jpeg?
 cover-img: "/posts/2026/12/12/trai-cay-theo-mien-khi-hau/cover.jpg"
 category: "Ẩm thực"
 subcategory: "Trái cây"
+series: "Khám phá thế giới trái cây"
+series_order: 1
+series_url: "/posts/2026/12/12/trai-cay-theo-mien-khi-hau/"
 tags: [Ẩm thực, Trái cây, Khí hậu, Khám phá]
 ---
 

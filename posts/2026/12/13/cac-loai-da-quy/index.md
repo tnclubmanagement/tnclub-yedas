@@ -59,6 +59,13 @@ Các giá trị Mohs dưới đây là khoảng tham khảo của vật liệu, 
 
 ## 1. Kim cương: không chỉ là “trắng và lấp lánh”
 
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Round_Brilliant_Cut_Diamond.jpg" alt="Kim cương cắt tròn brilliant với các mặt giác phản chiếu ánh sáng" loading="lazy" width="500" height="375">
+  <figcaption>Kim cương cắt tròn brilliant. Ảnh: Petra Gems (Petragems), <a href="https://commons.wikimedia.org/wiki/File:Round_Brilliant_Cut_Diamond.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; không chỉnh sửa.</figcaption>
+</figure>
+</div>
+
 Kim cương là carbon kết tinh, nổi bật nhờ độ cứng và cách tương tác với ánh sáng. Những chớp màu thường gọi là “lửa” phụ thuộc cả tính chất vật liệu lẫn chất lượng cắt mài.
 
 Khi mua kim cương không màu đến gần không màu, bạn thường gặp **4C**: carat — khối lượng, color — màu sắc, clarity — độ tinh khiết và cut — chất lượng cắt mài. Một carat bằng **0,2 gram**, không phải đơn vị đường kính. Hai viên cùng carat có thể trông lớn nhỏ khác nhau.
@@ -68,6 +75,18 @@ Khi mua kim cương không màu đến gần không màu, bạn thường gặp 
 **Cần hỏi:** đá tự nhiên hay nuôi cấy trong phòng thí nghiệm, có xử lý màu không, báo cáo giám định mô tả những gì. Moissanite và zirconia khối — thường gọi là CZ — không phải kim cương.
 
 ## 2. Ruby và sapphire: hai tên gọi, cùng một họ
+
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Ruby_gem.JPG" alt="Viên ruby đỏ đã cắt mài, có bao thể bên trong" loading="lazy" width="432" height="324">
+  <figcaption>Ruby đã cắt mài, có bao thể. Ảnh: Humanfeather, <a href="https://commons.wikimedia.org/wiki/File:Ruby_gem.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>; dùng phiên bản đã được User-duck cắt căn giữa trên Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Corundum-41673.jpg" alt="Tinh thể sapphire xanh lam tự nhiên chưa cắt mài từ Sri Lanka" loading="lazy">
+  <figcaption>Sapphire dạng tinh thể, chưa cắt mài, từ Ratnapura, Sri Lanka. Ảnh: Robert M. Lavinsky, <a href="https://commons.wikimedia.org/wiki/File:Corundum-41673.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>; không chỉnh sửa.</figcaption>
+</figure>
+</div>
 
 Cả hai đều thuộc khoáng vật **corundum**. Ruby là biến thể màu đỏ; các màu đá quý khác của corundum được gọi là sapphire. Vì vậy, sapphire có thể hồng, vàng, tím hoặc gần như không màu chứ không chỉ xanh lam.
 
@@ -80,6 +99,13 @@ Cả hai đều thuộc khoáng vật **corundum**. Ruby là biến thể màu �
 
 ## 3. Emerald: xanh lục quyến rũ nhưng cần nâng niu
 
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Beryl-34669.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original" alt="Tinh thể emerald xanh lục thô từ mỏ Coscuez, Colombia" loading="lazy">
+  <figcaption>Emerald dạng tinh thể từ mỏ Coscuez, Colombia — không phải viên đã cắt mài. Ảnh: Robert M. Lavinsky, <a href="https://commons.wikimedia.org/wiki/File:Beryl-34669.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>; không chỉnh sửa.</figcaption>
+</figure>
+</div>
+
 Emerald — ngọc lục bảo — thuộc họ **beryl**. Các bao thể và khe nứt thường gặp tạo nên thế giới bên trong mà giới chơi đá đôi khi ví như một khu vườn.
 
 Điều đó không có nghĩa mọi vết nứt đều vô hại. Khe nứt có thể làm viên đá dễ tổn thương hơn; dầu hoặc nhựa được dùng để cải thiện vẻ ngoài của những khe nứt chạm bề mặt.
@@ -90,6 +116,13 @@ Emerald — ngọc lục bảo — thuộc họ **beryl**. Các bao thể và kh
 
 ## 4. Spinel: vẻ đẹp không cần mượn tên ruby
 
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Spinel-4mb4a.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original" alt="Mẫu tinh thể spinel song tinh từ Mogok, Myanmar, chưa cắt mài" loading="lazy" width="354" height="360">
+  <figcaption>Spinel song tinh dạng thô từ Mogok, Myanmar; mẫu này đục, không đại diện cho độ trong của spinel trang sức. Ảnh: Robert M. Lavinsky, <a href="https://commons.wikimedia.org/wiki/File:Spinel-4mb4a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>; không chỉnh sửa.</figcaption>
+</figure>
+</div>
+
 Spinel có đỏ, hồng, tím, xanh và xám. Trong lịch sử, một số viên đá đỏ nổi tiếng từng bị gọi là ruby nhưng thực chất là spinel.
 
 Độ cứng 8 và vẻ sáng đẹp khiến spinel đáng chú ý khi chọn trang sức màu. Tuy nhiên, đừng mặc định đây luôn là lựa chọn “ruby giá rẻ”: những viên có màu sắc và chất lượng xuất sắc có thể rất đắt.
@@ -97,6 +130,13 @@ Spinel có đỏ, hồng, tím, xanh và xám. Trong lịch sử, một số vi�
 **Nhớ nhanh:** tên thương mại không thay thế tên khoáng vật trên báo cáo giám định.
 
 ## 5. Aquamarine: sắc biển của họ beryl
+
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Aquamarin_cut.jpg" alt="Viên aquamarine xanh lam nhạt đã cắt mài dạng giọt nước" loading="lazy">
+  <figcaption>Aquamarine đã cắt mài, khối lượng 12 carat theo mô tả nguồn. Ảnh: Werner Lang (Wela49), <a href="https://commons.wikimedia.org/wiki/File:Aquamarin_cut.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; không chỉnh sửa.</figcaption>
+</figure>
+</div>
 
 Aquamarine thường mang màu xanh lam nhạt đến xanh hơi lục, tạo cảm giác trong và nhẹ. Nó cùng họ beryl với emerald nhưng thường được gặp ở dạng có độ trong tốt hơn.
 
@@ -106,6 +146,18 @@ Màu nhạt không có nghĩa là giả; một viên aquamarine thật có thể
 
 ## 6. Tourmaline và garnet: hai bảng màu rộng hơn tên gọi
 
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Woodsies_Gem_Shop%2C_Nichols_Point_20250215-121147.jpg/960px-Woodsies_Gem_Shop%2C_Nichols_Point_20250215-121147.jpg" alt="Các tinh thể tourmaline thô trong tủ trưng bày tại Woodsies Gem Shop" loading="lazy">
+  <figcaption>Tourmaline dạng tinh thể thô, trưng bày tại Woodsies Gem Shop, Australia. Ảnh: RegionVisitor90, <a href="https://commons.wikimedia.org/wiki/File:Woodsies_Gem_Shop,_Nichols_Point_20250215-121147.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>; dùng bản thu nhỏ, không chỉnh màu.</figcaption>
+</figure>
+
+<figure>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cut_garnet_collection.JPG/960px-Cut_garnet_collection.JPG" alt="Bộ sưu tập garnet đã cắt mài với nhiều hình dạng khác nhau" loading="lazy">
+  <figcaption>Garnet đã cắt mài. Ảnh: Humanfeather / Michelle Jo, <a href="https://commons.wikimedia.org/wiki/File:Cut_garnet_collection.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>; dùng bản thu nhỏ, không chỉnh màu.</figcaption>
+</figure>
+</div>
+
 **Tourmaline** là nhóm khoáng vật với nhiều màu. Có tinh thể mang nhiều vùng màu; loại có vùng hồng và xanh thường được ví là “dưa hấu”. Kiểu cắt quyết định những vùng màu ấy hiện ra rõ đến đâu.
 
 **Garnet** thường được gọi là ngọc hồng lựu nên dễ bị hiểu là chỉ có đỏ sẫm. Thực tế nhóm này còn có các loại màu cam, xanh lục và những sắc độ khác. Tsavorite và demantoid là hai ví dụ garnet xanh nổi tiếng.
@@ -113,6 +165,13 @@ Màu nhạt không có nghĩa là giả; một viên aquamarine thật có thể
 **Cần hỏi:** loại cụ thể là gì, có xử lý không, màu thực tế thay đổi thế nào dưới các nguồn sáng? Không nên so giá chỉ bằng một từ “garnet” hay “tourmaline”.
 
 ## 7. Thạch anh: dễ bắt đầu, vẫn có nhiều điều để khám phá
+
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Collection_of_Amethyst_Gemstones.JPG/960px-Collection_of_Amethyst_Gemstones.JPG" alt="Bộ sưu tập thạch anh tím amethyst với nhiều sắc độ và kiểu cắt" loading="lazy">
+  <figcaption>Amethyst — một biến thể của thạch anh — với nhiều sắc tím và kiểu cắt. Ảnh: Michelle Jo, <a href="https://commons.wikimedia.org/wiki/File:Collection_of_Amethyst_Gemstones.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>; dùng bản thu nhỏ, không chỉnh màu.</figcaption>
+</figure>
+</div>
 
 Thạch anh phổ biến, có độ cứng 7 và nhiều biến thể dùng trong trang sức:
 
@@ -127,6 +186,18 @@ Thạch anh phổ biến, có độ cứng 7 và nhiều biến thể dùng tron
 
 ## 8. Topaz và peridot: đừng chỉ nhìn con số độ cứng
 
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Topaze_Br%C3%A9sil.jpg/960px-Topaze_Br%C3%A9sil.jpg" alt="Hai mẫu topaz hoàng gia từ mỏ Vermelhão, Brazil" loading="lazy">
+  <figcaption>Topaz hoàng gia từ Ouro Preto, Brazil. Ảnh: Didier Descouens, <a href="https://commons.wikimedia.org/wiki/File:Topaze_Br%C3%A9sil.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; dùng bản thu nhỏ, không chỉnh màu.</figcaption>
+</figure>
+
+<figure>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Peridot_crystal_%2851742300233%29.jpg/960px-Peridot_crystal_%2851742300233%29.jpg" alt="Tinh thể peridot xanh lục vàng tự nhiên từ Pakistan" loading="lazy">
+  <figcaption>Peridot dạng tinh thể thô từ Pakistan. Ảnh: Steve Jurvetson, <a href="https://commons.wikimedia.org/wiki/File:Peridot_crystal_(51742300233).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>; dùng bản thu nhỏ, không chỉnh màu.</figcaption>
+</figure>
+</div>
+
 **Topaz** có độ cứng 8, nhưng có phương cát khai rõ nên vẫn có thể tách khi bị tác động đúng hướng. Màu xanh phổ biến trên thị trường thường là kết quả chiếu xạ kết hợp gia nhiệt; việc xử lý cần được công bố.
 
 **Peridot** có màu xanh lục vàng đặc trưng và thuộc khoáng vật olivine. Với độ cứng khoảng 6,5–7, nó cần được giữ tránh cọ xát với đá cứng hơn, nhiệt cao và va đập.
@@ -134,6 +205,18 @@ Thạch anh phổ biến, có độ cứng 7 và nhiều biến thể dùng tron
 **Nhớ nhanh:** “cứng hơn” không tự động có nghĩa “chịu đòn tốt hơn”.
 
 ## 9. Ngọc jadeite và nephrite: không phải viên xanh nào cũng là cẩm thạch
+
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Jadeitite_%28jadeite_jade%29_%28Burma%29_1_%2824665206206%29.jpg/960px-Jadeitite_%28jadeite_jade%29_%28Burma%29_1_%2824665206206%29.jpg" alt="Mẫu jadeite jade thô từ Myanmar còn lớp vỏ phong hóa" loading="lazy">
+  <figcaption>Jadeite jade dạng thô từ Myanmar, còn lớp vỏ phong hóa. Ảnh: James St. John, <a href="https://commons.wikimedia.org/wiki/File:Jadeitite_(jadeite_jade)_(Burma)_1_(24665206206).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>; dùng bản thu nhỏ, không chỉnh màu.</figcaption>
+</figure>
+
+<figure>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nephrite_jordanow_slaski.jpg/960px-Nephrite_jordanow_slaski.jpg" alt="Mẫu nephrite từ Jordanów Śląski, Ba Lan" loading="lazy">
+  <figcaption>Nephrite từ Jordanów Śląski, Ba Lan — vật liệu khác jadeite ở ảnh trên. Ảnh: Piotr Sosnowski, <a href="https://commons.wikimedia.org/wiki/File:Nephrite_jordanow_slaski.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; dùng bản thu nhỏ, không chỉnh màu.</figcaption>
+</figure>
+</div>
 
 Trong cách gọi phổ biến, jade thường chỉ hai vật liệu **jadeite** và **nephrite**. Chúng khác thành phần và tính chất; tài liệu chuyên ngành còn đề cập một số vật liệu omphacite xanh trong phạm vi tên gọi jade.
 
@@ -150,6 +233,18 @@ Các ký hiệu này nói về **xử lý**, không phải thang điểm đẹp 
 **Cần hỏi:** là jadeite hay nephrite, có tẩy, tẩm hoặc nhuộm không, và kết luận phòng giám định dùng thuật ngữ nào.
 
 ## 10. Opal và ngọc trai: vẻ đẹp cần cách chăm sóc riêng
+
+<div class="gemstone-gallery">
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Opal_polished.jpg" alt="Opal được đánh bóng có ánh ngũ sắc trên nền đá trachyte" loading="lazy" width="807" height="542">
+  <figcaption>Opal đánh bóng trên nền đá trachyte, mẫu từ Červenica, Slovakia. Ảnh: Aram Dulyan (Aramgutang), <a href="https://commons.wikimedia.org/wiki/File:Opal_polished.jpg">Wikimedia Commons</a>; tác giả hiến tặng vào phạm vi công cộng (public domain), không chỉnh sửa.</figcaption>
+</figure>
+
+<figure>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Pearl_necklace.jpg/960px-Pearl_necklace.jpg" alt="Chuỗi ngọc trai với khóa cài vàng trắng" loading="lazy">
+  <figcaption>Chuỗi ngọc trai với khóa cài vàng trắng. Ảnh: Mauro Cateb, <a href="https://commons.wikimedia.org/wiki/File:Pearl_necklace.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; dùng bản thu nhỏ, không chỉnh màu.</figcaption>
+</figure>
+</div>
 
 **Opal** có thể tạo những mảng màu đổi theo góc nhìn, gọi là hiệu ứng ngũ sắc. Không phải opal nào cũng có hiệu ứng này. Khi mua, cần phân biệt opal nguyên khối với loại ghép hai lớp hoặc ba lớp — doublet, triplet — vì cách chăm sóc và giá trị khác nhau.
 

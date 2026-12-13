@@ -554,6 +554,79 @@
   }
 }
 
+.blog-post.post-body .gemstone-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.25rem;
+  clear: both;
+  margin: 1.5rem 0 2rem;
+}
+
+.blog-post.post-body .gemstone-gallery > figure {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--hairline);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.blog-post.post-body .gemstone-gallery > figure:only-child {
+  grid-column: 1 / -1;
+  width: min(100%, 480px);
+  justify-self: center;
+}
+
+.blog-post.post-body .gemstone-gallery figure img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  margin: 0;
+  padding: 1rem;
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+  background: var(--bg-light);
+  box-shadow: none;
+}
+
+.blog-post.post-body .gemstone-gallery figure img:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.blog-post.post-body .gemstone-gallery figcaption {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  border-top: 1px solid var(--hairline);
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.65;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.post-compact-view .post-body > .gemstone-gallery {
+  display: grid;
+}
+
+.post-compact-view .gemstone-gallery figcaption {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .blog-post.post-body .gemstone-gallery {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .blog-post.post-body .gemstone-gallery figure img {
+    height: 240px;
+  }
+}
+
 .coffee-media-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 240px);

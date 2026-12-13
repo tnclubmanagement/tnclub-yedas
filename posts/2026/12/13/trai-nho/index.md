@@ -81,8 +81,8 @@ Red Globe gần như là giống nho ăn tươi có hạt duy nhất còn giữ 
 ## 4. Nho đen — ngọt đậm hơn một nấc
 
 <figure>
-  <img src="{{ '/posts/2026/12/13/trai-nho/pexels-41381512.jpg' | relative_url }}" alt="Chùm nho đen trong đĩa trắng đặt trên mặt gỗ" loading="lazy" width="1200" height="1800">
-  <figcaption>Nho đen trong đĩa; không xác định giống từ ảnh. Ảnh: Wolf Art / <a href="https://www.pexels.com/photo/fresh-dark-grapes-in-elegant-white-dish-41381512/" target="_blank" rel="noopener">Pexels</a>, theo Pexels License; đã thu nhỏ và nén.</figcaption>
+  <img src="{{ '/posts/2026/12/13/trai-nho/autumn-royal.jpg' | relative_url }}" alt="Những chùm nho Autumn Royal quả đen tím trong giỏ đặt dưới gốc giàn nho" loading="lazy" width="1222" height="1800">
+  <figcaption>Chùm nho Autumn Royal đúng giống — giống nho đen không hạt quen thuộc của California; lớp phấn trắng trên vỏ là sáp tự nhiên. Ảnh: Bob Nichols, USDA ARS / <a href="https://commons.wikimedia.org/wiki/File:Autumn_Royal_grapes.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain; đã thu nhỏ.</figcaption>
 </figure>
 
 Nhóm nho đen ăn tươi — Autumn Royal, Summer Royal, Midnight Beauty, hay các tên thương mại như Adora — thường cho cảm giác ngọt đậm và vị “nho” đặc trưng mạnh hơn nho xanh. Màu đen tím trên vỏ đến từ anthocyanin, và vỏ nho đen thường phủ một lớp phấn trắng xám tự nhiên (bloom) — lớp sáp cây tự tiết để giữ nước, không phải bụi bẩn hay thuốc; nó lau đi được nhưng cũng là dấu hiệu quả còn tươi, ít bị xào nấu.

@@ -26,6 +26,7 @@
     <button type="button" class="home-tab" data-tag="thể thao" aria-pressed="false"><span class="fas fa-table-tennis fa-fw" aria-hidden="true"></span> {{ s.filters.sport }}</button>
     <button type="button" class="home-tab" data-tag="ẩm thực" aria-pressed="false"><span class="fas fa-utensils fa-fw" aria-hidden="true"></span> {{ s.filters.cuisine }}</button>
     <button type="button" class="home-tab" data-tag="văn hóa" aria-pressed="false"><span class="fas fa-landmark fa-fw" aria-hidden="true"></span> {{ s.filters.culture }}</button>
+    <button type="button" class="home-tab" data-tag="khám phá" aria-pressed="false"><span class="fas fa-compass fa-fw" aria-hidden="true"></span> {{ s.filters.discovery }}</button>
     <button type="button" class="home-tab home-tab-fav" data-tag="__fav" aria-pressed="false"><span class="fas fa-heart fa-fw" aria-hidden="true"></span> {{ s.filters.favourites }}</button>
   </div>
   <div class="home-subcat" id="home-subcat" hidden>
@@ -38,7 +39,8 @@
         {"v": "uống ngon", "l": {{ s.filters.drinks | jsonify }}},
         {"v": "tráng miệng", "l": {{ s.filters.desserts | jsonify }}}
       ],
-      "văn hóa": [{"v": "nhạc truyền thống", "l": {{ s.filters.trad_music | jsonify }}}]
+      "văn hóa": [{"v": "nhạc truyền thống", "l": {{ s.filters.trad_music | jsonify }}}],
+      "khám phá": [{"v": "đá quý", "l": {{ s.filters.gemstones | jsonify }}}]
     }</script>
   </div>
 </div>

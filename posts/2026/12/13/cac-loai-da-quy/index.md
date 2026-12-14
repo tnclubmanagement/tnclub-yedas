@@ -1,13 +1,16 @@
 ---
 layout: post
 date: "2026-12-13 09:00:00 +0700"
-title: "Các loại đá quý: từ kim cương, ruby đến ngọc và thạch anh"
+title: "[01 · Các loại đá quý] : Từ kim cương, ruby đến ngọc và thạch anh"
 subtitle: "Nhận biết những nhóm đá quen thuộc, hiểu độ cứng và chọn trang sức bằng thông tin thay vì lời quảng cáo"
 banner-img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Colored_stones.JPG/1280px-Colored_stones.JPG"
 cover-img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Colored_stones.JPG/1280px-Colored_stones.JPG"
 category: "Khám phá"
 subcategory: "Đá quý"
 tags: [Đá quý, Trang sức, Khoáng vật, Kiến thức]
+series: "Các loại đá quý"
+series_order: 1
+series_url: "/posts/2026/12/13/da-quy/"
 ---
 
 Một viên đá xanh chưa chắc là sapphire, một viên đá đỏ chưa chắc là ruby. Thế giới đá quý hấp dẫn ở chỗ cùng một khoáng vật có thể mang nhiều màu, còn hai viên nhìn gần giống nhau lại có cấu trúc, độ bền và giá trị rất khác.

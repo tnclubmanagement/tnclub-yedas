@@ -114,62 +114,62 @@ Bấm vào một ca khúc để nghe ngay trên trang. Bài đánh dấu ↗ m�
 
 <ul class="song-list">
   <li><button type="button" class="song-item" data-yt="YX1gnsqPjEU" data-song="Chia tay hoàng hôn — Thanh Lam">
-    <span class="song-num">01</span>
-    <span class="song-name">Chia tay hoàng hôn<em>Thanh Lam · phỏng thơ Hoài Vũ, 1991</em></span>
+    <img class="song-thumb" src="https://i.ytimg.com/vi/YX1gnsqPjEU/mqdefault.jpg" alt="Thanh Lam" loading="lazy">
+    <span class="song-name">Chia tay hoàng hôn<em>Bài 1991 · Thanh Lam hát · video 2023</em></span>
     <span class="song-play" aria-hidden="true">▶</span>
   </button></li>
   <li><button type="button" class="song-item" data-yt="HDsZUEaASZo" data-song="Màu hoa đỏ — Trọng Tấn">
-    <span class="song-num">02</span>
-    <span class="song-name">Màu hoa đỏ<em>Trọng Tấn · thơ Nguyễn Đức Mậu, 1991</em></span>
+    <img class="song-thumb" src="https://i.ytimg.com/vi/HDsZUEaASZo/mqdefault.jpg" alt="Trọng Tấn" loading="lazy">
+    <span class="song-name">Màu hoa đỏ<em>Bài 1991 · Trọng Tấn hát · video 2016</em></span>
     <span class="song-play" aria-hidden="true">▶</span>
   </button></li>
   <li><button type="button" class="song-item" data-yt="g6sGMmOGqB0" data-song="Khát vọng — Thanh Lam">
-    <span class="song-num">03</span>
-    <span class="song-name">Khát vọng<em>NSƯT Thanh Lam</em></span>
+    <img class="song-thumb" src="https://i.ytimg.com/vi/g6sGMmOGqB0/mqdefault.jpg" alt="Thanh Lam" loading="lazy">
+    <span class="song-name">Khát vọng<em>NSƯT Thanh Lam hát · video 2020</em></span>
     <span class="song-play" aria-hidden="true">▶</span>
   </button></li>
   <li><button type="button" class="song-item" data-yt="CO2LzidYhkM" data-song="Em tôi — Thanh Lam">
-    <span class="song-num">04</span>
-    <span class="song-name">Em tôi<em>Thanh Lam · thơ Xuân Trường</em></span>
+    <img class="song-thumb" src="https://i.ytimg.com/vi/CO2LzidYhkM/mqdefault.jpg" alt="Thanh Lam" loading="lazy">
+    <span class="song-name">Em tôi<em>Thơ Xuân Trường · Thanh Lam hát · video 2014</em></span>
     <span class="song-play" aria-hidden="true">▶</span>
   </button></li>
   <li><button type="button" class="song-item" data-yt="4OZz5JJHhRA" data-song="Miền Trung nhớ Bác — Bùi Lê Mận">
-    <span class="song-num">05</span>
-    <span class="song-name">Miền Trung nhớ Bác<em>Bùi Lê Mận</em></span>
+    <img class="song-thumb" src="https://i.ytimg.com/vi/4OZz5JJHhRA/mqdefault.jpg" alt="Bùi Lê Mận" loading="lazy">
+    <span class="song-name">Miền Trung nhớ Bác<em>Bùi Lê Mận hát · video 2019</em></span>
     <span class="song-play" aria-hidden="true">▶</span>
   </button></li>
   <li><button type="button" class="song-item" data-yt="J52thU71g68" data-song="Vầng trăng Ba Đình">
-    <span class="song-num">06</span>
-    <span class="song-name">Vầng trăng Ba Đình<em>Thơ Phạm Ngọc Cảnh, 1984</em></span>
+    <img class="song-thumb" src="https://i.ytimg.com/vi/J52thU71g68/mqdefault.jpg" alt="Vầng trăng Ba Đình" loading="lazy">
+    <span class="song-name">Vầng trăng Ba Đình<em>Bài 1984, thơ Phạm Ngọc Cảnh · video 2019</em></span>
     <span class="song-play" aria-hidden="true">▶</span>
   </button></li>
   <li><a class="song-item" href="https://www.youtube.com/results?search_query=g%E1%BB%ADi+em+%E1%BB%9F+cu%E1%BB%91i+s%C3%B4ng+h%E1%BB%93ng+thu%E1%BA%ADn+y%E1%BA%BFn+anh+th%C6%A1+tr%E1%BB%8Dng+t%E1%BA%A5n" target="_blank" rel="noopener">
-    <span class="song-num">07</span>
-    <span class="song-name">Gửi em ở cuối sông Hồng<em>Thơ Dương Soái · Anh Thơ &amp; Trọng Tấn</em></span>
+    <span class="song-thumb song-thumb-note" aria-hidden="true">♪</span>
+    <span class="song-name">Gửi em ở cuối sông Hồng<em>Bài 1979, thơ Dương Soái · Anh Thơ &amp; Trọng Tấn hát</em></span>
     <span class="song-play" aria-hidden="true">↗</span>
   </a></li>
   <li><a class="song-item" href="https://www.youtube.com/results?search_query=b%C3%A1c+h%E1%BB%93+m%E1%BB%99t+t%C3%ACnh+y%C3%AAu+bao+la+thanh+hoa" target="_blank" rel="noopener">
-    <span class="song-num">08</span>
-    <span class="song-name">Bác Hồ, một tình yêu bao la<em>NSND Thanh Hoa · 1979</em></span>
+    <span class="song-thumb song-thumb-note" aria-hidden="true">♪</span>
+    <span class="song-name">Bác Hồ, một tình yêu bao la<em>Bài 1979 · NSND Thanh Hoa hát</em></span>
     <span class="song-play" aria-hidden="true">↗</span>
   </a></li>
   <li><a class="song-item" href="https://www.youtube.com/results?search_query=ng%C6%B0%E1%BB%9Di+v%E1%BB%81+th%C4%83m+qu%C3%AA+thu+hi%E1%BB%81n+thu%E1%BA%ADn+y%E1%BA%BFn" target="_blank" rel="noopener">
-    <span class="song-num">09</span>
-    <span class="song-name">Người về thăm quê<em>NSND Thu Hiền</em></span>
+    <span class="song-thumb song-thumb-note" aria-hidden="true">♪</span>
+    <span class="song-name">Người về thăm quê<em>NSND Thu Hiền hát</em></span>
     <span class="song-play" aria-hidden="true">↗</span>
   </a></li>
   <li><a class="song-item" href="https://www.youtube.com/results?search_query=%C4%91i+trong+h%C6%B0%C6%A1ng+tr%C3%A0m+thu%E1%BA%ADn+y%E1%BA%BFn+thu+hi%E1%BB%81n" target="_blank" rel="noopener">
-    <span class="song-num">10</span>
-    <span class="song-name">Đi trong hương tràm<em>NSND Thu Hiền · phỏng thơ Hoài Vũ, 1982</em></span>
+    <span class="song-thumb song-thumb-note" aria-hidden="true">♪</span>
+    <span class="song-name">Đi trong hương tràm<em>Bài 1982, phỏng thơ Hoài Vũ · NSND Thu Hiền hát</em></span>
     <span class="song-play" aria-hidden="true">↗</span>
   </a></li>
   <li><a class="song-item" href="https://www.youtube.com/results?search_query=t%C3%ACnh+y%C3%AAu+kh%C3%B4ng+l%E1%BB%9Di+thu%E1%BA%ADn+y%E1%BA%BFn+thanh+lam" target="_blank" rel="noopener">
-    <span class="song-num">11</span>
-    <span class="song-name">Tình yêu không lời<em>Thanh Lam &amp; Đàm Vĩnh Hưng · phỏng Vĩnh Quang Lê</em></span>
+    <span class="song-thumb song-thumb-note" aria-hidden="true">♪</span>
+    <span class="song-name">Tình yêu không lời<em>Phỏng Vĩnh Quang Lê · Thanh Lam &amp; Đàm Vĩnh Hưng hát</em></span>
     <span class="song-play" aria-hidden="true">↗</span>
   </a></li>
   <li><a class="song-item" href="https://www.youtube.com/results?search_query=m%E1%BB%97i+d%C3%B2ng+th%C6%B0+b%C3%A1c+s%C3%A1ng+ng%E1%BB%9Di+ni%E1%BB%81m+tin+thu%E1%BA%ADn+y%E1%BA%BFn" target="_blank" rel="noopener">
-    <span class="song-num">12</span>
+    <span class="song-thumb song-thumb-note" aria-hidden="true">♪</span>
     <span class="song-name">Mỗi dòng thư Bác sáng ngời niềm tin<em>Hợp xướng · thời chiến trường B</em></span>
     <span class="song-play" aria-hidden="true">↗</span>
   </a></li>

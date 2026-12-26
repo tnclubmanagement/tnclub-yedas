@@ -846,12 +846,23 @@
   border-radius: 8px;
 }
 
-.blog-post.post-body .song-num {
+.blog-post.post-body .song-thumb {
   flex: 0 0 auto;
-  width: 1.9rem;
-  font-size: 0.82rem;
+  width: 4rem;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--hairline);
+  display: block;
+}
+
+.blog-post.post-body .song-thumb-note {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--hairline);
   color: var(--muted);
-  text-align: center;
+  font-size: 1rem;
 }
 
 .blog-post.post-body .song-name {

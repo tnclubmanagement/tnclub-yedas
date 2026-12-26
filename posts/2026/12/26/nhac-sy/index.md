@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Nhạc sỹ"
-subtitle: "Những người đã viết nên tiếng hát của một thời — Thuận Yến, Phó Đức Phương, Phan Huỳnh Điểu…"
+subtitle: "Những người đã viết nên tiếng hát của một thời — Thuận Yến, Phó Đức Phương, Phan Huỳnh Điểu, Trịnh Công Sơn…"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Tinh%20lute%20from%20Vietnam.jpg?width=1200"
 ---
 
@@ -23,6 +23,10 @@ Mục này kể về họ — những nhạc sỹ Việt Nam đã để lại nh
   <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-03-phan-huynh-dieu/' | relative_url }}">
     <img src="{{ '/posts/2026/12/26/ns-03-phan-huynh-dieu/phan-huynh-dieu.jpg' | relative_url }}" alt="Nhạc sỹ Phan Huỳnh Điểu" loading="lazy">
     <div class="menu-series-card-body"><span class="menu-series-num">Bài 03</span><h3 class="menu-series-title"><span>Phan Huỳnh Điểu</span>: bậc thầy phổ thơ</h3><p class="menu-series-desc">"Con chim vàng" của nhạc Việt — 11 năm ôm "Bóng cây Kơ-nia", phổ "Cuộc đời vẫn đẹp sao" trên giường bệnh.</p></div>
+  </a>
+  <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-04-trinh-cong-son/' | relative_url }}">
+    <img src="{{ '/posts/2026/12/26/ns-04-trinh-cong-son/trinh-cong-son.jpg' | relative_url }}" alt="Nhạc sỹ Trịnh Công Sơn" loading="lazy">
+    <div class="menu-series-card-body"><span class="menu-series-num">Bài 04</span><h3 class="menu-series-title"><span>Trịnh Công Sơn</span>: người viết nhạc để quên đau thương</h3><p class="menu-series-desc">Hơn 600 ca khúc thành một thứ âm nhạc riêng mang tên "nhạc Trịnh" — từ "Diễm xưa" đến "Nối vòng tay lớn".</p></div>
   </a>
 </div>
 

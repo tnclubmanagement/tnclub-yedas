@@ -39,7 +39,10 @@
         {"v": "uống ngon", "l": {{ s.filters.drinks | jsonify }}},
         {"v": "tráng miệng", "l": {{ s.filters.desserts | jsonify }}}
       ],
-      "văn hóa": [{"v": "nhạc truyền thống", "l": {{ s.filters.trad_music | jsonify }}}],
+      "văn hóa": [
+        {"v": "nhạc truyền thống", "l": {{ s.filters.trad_music | jsonify }}},
+        {"v": "nhạc sỹ", "l": {{ s.filters.musicians | jsonify }}}
+      ],
       "khám phá": [{"v": "đá quý", "l": {{ s.filters.gemstones | jsonify }}}]
     }</script>
   </div>

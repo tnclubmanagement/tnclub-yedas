@@ -1,8 +1,8 @@
 ---
 layout: post
 date: "2026-12-26 09:00:00 +0700"
-title: "[01 · Nhạc sỹ] : Thuận Yến — người viết tình ca cho Bác và cho hoàng hôn"
-subtitle: "Đoàn Hữu Công, cậu văn công Liên khu V năm 1949, sau này là Đại tá và tác giả 'Vầng trăng Ba Đình', 'Chia tay hoàng hôn'"
+title: "[01 · Nhạc sỹ] : Thuận Yến — từ chàng văn công đến tác giả hai thế giới nhạc"
+subtitle: "Đoàn Hữu Công quê Quảng Nam, 17 tuổi vào văn công Liên khu V, sau này là Đại tá — và là người viết cả 'Vầng trăng Ba Đình' lẫn 'Chia tay hoàng hôn'"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi%2C%20Vietnam%2C%20Ba%20Dinh%20Square.jpg?width=1200"
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Dinh%20Square%20September%202nd%2C%201945.jpg?width=1200"
 category: "Văn hóa"
@@ -15,55 +15,92 @@ series_order: 1
 series_url: "/posts/2026/12/26/nhac-sy/"
 ---
 
-Nhiều người thuộc "Chia tay hoàng hôn" hay "Vầng trăng Ba Đình" từ lâu trước khi biết tên người viết. Thuận Yến là một trong những nhạc sỹ có nhiều sáng tác về Chủ tịch Hồ Chí Minh nhất — 26 ca khúc — đồng thời là tác giả của những bản tình ca buồn đến mức người ta tưởng ông chỉ viết tình ca.
+Có một kiểu nhạc sỹ mà người ta thuộc nhiều bài của ông trước khi nhớ nổi tên ông. "Chia tay hoàng hôn" — thuộc. "Vầng trăng Ba Đình" — nghe từ nhỏ. "Gửi em ở cuối sông Hồng", "Màu hoa đỏ", "Miền Trung nhớ Bác" — đều của một người: Thuận Yến.
+
+Điều ít ai ngờ là hai vũ trụ ấy — hùng ca kháng chiến và tình ca da diết — do cùng một ngòi bút viết ra. Bạn thân của ông thừa nhận đã bất ngờ: người viết hùng ca suốt dặm đường chiến tranh, khuôn mặt và dáng đi khắc khổ, lại có thể viết những giai điệu tình ca đặc biệt đến thế. Ông còn giữ một kỷ lục hiếm có: **26 ca khúc viết về Chủ tịch Hồ Chí Minh** — nhiều nhất trong các nhạc sỹ Việt Nam.
 
 *Ảnh banner: quảng trường Ba Đình, nơi gắn với "Vầng trăng Ba Đình". Ảnh: Vyacheslav Argenberg, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Ảnh bìa: quảng trường Ba Đình ngày 2/9/1945 — ảnh tư liệu lịch sử qua [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ba_Dinh_Square_September_2nd,_1945.jpg).*
 
-## Từ Đoàn Hữu Công đến Thuận Yến
+## Đoàn Hữu Công, cậu văn công mười bảy tuổi
 
-Ông tên khai sinh **Đoàn Hữu Công**, sinh ngày 15/8/1932 tại Duy Xuyên, Quảng Nam. Năm 1949, 17 tuổi, ông tham gia Đoàn văn công Khu ủy Liên khu V — bước vào kháng chiến bằng nghề hát.
+Ông tên khai sinh **Đoàn Hữu Công**, sinh ngày 15/8/1932 tại làng Duy Trinh, nay là xã Duy Xuyên, Quảng Nam. Năm 1949 — khi mới 17 tuổi — cậu lặng lẽ rời lũy tre xanh quê nhà để gia nhập Đoàn văn công Khu ủy Liên khu V, bước vào kháng chiến chống Pháp bằng nghề hát.
 
-Bút danh Thuận Yến ra đời từ chính quê hương: cha quê **Duy Thuận**, mẹ quê **Duy Yên** — ghép lại là tên ông sau này. Bút danh được chọn năm 1965, khi ông xung phong vào chiến trường B cùng Đoàn văn công Quân giải phóng Trị Thiên; khi gửi tác phẩm về Hà Nội, người biên tập và phát thanh viên của Đài Tiếng nói Việt Nam ghi nhận cái tên mới ấy.
+Bút danh **Thuận Yến** mang trong mình cả quê hương lẫn một chi tiết tình cờ. Cha ông quê **Duy Thuận**, mẹ quê **Duy Yên** — ghép lại thành "Thuận Yên". Ông bắt đầu dùng nó năm 1965, khi xung phong vào chiến trường B cùng Đoàn văn công Quân giải phóng Trị Thiên. Khi bản thảo gửi về Hà Nội, khâu dịch mã sơ suất khiến "Thuận Yên" thành "Thuận Yến" — cũng giống cách Huỳnh Minh Liêng thành Huỳnh Minh Siêng. Cái tên lỗi ấy gắn với ông suốt đời.
 
-Giữa hai lần đi bộ đội, ông được cử học lớp trung cấp sáng tác tại Nhạc viện Hà Nội (1961) — trường nay là Học viện Âm nhạc quốc gia Việt Nam. Sau chiến tranh, ông công tác lâu năm tại Đài Tiếng nói Việt Nam và giữ cương vị Trưởng ban Âm nhạc, rồi về Đoàn văn công Tổng cục Xây dựng kinh tế. Cấp bậc cuối cùng của ông là **Đại tá** — ít nhạc sỹ trữ tình nào mang quân hàm ấy.
+Giữa hai lần đi bộ đội, ông được cử học lớp trung cấp sáng tác tại Nhạc viện Hà Nội năm 1961 — trường nay là Học viện Âm nhạc quốc gia Việt Nam. Cũng tại đây, ông thường ngồi giúp hoà thanh cho một nữ sinh tên **Thanh Hương**, nghệ sỹ đàn tranh — người sau này là vợ ông.
+
+## Người lính cầm bút
+
+Năm 1964, hai người cùng vào chiến trường với Đoàn văn công Quân giải phóng Trị Thiên. Thuận Yến kể mãi sau vẫn không quên gương mặt nhoà nước mắt của những cô gái mười tám đôi mươi trong đêm ngủ rừng đầu tiên — khung cảnh ấy ở lại trong nhạc ông. Năm 1968, tổ chức đứng ra làm đám cưới cho hai người giữa rừng núi Trị Thiên.
+
+Trong chiến tranh ông viết những bài đi cùng hành trình của mình: "Mỗi bước ta đi", "Bài ca tiếp vận", "Mỗi dòng thư Bác sáng ngời niềm tin", "Con gái mẹ đã trở thành chiến sĩ". Khi hòa bình lập lại, ông công tác lâu năm tại Đài Tiếng nói Việt Nam với cương vị Trưởng ban Âm nhạc, rồi về Đoàn văn công Tổng cục Xây dựng kinh tế. Cấp bậc cuối cùng của ông là **Đại tá** — ít nhạc sỹ tình ca nào mang quân hàm ấy.
+
+## Câu chuyện sau "Chia tay hoàng hôn"
+
+Đây có lẽ là câu chuyện đằng sau ca khúc được kể nhiều nhất trong nhạc Việt.
+
+Sau chiến dịch Tết Mậu Thân 1968, vợ ông — nghệ sỹ Thanh Hương — bị bệnh nặng, phải ra miền Bắc điều trị. Hai vợ chồng son chia tay ở ngã ba đường 9, Quảng Trị, trong một buổi hoàng hôn đầm đìa nước mắt — vì cuộc ra đi ấy **không có ngày hẹn gặp**, và trong chiến tranh, không ai biết còn cơ hội gặp lại hay không. Đứa con đầu được hoài thai trong chính lần bịn rịn đó — về sau trở thành ca sỹ Thanh Lam.
+
+Hơn hai mươi năm sau, năm 1991, Thuận Yến đọc bài thơ *Hoàng hôn lặng lẽ* của nhà thơ Hoài Vũ và thấy mình được đưa về đúng buổi chiều ấy. Ông kể: "Tôi đã chọn 6 câu thơ của Hoài Vũ để viết nên bản tình ca *Chia tay hoàng hôn*. Với mỗi câu thơ mà tôi biến đổi — như 'Ngoài kia phiên chợ vãn lâu rồi' thành 'hoàng hôn yên lặng cũng theo về', hay 'xa vườn xưa chim chiền chiện tha mồi' thành 'xa hàng cây đêm hò hẹn ta ngồi' — đều gắn với một kỷ niệm thực của vợ chồng chúng tôi. Nhất là khi điệp khúc 'chia tay anh chia tay hoàng hôn' được cất lên, tôi như được nghe lại tiếng gọi tha thiết của Thanh Hương khi tôi cất bước vào chiến trường."
+
+Rồi vòng tròn khép lại: năm 1991 đó cũng là năm **Thanh Lam** hát chính ca khúc của cha để đoạt giải cao nhất cuộc thi đơn ca nhạc nhẹ — danh hiệu "nữ hoàng nhạc nhẹ" bắt đầu từ đây, từ bài hát được viết vì cuộc chia tay mà có cô. Đến nay dù nhiều giọng ca đã hát "Chia tay hoàng hôn", người ta vẫn thấy như ca khúc này được viết ra để cho Lam hát. Bài hát được Đài Tiếng nói Việt Nam vinh danh là bài hát được nhiều người ưa thích năm 1992–1993.
+
+## "Gửi em ở cuối sông Hồng": hai câu chuyện trong một bài hát
+
+Bài hát này đi qua hai đời chiến tranh.
+
+Tháng 2/1979, khi cuộc chiến bảo vệ biên giới phía Bắc nổ ra được vài ngày, nhà thơ **Dương Soái** — lúc đó là phóng viên Đài Phát thanh Hoàng Liên Sơn — lên mặt trận Lào Cai. Các chiến sĩ gặp ông thì nhờ gửi thư về nhà: người viết xong, người mới gấp ba chưa kịp bỏ phong bì, người chỉ đọc địa chỉ nhờ đánh điện "con vẫn sống". Kiểm tra những lá thư tại ga Phố Lu, Dương Soái nhận ra các địa chỉ gần như đều nằm dọc con sông Hồng — Hà Sơn Bình, Hà Nam Ninh, Thái Bình, Hải Hưng, Vĩnh Phú, Hà Nội. Bài thơ *Gửi em ở cuối sông Hồng* ra đời ngày 20/2/1979, từ hình ảnh dòng sông nối chiến trường và hậu phương.
+
+Thuận Yến kể phần còn lại: năm 1980, trong chuyến công tác lên biên giới sau cuộc chiến, ông gặp vợ chồng một chiến sĩ. Vợ quê Thái Bình — cuối sông Hồng; chồng đang chốt ở biên giới Bát Xát — thượng nguồn sông Hồng. Hai người vừa cưới ít ngày thì chiến tranh nổ ra, và chị đã lặn lội lên tận biên giới thăm chồng. Ông xúc động muốn viết một bài hát về chuyện tình người lính trẻ ấy mà chưa viết được — cho đến khi gặp bài thơ của Dương Soái. Hai đầu sông Hồng, hai câu chuyện, thành một bài hát.
 
 ## Hai dòng nhạc trong một người
 
-### Nhạc kháng chiến và những bài hát về Bác
+### Hùng ca: nhạc của người lính và những bài về Bác
 
-Trong lửa chiến tranh ông viết "Mỗi bước ta đi", "Bài ca tiếp vận", "Mỗi dòng thư Bác sáng ngời niềm tin", "Con gái mẹ đã trở thành chiến sĩ". Khi hòa bình, ông tiếp tục với "Bác Hồ, một tình yêu bao la", "Miền Trung nhớ Bác", "Vầng trăng Ba Đình", "Người về thăm quê" — các bài được ghi nhận nhiều nhất trong hai lần xét giải lớn.
+26 ca khúc về Bác Hồ — kỷ lục được báo chí nhắc đến nhiều lần — gồm "Mỗi dòng thư Bác sáng ngời niềm tin", "Bác Hồ, một tình yêu bao la", "Miền Trung nhớ Bác", "Vầng trăng Ba Đình", "Người về thăm quê", "Lê-nin, Người đến đất nước tôi"… Hai bài "Bác Hồ, một tình yêu bao la" và "Miền Trung nhớ Bác" nằm trong cụm giúp ông nhận Giải thưởng Nhà nước năm 2001. **"Vầng trăng Ba Đình"** — giải nhất ca khúc của Bộ Văn hoá 1987 — là bài có mặt ở cả hai cụm giải lớn của ông, và được xem như chuẩn mực của dòng ca ngợi: trang nhã, xa vời, không một nốt thừa.
+
+### Tình ca: khám phá muộn của một nhạc sỹ quân đội
+
+Không phải đến tận thập niên 80 ông mới viết tình ca. Ngay từ năm 1982, ông thử nghiệm bằng bản phổ thơ Hoài Vũ **"Đi trong hương tràm"** — ca khúc lập tức được tuổi trẻ đón nhận vì âm hưởng Nam bộ qua tâm hồn đa cảm của ông. Đầu thời đổi mới, ông muốn chứng tỏ mình "chưa già" với **"Tình yêu không lời"** (phỏng theo Vĩnh Quang Lê): câu "Chưa dám hôn nhau — chưa lời thổ lộ — mà sao hơi thở như là của nhau" trở thành cách nói về tình yêu mà người xưa gọi là "duyên".
+
+Sau "Chia tay hoàng hôn" là **"Màu hoa đỏ"** — giải ca khúc xuất sắc của Bộ Quốc phòng 1994 — cùng "Em tôi", "Khát vọng". Một nhạc sỹ quân đội khắc khổ viết ra những dòng tình ca ấy là điều bạn bè thân thiết vẫn thấy lạ — và đó cũng là nét riêng trong danh mục của ông.
 
 <div class="comparison-table" markdown="1" role="region" aria-label="Ca khúc tiêu biểu của Thuận Yến" tabindex="0">
 
-| Ca khúc tiêu biểu | Gợi nhớ |
+| Ca khúc | Hoàn cảnh / ghi chú |
 |---|---|
 | Vầng trăng Ba Đình | Giải nhất ca khúc của Bộ Văn hoá 1987; có trong cả hai cụm giải thưởng lớn |
-| Người về thăm quê | Một trong năm tác phẩm cụm Giải thưởng Hồ Chí Minh 2017 |
-| Gửi em ở cuối sông Hồng | Cùng cụm giải 2017; viết về đôi lứa chia xa thời chiến |
-| Miền Trung nhớ Bác | Nằm trong cụm Giải thưởng Nhà nước 2001 |
+| Chia tay hoàng hôn | Viết từ kỷ niệm chia tay vợ ở đường 9 Quảng Trị, 1968; Thanh Lam đoạt giải nhạc nhẹ 1991 |
+| Gửi em ở cuối sông Hồng | Phổ thơ Dương Soái (1979, mặt trận Lào Cai) gặp câu chuyện chốt Bát Xát (1980) |
+| Người về thăm quê | Nằm trong cụm truy tặng Giải thưởng Hồ Chí Minh 2017 |
+| Miền Trung nhớ Bác | Trong cụm Giải thưởng Nhà nước 2001 |
 | Bác Hồ, một tình yêu bao la | Cùng cụm 2001; hát nhiều trong các ngày lễ lớn |
+| Màu hoa đỏ | Giải ca khúc xuất sắc của Bộ Quốc phòng 1994 |
+| Đi trong hương tràm | Phổ thơ Hoài Vũ, 1982 — mở đầu thử nghiệm nhạc nhẹ của ông |
+| Tình yêu không lời | Phỏng theo Vĩnh Quang Lê, đầu thời đổi mới |
 
 </div>
 
-### Bản tình ca ở một đời khác
-
-Cùng một ngòi bút, bước sang đề tài trữ tình Thuận Yến viết những bài mềm và nhớ: **"Chia tay hoàng hôn"** — bài hát được nhiều người ưa thích của Đài Tiếng nói Việt Nam 1992–1993 — cùng **"Màu hoa đỏ"** (giải ca khúc xuất sắc của Bộ Quốc phòng 1994), "Em tôi", "Khát vọng". "Chia tay hoàng hôn" gắn với giọng con gái ông — ca sỹ **Thanh Lam** — đến mức báo chí từng mượn tên bài hát để viết lời vĩnh biệt ông năm 2014: "Nhạc sĩ Thuận Yến đã chia tay hoàng hôn".
-
 ## Một gia đình âm nhạc
 
-Vợ ông là NSƯT **Hồ Thanh Hương**. Hai con đều theo nghệ thuật: **Thanh Lam** — diva hàng đầu của nhạc nhẹ Việt Nam — và **Trí Minh** — nhạc sỹ, nhà sản xuất âm nhạc. Có thể nói nhạc Thuận Yến được hát tiếp chính trong nhà mình.
+Vợ ông — **Hồ Thanh Hương** — là nghệ sỹ đàn tranh, sau này được phong tặng NSƯT. Hai con đều theo nghệ thuật: **Thanh Lam**, diva hàng đầu của nhạc nhẹ Việt Nam, và **Trí Minh**, nhạc sỹ kiêm nhà sản xuất âm nhạc. Nhạc Thuận Yến vì thế được hát tiếp chính trong nhà mình — và cuộc đời ông cũng gắn với nhạc theo cách hiếm có: bài hát lớn nhất của con gái viết từ cuộc chia tay của cha mẹ, trong chính khoảnh khắc có cô.
 
-Ông mất ngày 24/5/2014 tại Hà Nội, hưởng thọ 82 tuổi. Ba năm sau, 2017, ông được truy tặng Giải thưởng Hồ Chí Minh về văn học — nghệ thuật với chùm "Gửi em ở cuối sông Hồng", "Con gái mẹ đã trở thành chiến sĩ", "Vầng trăng Ba Đình", "Chia tay hoàng hôn", "Người về thăm quê" — trước đó là Giải thưởng Nhà nước 2001.
+Ông mất ngày 24/5/2014 tại Hà Nội, hưởng thọ 82 tuổi — báo chí viết lời vĩnh biệt ông bằng chính tên ca khúc của ông: *"Nhạc sĩ Thuận Yến đã chia tay hoàng hôn"*, *"Ánh hoàng hôn không tắt"*. Ba năm sau, 2017, ông được truy tặng Giải thưởng Hồ Chí Minh về văn học — nghệ thuật với chùm "Gửi em ở cuối sông Hồng", "Con gái mẹ đã trở thành chiến sĩ", "Vầng trăng Ba Đình", "Chia tay hoàng hôn", "Người về thăm quê".
 
-## Nên nghe trước ba bài này
+## Nên nghe theo thứ tự này
 
-1. **"Vầng trăng Ba Đình"** — chuẩn mực của dòng ca ngợi, giai điệu trang nhã và xa vời.
-2. **"Chia tay hoàng hôn"** — nghe bản của Thanh Lam để thấy hai thế hệ trong một bài.
-3. **"Gửi em ở cuối sông Hồng"** — tình ca thời chiến, câu cuối nổi tiếng về hai đầu nỗi nhớ.
+1. **"Đi trong hương tràm"** — nghe trước để thấy nhạc sỹ quân đội bước sang nhạc nhẹ từ 1982.
+2. **"Chia tay hoàng hôn"** — bản của Thanh Lam: đọc xong câu chuyện 1968 rồi hẵng nghe.
+3. **"Gửi em ở cuối sông Hồng"** — nhớ hình ảnh những lá thư ở ga Phố Lu.
+4. **"Vầng trăng Ba Đình"** — đứng ở phía hùng ca để đối chiếu.
+5. **"Tình yêu không lời"** — kết bằng câu "duyên" nhẹ nhàng nhất của ông.
 
 ### Nguồn tham khảo
 
 - [Thuận Yến — Wikipedia tiếng Việt](https://vi.wikipedia.org/wiki/Thu%E1%BA%ADn_Y%E1%BA%BFn): tiểu sử, gốc bút danh, danh mục giải thưởng.
+- [Người đã chia tay hoàng hôn — Tuổi Trẻ](https://tuoitre.vn/nguoi-da-chia-tay-hoang-hon-609233.htm): chuyện tình với nghệ sỹ Thanh Hương, lỗi dịch mã trong bút danh, "Đi trong hương tràm" và "Tình yêu không lời".
+- [Chuyện tình chưa kể của nhạc sĩ Thuận Yến — Người đưa tin](https://www.nguoiduatin.vn/chuyen-tinh-chua-ke-cua-nhac-si-thuan-yen-20471882.htm): cuộc chia tay ở ngã ba đường 9 và lời kể của ông về việc phổ thơ Hoài Vũ.
+- [Gửi em ở cuối sông Hồng — từ thơ đến nhạc — Quân đội nhân dân](http://sknc.qdnd.vn/van-hoc-su-kien/gui-em-o-cuoi-song-hong-tu-tho-den-nhac-500622) và [Báo Dân trí](https://dantri.com.vn/van-hoa/chuyen-xuc-dong-ve-hoan-canh-ra-doi-cua-bai-tho-gui-em-o-cuoi-song-hong-20190217151623004.htm): câu chuyện của nhà thơ Dương Soái tại mặt trận 1979 và người vợ chiến sĩ ở Bát Xát.
 - [Hồ sơ nghệ sỹ Thuận Yến — TTXVN](https://nvsk.vnanet.vn/thuan-yen-6899.vna): ngày sinh/mất, khen thưởng, chùm tác phẩm truy tặng 2017.
 - [Nhạc sỹ Thuận Yến — Ánh hoàng hôn không tắt — Chinhphu.vn](https://baochinhphu.vn/nhac-sy-thuan-yen-anh-hoang-hon-khong-tat-102164518.htm): con số 26 ca khúc về Bác Hồ và bối cảnh sáng tác.
 - [VOV — Nhạc sĩ Thuận Yến được tặng Giải thưởng Hồ Chí Minh](https://vov.vn/van-hoa-giai-tri/nhac-si-thuan-yen-dinh-ngoc-lienduoc-tang-giai-thuong-ho-chi-minh-615830.vov): quyết định truy tặng tháng 4/2017.

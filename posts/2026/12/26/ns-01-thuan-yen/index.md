@@ -4,7 +4,7 @@ date: "2026-12-26 09:00:00 +0700"
 title: "[01 · Nhạc sỹ] : Thuận Yến — từ chàng văn công đến tác giả hai thế giới nhạc"
 subtitle: "Đoàn Hữu Công quê Quảng Nam, 17 tuổi vào văn công Liên khu V, sau này là Đại tá — và là người viết cả 'Vầng trăng Ba Đình' lẫn 'Chia tay hoàng hôn'"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi%2C%20Vietnam%2C%20Ba%20Dinh%20Square.jpg?width=1200"
-cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Dinh%20Square%20September%202nd%2C%201945.jpg?width=1200"
+cover-img: "/posts/2026/12/26/ns-01-thuan-yen/thuan-yen.jpg"
 category: "Văn hóa"
 subcategory: "Nhạc sỹ"
 other_names: ["Đoàn Hữu Công"]
@@ -19,9 +19,14 @@ Có một kiểu nhạc sỹ mà người ta thuộc nhiều bài của ông tr�
 
 Điều ít ai ngờ là hai vũ trụ ấy — hùng ca kháng chiến và tình ca da diết — do cùng một ngòi bút viết ra. Bạn thân của ông thừa nhận đã bất ngờ: người viết hùng ca suốt dặm đường chiến tranh, khuôn mặt và dáng đi khắc khổ, lại có thể viết những giai điệu tình ca đặc biệt đến thế. Ông còn giữ một kỷ lục hiếm có: **26 ca khúc viết về Chủ tịch Hồ Chí Minh** — nhiều nhất trong các nhạc sỹ Việt Nam.
 
-*Ảnh banner: quảng trường Ba Đình, nơi gắn với "Vầng trăng Ba Đình". Ảnh: Vyacheslav Argenberg, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Ảnh bìa: quảng trường Ba Đình ngày 2/9/1945 — ảnh tư liệu lịch sử qua [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ba_Dinh_Square_September_2nd,_1945.jpg).*
+*Ảnh banner: quảng trường Ba Đình, nơi gắn với "Vầng trăng Ba Đình". Ảnh: Vyacheslav Argenberg, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Ảnh bìa: nhạc sỹ Thuận Yến năm 2009, nguồn [Tuổi Trẻ](https://tuoitre.vn/nguoi-da-chia-tay-hoang-hon-609233.htm).*
 
 ## Đoàn Hữu Công, cậu văn công mười bảy tuổi
+
+<figure>
+  <img src="{{ '/posts/2026/12/26/ns-01-thuan-yen/thuan-yen.jpg' | relative_url }}" alt="Nhạc sỹ Thuận Yến mặc quân phục Đại tá, tay gảy đàn guitar" loading="lazy">
+  <figcaption>Nhạc sỹ Thuận Yến trong quân phục Đại tá, tự đàn trong một sự kiện năm 2009. Ảnh: <a href="https://tuoitre.vn/nguoi-da-chia-tay-hoang-hon-609233.htm" target="_blank" rel="noopener">Nguyễn Thụy Kha / Tuổi Trẻ</a>.</figcaption>
+</figure>
 
 Ông tên khai sinh **Đoàn Hữu Công**, sinh ngày 15/8/1932 tại làng Duy Trinh, nay là xã Duy Xuyên, Quảng Nam. Năm 1949 — khi mới 17 tuổi — cậu lặng lẽ rời lũy tre xanh quê nhà để gia nhập Đoàn văn công Khu ủy Liên khu V, bước vào kháng chiến chống Pháp bằng nghề hát.
 
@@ -50,6 +55,11 @@ Rồi vòng tròn khép lại: năm 1991 đó cũng là năm **Thanh Lam** hát 
 Bài hát này đi qua hai đời chiến tranh.
 
 Tháng 2/1979, khi cuộc chiến bảo vệ biên giới phía Bắc nổ ra được vài ngày, nhà thơ **Dương Soái** — lúc đó là phóng viên Đài Phát thanh Hoàng Liên Sơn — lên mặt trận Lào Cai. Các chiến sĩ gặp ông thì nhờ gửi thư về nhà: người viết xong, người mới gấp ba chưa kịp bỏ phong bì, người chỉ đọc địa chỉ nhờ đánh điện "con vẫn sống". Kiểm tra những lá thư tại ga Phố Lu, Dương Soái nhận ra các địa chỉ gần như đều nằm dọc con sông Hồng — Hà Sơn Bình, Hà Nam Ninh, Thái Bình, Hải Hưng, Vĩnh Phú, Hà Nội. Bài thơ *Gửi em ở cuối sông Hồng* ra đời ngày 20/2/1979, từ hình ảnh dòng sông nối chiến trường và hậu phương.
+
+<figure>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnam%2C%20Hanoi%2C%20Panoramic%20view%20of%20Red%20River.jpg?width=800" alt="Sông Hồng nhìn từ cầu Long Biên, Hà Nội" loading="lazy">
+  <figcaption>Sông Hồng nhìn từ cầu Long Biên — dòng sông nối chiến trường và hậu phương trong bài hát. Ảnh: Vyacheslav Argenberg, <a href="https://commons.wikimedia.org/wiki/File:Vietnam,_Hanoi,_Panoramic_view_of_Red_River.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a>.</figcaption>
+</figure>
 
 Thuận Yến kể phần còn lại: năm 1980, trong chuyến công tác lên biên giới sau cuộc chiến, ông gặp vợ chồng một chiến sĩ. Vợ quê Thái Bình — cuối sông Hồng; chồng đang chốt ở biên giới Bát Xát — thượng nguồn sông Hồng. Hai người vừa cưới ít ngày thì chiến tranh nổ ra, và chị đã lặn lội lên tận biên giới thăm chồng. Ông xúc động muốn viết một bài hát về chuyện tình người lính trẻ ấy mà chưa viết được — cho đến khi gặp bài thơ của Dương Soái. Hai đầu sông Hồng, hai câu chuyện, thành một bài hát.
 
@@ -82,6 +92,11 @@ Sau "Chia tay hoàng hôn" là **"Màu hoa đỏ"** — giải ca khúc xuất s
 </div>
 
 ## Một gia đình âm nhạc
+
+<figure>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Thanh%20Lam.jpg?width=800" alt="Ca sỹ Thanh Lam trên sân khấu" loading="lazy">
+  <figcaption>Thanh Lam — đứa con được hoài thai trong cuộc chia tay 1968, sau đoạt giải nhạc nhẹ 1991 bằng chính "Chia tay hoàng hôn" của cha. Ảnh: DangTungDuong, <a href="https://commons.wikimedia.org/wiki/File:Thanh_Lam.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</figcaption>
+</figure>
 
 Vợ ông — **Hồ Thanh Hương** — là nghệ sỹ đàn tranh, sau này được phong tặng NSƯT. Hai con đều theo nghệ thuật: **Thanh Lam**, diva hàng đầu của nhạc nhẹ Việt Nam, và **Trí Minh**, nhạc sỹ kiêm nhà sản xuất âm nhạc. Nhạc Thuận Yến vì thế được hát tiếp chính trong nhà mình — và cuộc đời ông cũng gắn với nhạc theo cách hiếm có: bài hát lớn nhất của con gái viết từ cuộc chia tay của cha mẹ, trong chính khoảnh khắc có cô.
 

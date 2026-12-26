@@ -13,7 +13,7 @@ Mục này kể về họ — những nhạc sỹ Việt Nam đã để lại nh
 
 <div class="menu-series">
   <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-01-thuan-yen/' | relative_url }}">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi%2C%20Vietnam%2C%20Ba%20Dinh%20Square.jpg?width=960" alt="Quảng trường Ba Đình, Hà Nội" loading="lazy">
+    <img src="{{ '/posts/2026/12/26/ns-01-thuan-yen/thuan-yen.jpg' | relative_url }}" alt="Nhạc sỹ Thuận Yến trong quân phục Đại tá" loading="lazy">
     <div class="menu-series-card-body"><span class="menu-series-num">Bài 01</span><h3 class="menu-series-title"><span>Thuận Yến</span>: người viết tình ca cho Bác và cho hoàng hôn</h3><p class="menu-series-desc">Từ Đoàn văn công Liên khu V đến "Vầng trăng Ba Đình", "Chia tay hoàng hôn" — một đời nhạc giữa chiến tranh và tình yêu.</p></div>
   </a>
   <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-02-pho-duc-phuong/' | relative_url }}">
@@ -24,5 +24,5 @@ Mục này kể về họ — những nhạc sỹ Việt Nam đã để lại nh
 
 ## Nguồn tham khảo
 
-- Ảnh banner: đàn tính của người Tày, Nùng — Wikimedia Commons. Ảnh thẻ: quảng trường Ba Đình (Vyacheslav Argenberg, CC BY 4.0) và hồ Ba Bể (Ekrem Canli, CC BY-SA 3.0).
+- Ảnh banner: đàn tính của người Tày, Nùng — Wikimedia Commons. Ảnh thẻ: nhạc sỹ Thuận Yến (nguồn Tuổi Trẻ) và hồ Ba Bể (Ekrem Canli, CC BY-SA 3.0).
 - Tiểu sử và danh mục tác phẩm đối chiếu từ Wikipedia tiếng Việt, TTXVN và báo chí trong nước — chi tiết nguồn ghi ở cuối từng bài.

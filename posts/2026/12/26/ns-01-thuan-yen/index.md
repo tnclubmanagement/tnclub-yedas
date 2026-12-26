@@ -133,9 +133,9 @@ Bấm vào một ca khúc để nghe ngay trên trang. Bài đánh dấu ↗ m�
     <span class="song-name">Em tôi<em>Thanh Lam · thơ Xuân Trường</em></span>
     <span class="song-play" aria-hidden="true">▶</span>
   </button></li>
-  <li><button type="button" class="song-item" data-yt="ZbVOeX4r5TY" data-song="Miền Trung nhớ Bác — Thu Hiền">
+  <li><button type="button" class="song-item" data-yt="hSo2bJtUKfM" data-song="Miền Trung nhớ Bác — Bùi Lê Mận">
     <span class="song-num">05</span>
-    <span class="song-name">Miền Trung nhớ Bác<em>NSND Thu Hiền</em></span>
+    <span class="song-name">Miền Trung nhớ Bác<em>Bùi Lê Mận</em></span>
     <span class="song-play" aria-hidden="true">▶</span>
   </button></li>
   <li><button type="button" class="song-item" data-yt="J52thU71g68" data-song="Vầng trăng Ba Đình">
@@ -175,7 +175,7 @@ Bấm vào một ca khúc để nghe ngay trên trang. Bài đánh dấu ↗ m�
   </a></li>
 </ul>
 
-*Bản nhúng từ YouTube: "Chia tay hoàng hôn", "Khát vọng", "Em tôi" — Thanh Lam; "Màu hoa đỏ" — kênh chính thức của Trọng Tấn; "Miền Trung nhớ Bác" — Thu Hiền; "Vầng trăng Ba Đình" — bản lưu trữ.*
+*Bản nhúng từ YouTube: "Chia tay hoàng hôn", "Khát vọng", "Em tôi" — Thanh Lam; "Màu hoa đỏ" — kênh chính thức của Trọng Tấn; "Miền Trung nhớ Bác" — Bùi Lê Mận; "Vầng trăng Ba Đình" — bản lưu trữ.*
 
 ### Nguồn tham khảo
 

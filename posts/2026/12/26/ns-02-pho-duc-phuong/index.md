@@ -60,13 +60,74 @@ Năm 2001 ông được tặng **Giải thưởng Nhà nước về văn học �
 
 Đầu năm 2020 ông phát hiện mắc ung thư tụy. Tháng 7 năm đó, các con tổ chức đêm nhạc "Khúc hát phiêu ly" để cổ vũ cha giữ tinh thần lạc quan. Ông mất ngày 19/9/2020 tại Hà Nội, hưởng thọ 76 tuổi.
 
-## Nên nghe trước ba bài này
+## Nghe nhạc Phó Đức Phương
 
-1. **"Hồ trên núi"** — nghe bản của Mỹ Linh hoặc Trọng Tấn để thấy âm hưởng quan họ trong ca khúc mới.
-2. **"Trên đỉnh Phù Vân"** — khí chất lớn nhất trong nhạc ông.
-3. **"Chảy đi sông ơi"** — cách tiết tấu dân gian gặp nhịp đương đại.
+Bấm vào một ca khúc để nghe ngay trên trang. Bài đánh dấu ↗ mở tìm kiếm trên YouTube vì chưa có bản chính thức để nhúng. Nếu chưa biết bắt đầu từ đâu: "Hồ trên núi" → "Trên đỉnh Phù Vân" → "Chảy đi sông ơi".
 
-Có thể nghe tiếp playlist sáu sáng tác đã tuyển ở [bài Dân gian đương đại]({{ '/posts/2026/12/02/ntt-15-dan-gian-duong-dai/' | relative_url }}) — do bài viết tuyển chọn, không phải album chính thức của nhạc sỹ.
+<ul class="song-list">
+  <li><button type="button" class="song-item" data-yt="CLgIj_Y8Gcg" data-song="Hồ trên núi — Thu Phương">
+    <span class="song-num">01</span>
+    <span class="song-name">Hồ trên núi<em>Thu Phương · âm hưởng quan họ, cụm Giải thưởng Nhà nước 2001</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="CU7MUBNrCsA" data-song="Trên đỉnh Phù Vân — Mỹ Linh">
+    <span class="song-num">02</span>
+    <span class="song-name">Trên đỉnh Phù Vân<em>Mỹ Linh · Live Tour "Và em sẽ hát"</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="Nqzg-3l9Wao" data-song="Chảy đi sông ơi — Tùng Dương">
+    <span class="song-num">03</span>
+    <span class="song-name">Chảy đi sông ơi<em>Tùng Dương · Human Live Concert</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="WIVwDDJyYXY" data-song="Huyền thoại hồ Núi Cốc — Anh Thơ">
+    <span class="song-num">04</span>
+    <span class="song-name">Huyền thoại hồ Núi Cốc<em>Anh Thơ · tích truyện Thái Nguyên</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="FIGy2Lp0YlU" data-song="Về quê — Anh Thơ">
+    <span class="song-num">05</span>
+    <span class="song-name">Về quê<em>Anh Thơ · guitar Đức Nhã</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="vr2uzKHYsNs" data-song="Những cô gái quan họ — Trọng Tấn">
+    <span class="song-num">06</span>
+    <span class="song-name">Những cô gái quan họ<em>Trọng Tấn · cụm Giải thưởng Nhà nước 2001</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=t%C3%ACnh+ca+t%C3%A2y+b%E1%BA%AFc+ph%C3%B3+%C4%91%E1%BB%A9c+ph%C6%B0%C6%A1ng" target="_blank" rel="noopener">
+    <span class="song-num">07</span>
+    <span class="song-name">Tình ca Tây Bắc<em>Thơ Nguyễn Đình Thi</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=h%C3%A1t+tr%C3%AAn+qu%C3%AA+h%C6%B0%C6%A1ng+ph%C3%B3+%C4%91%E1%BB%A9c+ph%C6%B0%C6%A1ng" target="_blank" rel="noopener">
+    <span class="song-num">08</span>
+    <span class="song-name">Hát trên quê hương<em>Thơ Hữu Thỉnh</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=m%E1%BB%99t+tho%C3%A1ng+t%C3%A2y+h%E1%BB%93+ph%C3%B3+%C4%91%E1%BB%A9c+ph%C6%B0%C6%A1ng" target="_blank" rel="noopener">
+    <span class="song-num">09</span>
+    <span class="song-name">Một thoáng Tây Hồ<em>Cụm Giải thưởng Nhà nước 2001</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=kh%C3%B4ng+th%E1%BB%83+v%C3%A0+c%C3%B3+th%E1%BB%83+ph%C3%B3+%C4%91%E1%BB%A9c+ph%C6%B0%C6%A1ng+thanh+lam" target="_blank" rel="noopener">
+    <span class="song-num">10</span>
+    <span class="song-name">Không thể và có thể<em>Thanh Lam</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=d%C3%B2ng+s%C3%B4ng+k%C3%BD+%E1%BB%A9c+ph%C3%B3+%C4%91%E1%BB%A9c+ph%C6%B0%C6%A1ng" target="_blank" rel="noopener">
+    <span class="song-num">11</span>
+    <span class="song-name">Dòng sông ký ức</span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=g%E1%BB%ADi+gi%C3%B3+cho+m%C3%A2y+ng%C3%A0n+bay+ph%C3%B3+%C4%91%E1%BB%A9c+ph%C6%B0%C6%A1ng" target="_blank" rel="noopener">
+    <span class="song-num">12</span>
+    <span class="song-name">Gửi gió cho mây ngàn bay</span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+</ul>
+
+*Bản nhúng từ kênh chính thức của các ca sỹ: Thu Phương, Mỹ Linh, Tùng Dương, Anh Thơ và Trọng Tấn — trùng với tuyển chọn đã dùng ở [bài Dân gian đương đại]({{ '/posts/2026/12/02/ntt-15-dan-gian-duong-dai/' | relative_url }}).*
 
 ### Nguồn tham khảo
 

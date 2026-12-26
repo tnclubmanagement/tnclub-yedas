@@ -544,6 +544,9 @@
     // Toggle so sánh trước/sau trong bài viết.
     initBeforeAfterToggles();
 
+    // Danh sách bài hát: bấm mở dialog phát YouTube.
+    initSongDialogs();
+
     // Homepage: lọc bài viết tiêu biểu theo tag + dots điều hướng section.
     initFeaturedStories();
     initHomeSectionDots();
@@ -616,6 +619,67 @@
     window.addEventListener("scroll", requestUpdate, { passive: true });
     window.addEventListener("resize", requestUpdate);
     update();
+  }
+
+  // Danh sách bài hát (.song-list): mỗi nút .song-item[data-yt] mở 1 dialog
+  // <dialog> native với iframe youtube-nocookie; đóng thì gỡ iframe để dừng
+  // phát. Không có JS thì các mục vẫn là danh sách/liên kết bình thường.
+  function initSongDialogs() {
+    var buttons = document.querySelectorAll(".song-item[data-yt]");
+    if (!buttons.length) return;
+
+    var dialog;
+    var titleEl;
+    var body;
+    var lastTrigger;
+
+    function ensureDialog() {
+      if (dialog) return;
+      dialog = document.createElement("dialog");
+      dialog.className = "song-dialog";
+      dialog.innerHTML =
+        '<div class="song-dialog-head">' +
+          '<h3 class="song-dialog-title"></h3>' +
+          '<button type="button" class="song-dialog-close" aria-label="Đóng" title="Đóng">×</button>' +
+        '</div>' +
+        '<div class="song-dialog-body"></div>';
+      titleEl = dialog.querySelector(".song-dialog-title");
+      body = dialog.querySelector(".song-dialog-body");
+
+      dialog.querySelector(".song-dialog-close").addEventListener("click", function () {
+        dialog.close();
+      });
+      dialog.addEventListener("close", function () {
+        body.innerHTML = "";
+        if (lastTrigger) lastTrigger.focus();
+      });
+      dialog.addEventListener("click", function (event) {
+        if (event.target === dialog) dialog.close();
+      });
+      document.body.appendChild(dialog);
+    }
+
+    function play(button) {
+      var id = button.getAttribute("data-yt");
+      if (!id || !/^[A-Za-z0-9_-]{6,20}$/.test(id) ||
+          typeof HTMLDialogElement === "undefined") return;
+      ensureDialog();
+      var song = button.getAttribute("data-song") || "Video";
+      titleEl.textContent = song;
+      var frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
+      frame.title = song;
+      frame.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");
+      frame.setAttribute("allowfullscreen", "");
+      body.innerHTML = "";
+      body.appendChild(frame);
+      lastTrigger = button;
+      dialog.showModal();
+    }
+
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () { play(button); });
+    });
   }
 
   function initBeforeAfterToggles() {

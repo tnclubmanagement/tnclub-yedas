@@ -810,6 +810,141 @@
   color: var(--muted);
 }
 
+/* ---------- Danh sách bài hát: bấm mở dialog phát YouTube ---------- */
+.blog-post.post-body .song-list {
+  list-style: none;
+  margin: 1.2rem 0 1.6rem;
+  padding: 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.blog-post.post-body .song-list li {
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.blog-post.post-body .song-item {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  padding: 0.7rem 0.4rem;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1rem;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.blog-post.post-body .song-item:hover,
+.blog-post.post-body .song-item:focus-visible {
+  background: var(--hairline);
+  border-radius: 8px;
+}
+
+.blog-post.post-body .song-num {
+  flex: 0 0 auto;
+  width: 1.9rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.blog-post.post-body .song-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.blog-post.post-body .song-name em {
+  display: block;
+  margin-top: 0.1rem;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.blog-post.post-body .song-play {
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--hairline);
+  color: var(--accent-secondary);
+  font-size: 0.8rem;
+}
+
+.blog-post.post-body .song-item:hover .song-play {
+  border-color: var(--accent-secondary);
+}
+
+/* Dialog phát video: dùng thẻ <dialog> native của JS trong custom-animations.js */
+.song-dialog {
+  width: min(720px, 92vw);
+  padding: 0;
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.3);
+}
+
+.song-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.song-dialog-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0.9rem;
+}
+
+.song-dialog-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.song-dialog-close {
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--hairline);
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.song-dialog-body {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.song-dialog-body iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 
 /* ================= Style bài theo chuyên mục =================
    Gán tự động qua class trên <body> (xem _layouts/base.html):

@@ -67,7 +67,7 @@ Thuận Yến kể phần còn lại: năm 1980, trong chuyến công tác lên 
 
 ### Hùng ca: nhạc của người lính và những bài về Bác
 
-26 ca khúc về Bác Hồ — kỷ lục được báo chí nhắc đến nhiều lần — gồm "Mỗi dòng thư Bác sáng ngời niềm tin", "Bác Hồ, một tình yêu bao la", "Miền Trung nhớ Bác", "Vầng trăng Ba Đình", "Người về thăm quê", "Lê-nin, Người đến đất nước tôi"… Hai bài "Bác Hồ, một tình yêu bao la" và "Miền Trung nhớ Bác" nằm trong cụm giúp ông nhận Giải thưởng Nhà nước năm 2001. **"Vầng trăng Ba Đình"** — giải nhất ca khúc của Bộ Văn hoá 1987 — là bài có mặt ở cả hai cụm giải lớn của ông, và được xem như chuẩn mực của dòng ca ngợi: trang nhã, xa vời, không một nốt thừa.
+26 ca khúc về Bác Hồ — kỷ lục được báo chí nhắc đến nhiều lần — gồm "Mỗi dòng thư Bác sáng ngời niềm tin", "Bác Hồ, một tình yêu bao la", "Miền Trung nhớ Bác", "Vầng trăng Ba Đình", "Người về thăm quê", "Lê-nin, Người đến đất nước tôi"… Hai bài "Bác Hồ, một tình yêu bao la" và "Miền Trung nhớ Bác" nằm trong cụm giúp ông nhận Giải thưởng Nhà nước năm 2001. **"Vầng trăng Ba Đình"** — giải nhất ca khúc của Bộ Văn hoá 1987 — là bài có mặt ở cả hai cụm giải lớn của ông, và được xem như chuẩn mực của dòng ca ngợi: trang nhã, xa vời, không một nốt thừa. Về giọng hát, ông từng khẳng định người ông "bằng lòng nhất" khi thể hiện các ca khúc về Bác là **NSND Thanh Hoa** — chính giọng ca phát "Bác Hồ, một tình yêu bao la" lần đầu trên sóng Đài Tiếng nói Việt Nam năm 1979; còn **NSND Thu Hiền** gắn với "Miền Trung nhớ Bác" và "Người về thăm quê". Riêng "Bác Hồ, một tình yêu bao la", ông mạnh dạn viết trên nhịp 6/8 dìu dặt thay vì thần thái trang trọng thường thấy — vì ông muốn Bác "gần gũi, đời thường hơn".
 
 ### Tình ca: khám phá muộn của một nhạc sỹ quân đội
 
@@ -102,13 +102,74 @@ Vợ ông — **Hồ Thanh Hương** — là nghệ sỹ đàn tranh, sau này �
 
 Ông mất ngày 24/5/2014 tại Hà Nội, hưởng thọ 82 tuổi — báo chí viết lời vĩnh biệt ông bằng chính tên ca khúc của ông: *"Nhạc sĩ Thuận Yến đã chia tay hoàng hôn"*, *"Ánh hoàng hôn không tắt"*. Ba năm sau, 2017, ông được truy tặng Giải thưởng Hồ Chí Minh về văn học — nghệ thuật với chùm "Gửi em ở cuối sông Hồng", "Con gái mẹ đã trở thành chiến sĩ", "Vầng trăng Ba Đình", "Chia tay hoàng hôn", "Người về thăm quê".
 
-## Nên nghe theo thứ tự này
+## Nghe nhạc Thuận Yến
 
-1. **"Đi trong hương tràm"** — nghe trước để thấy nhạc sỹ quân đội bước sang nhạc nhẹ từ 1982.
-2. **"Chia tay hoàng hôn"** — bản của Thanh Lam: đọc xong câu chuyện 1968 rồi hẵng nghe.
-3. **"Gửi em ở cuối sông Hồng"** — nhớ hình ảnh những lá thư ở ga Phố Lu.
-4. **"Vầng trăng Ba Đình"** — đứng ở phía hùng ca để đối chiếu.
-5. **"Tình yêu không lời"** — kết bằng câu "duyên" nhẹ nhàng nhất của ông.
+Bấm vào một ca khúc để nghe ngay trên trang. Bài đánh dấu ↗ mở tìm kiếm trên YouTube vì chưa có bản chính thức để nhúng. Nếu chưa biết bắt đầu từ đâu: nghe theo thứ tự "Đi trong hương tràm" → "Chia tay hoàng hôn" → "Gửi em ở cuối sông Hồng" → "Vầng trăng Ba Đình" → "Tình yêu không lời" — đi từ thử nghiệm nhạc nhẹ 1982 đến đỉnh hùng ca.
+
+<ul class="song-list">
+  <li><button type="button" class="song-item" data-yt="YX1gnsqPjEU" data-song="Chia tay hoàng hôn — Thanh Lam">
+    <span class="song-num">01</span>
+    <span class="song-name">Chia tay hoàng hôn<em>Thanh Lam · phỏng thơ Hoài Vũ, 1991</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="HDsZUEaASZo" data-song="Màu hoa đỏ — Trọng Tấn">
+    <span class="song-num">02</span>
+    <span class="song-name">Màu hoa đỏ<em>Trọng Tấn · thơ Nguyễn Đức Mậu, 1991</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="g6sGMmOGqB0" data-song="Khát vọng — Thanh Lam">
+    <span class="song-num">03</span>
+    <span class="song-name">Khát vọng<em>NSƯT Thanh Lam</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="CO2LzidYhkM" data-song="Em tôi — Thanh Lam">
+    <span class="song-num">04</span>
+    <span class="song-name">Em tôi<em>Thanh Lam · thơ Xuân Trường</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="ZbVOeX4r5TY" data-song="Miền Trung nhớ Bác — Thu Hiền">
+    <span class="song-num">05</span>
+    <span class="song-name">Miền Trung nhớ Bác<em>NSND Thu Hiền</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><button type="button" class="song-item" data-yt="J52thU71g68" data-song="Vầng trăng Ba Đình">
+    <span class="song-num">06</span>
+    <span class="song-name">Vầng trăng Ba Đình<em>Thơ Phạm Ngọc Cảnh, 1984</em></span>
+    <span class="song-play" aria-hidden="true">▶</span>
+  </button></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=g%E1%BB%ADi+em+%E1%BB%9F+cu%E1%BB%91i+s%C3%B4ng+h%E1%BB%93ng+thu%E1%BA%ADn+y%E1%BA%BFn+anh+th%C6%A1+tr%E1%BB%8Dng+t%E1%BA%A5n" target="_blank" rel="noopener">
+    <span class="song-num">07</span>
+    <span class="song-name">Gửi em ở cuối sông Hồng<em>Thơ Dương Soái · Anh Thơ &amp; Trọng Tấn</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=b%C3%A1c+h%E1%BB%93+m%E1%BB%99t+t%C3%ACnh+y%C3%AAu+bao+la+thanh+hoa" target="_blank" rel="noopener">
+    <span class="song-num">08</span>
+    <span class="song-name">Bác Hồ, một tình yêu bao la<em>NSND Thanh Hoa · 1979</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=ng%C6%B0%E1%BB%9Di+v%E1%BB%81+th%C4%83m+qu%C3%AA+thu+hi%E1%BB%81n+thu%E1%BA%ADn+y%E1%BA%BFn" target="_blank" rel="noopener">
+    <span class="song-num">09</span>
+    <span class="song-name">Người về thăm quê<em>NSND Thu Hiền</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=%C4%91i+trong+h%C6%B0%C6%A1ng+tr%C3%A0m+thu%E1%BA%ADn+y%E1%BA%BFn+thu+hi%E1%BB%81n" target="_blank" rel="noopener">
+    <span class="song-num">10</span>
+    <span class="song-name">Đi trong hương tràm<em>NSND Thu Hiền · phỏng thơ Hoài Vũ, 1982</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=t%C3%ACnh+y%C3%AAu+kh%C3%B4ng+l%E1%BB%9Di+thu%E1%BA%ADn+y%E1%BA%BFn+thanh+lam" target="_blank" rel="noopener">
+    <span class="song-num">11</span>
+    <span class="song-name">Tình yêu không lời<em>Thanh Lam &amp; Đàm Vĩnh Hưng · phỏng Vĩnh Quang Lê</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+  <li><a class="song-item" href="https://www.youtube.com/results?search_query=m%E1%BB%97i+d%C3%B2ng+th%C6%B0+b%C3%A1c+s%C3%A1ng+ng%E1%BB%9Di+ni%E1%BB%81m+tin+thu%E1%BA%ADn+y%E1%BA%BFn" target="_blank" rel="noopener">
+    <span class="song-num">12</span>
+    <span class="song-name">Mỗi dòng thư Bác sáng ngời niềm tin<em>Hợp xướng · thời chiến trường B</em></span>
+    <span class="song-play" aria-hidden="true">↗</span>
+  </a></li>
+</ul>
+
+*Bản nhúng từ YouTube: "Chia tay hoàng hôn", "Khát vọng", "Em tôi" — Thanh Lam; "Màu hoa đỏ" — kênh chính thức của Trọng Tấn; "Miền Trung nhớ Bác" — Thu Hiền; "Vầng trăng Ba Đình" — bản lưu trữ.*
 
 ### Nguồn tham khảo
 

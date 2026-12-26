@@ -7,6 +7,10 @@ banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Be%20Lake%
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Be%20National%20Park%20banner%20Ba%20Be%20Lake.jpg?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc sỹ"
+person_born: "23/7/1944 · thôn Đa Ngưu, xã Tân Tiến, Văn Giang, Hưng Yên"
+person_died: "19/9/2020 · Hà Nội, 76 tuổi"
+person_occupation: "Nhạc sỹ · Tổng thư ký Trung tâm Bảo vệ quyền tác giả âm nhạc Việt Nam (VCPMC)"
+person_famous_for: "Dòng nhạc dân gian đương đại · 'Hồ trên núi' · 'Tình ca Tây Bắc'"
 heritage: "Giải thưởng Nhà nước về Văn học — Nghệ thuật 2001"
 tags: [Nhạc sỹ, Phó Đức Phương, Âm nhạc, Văn hóa, Dân gian đương đại]
 series: "Nhạc sỹ"

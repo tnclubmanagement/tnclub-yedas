@@ -60,6 +60,10 @@
       "minItems": 1,
       "description": "Tên gọi khác của loại hình/chủ đề bài, hiển thị ở khối Thông tin nhanh."
     },
+    "person_born": { "type": "string", "description": "Ngày/nơi sinh của nhân vật (namecard Thông tin nhanh)." },
+    "person_died": { "type": "string", "description": "Ngày/nơi mất của nhân vật." },
+    "person_occupation": { "type": "string", "description": "Nghề nghiệp/chức danh của nhân vật." },
+    "person_famous_for": { "type": "string", "description": "Điểm nổi bật gắn với nhân vật." },
     "geo": {
       "type": "array",
       "items": { "type": "number" },

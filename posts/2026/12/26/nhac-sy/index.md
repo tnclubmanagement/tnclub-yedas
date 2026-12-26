@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Nhạc sỹ"
-subtitle: "Những người đã viết nên tiếng hát của một thời — Thuận Yến, Phó Đức Phương, Phan Huỳnh Điểu, Trịnh Công Sơn…"
+subtitle: "Những người đã viết nên tiếng hát của một thời — Thuận Yến, Phó Đức Phương, Phan Huỳnh Điểu, Trịnh Công Sơn, Trần Tiến, Phạm Duy, Nguyễn Văn Tý, Đỗ Nhuận…"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Tinh%20lute%20from%20Vietnam.jpg?width=1200"
 ---
 
@@ -27,6 +27,22 @@ Mục này kể về họ — những nhạc sỹ Việt Nam đã để lại nh
   <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-04-trinh-cong-son/' | relative_url }}">
     <img src="{{ '/posts/2026/12/26/ns-04-trinh-cong-son/trinh-cong-son.jpg' | relative_url }}" alt="Nhạc sỹ Trịnh Công Sơn" loading="lazy">
     <div class="menu-series-card-body"><span class="menu-series-num">Bài 04</span><h3 class="menu-series-title"><span>Trịnh Công Sơn</span>: người viết nhạc để quên đau thương</h3><p class="menu-series-desc">Hơn 600 ca khúc thành một thứ âm nhạc riêng mang tên "nhạc Trịnh" — từ "Diễm xưa" đến "Nối vòng tay lớn".</p></div>
+  </a>
+  <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-05-tran-tien/' | relative_url }}">
+    <img src="{{ '/posts/2026/12/26/ns-05-tran-tien/tran-tien.jpg' | relative_url }}" alt="Nhạc sỹ Trần Tiến" loading="lazy">
+    <div class="menu-series-card-body"><span class="menu-series-num">Bài 05</span><h3 class="menu-series-title"><span>Trần Tiến</span>: gã du ca của làng nhạc Việt</h3><p class="menu-series-desc">Từ hậu đài đoàn ca múa đến "ông hoàng pop số 1" — "Sắc màu", "Ngẫu hứng sông Hồng" và 16 năm ở ẩn.</p></div>
+  </a>
+  <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-06-pham-duy/' | relative_url }}">
+    <img src="{{ '/posts/2026/12/26/ns-06-pham-duy/pham-duy.jpg' | relative_url }}" alt="Nhạc sỹ Phạm Duy" loading="lazy">
+    <div class="menu-series-card-body"><span class="menu-series-num">Bài 06</span><h3 class="menu-series-title"><span>Phạm Duy</span>: cây đại thụ của tân nhạc</h3><p class="menu-series-desc">Hơn 70 năm, hơn 1.000 ca khúc qua mọi thể loại — từ "Tình Ca" đến "Bà mẹ Gio Linh".</p></div>
+  </a>
+  <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-07-nguyen-van-ty/' | relative_url }}">
+    <img src="{{ '/posts/2026/12/26/ns-07-nguyen-van-ty/nguyen-van-ty.jpg' | relative_url }}" alt="Nhạc sỹ Nguyễn Văn Tý" loading="lazy">
+    <div class="menu-series-card-body"><span class="menu-series-num">Bài 07</span><h3 class="menu-series-title"><span>Nguyễn Văn Tý</span>: người hát theo tiếng dân</h3><p class="menu-series-desc">Từ dàn nhạc nhà thờ ở Vinh đến "Người đi xây hồ Kẻ Gỗ" — viết nhạc bằng cách sống cùng dân từng vùng.</p></div>
+  </a>
+  <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-08-do-nhuan/' | relative_url }}">
+    <img src="{{ '/posts/2026/12/26/ns-08-do-nhuan/do-nhuan.jpg' | relative_url }}" alt="Nhạc sỹ Đỗ Nhuận" loading="lazy">
+    <div class="menu-series-card-body"><span class="menu-series-num">Bài 08</span><h3 class="menu-series-title"><span>Đỗ Nhuận</span>: âm thanh của cả một thời đại</h3><p class="menu-series-desc">"Du kích ca" viết trong tù Sơn La đến vở opera đầu tiên của Việt Nam — Tổng thư ký đầu tiên Hội Nhạc sĩ.</p></div>
   </a>
 </div>
 

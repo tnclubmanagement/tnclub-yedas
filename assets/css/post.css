@@ -1103,6 +1103,19 @@
   font-size: 0.9rem;
 }
 
+/* Ảnh chân dung đầu namecard nhân vật trong sidebar */
+.post-facts-photo {
+  padding: 0.6rem;
+}
+.post-facts-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--hairline);
+  display: block;
+}
+
 /* Ô Di sản trong sidebar: nền vàng nhạt kiểu infobox */
 .post-facts-heritage dd {
   display: inline-block;

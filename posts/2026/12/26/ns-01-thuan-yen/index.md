@@ -8,6 +8,8 @@ cover-img: "/posts/2026/12/26/ns-01-thuan-yen/thuan-yen.jpg"
 category: "Văn hóa"
 subcategory: "Nhạc sỹ"
 other_names: ["Đoàn Hữu Công"]
+person_photo: "/posts/2026/12/26/ns-01-thuan-yen/thuan-yen.jpg"
+person_photo_alt: "Nhạc sỹ Thuận Yến mặc quân phục Đại tá, tay gảy đàn guitar"
 person_born: "15/8/1932 · làng Duy Trinh, Duy Xuyên, Quảng Nam"
 person_died: "24/5/2014 · Hà Nội, 82 tuổi"
 person_occupation: "Nhạc sỹ · Đại tá · cựu Trưởng ban Âm nhạc Đài TNVN"

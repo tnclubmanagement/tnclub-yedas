@@ -60,6 +60,12 @@
       "minItems": 1,
       "description": "Tên gọi khác của loại hình/chủ đề bài, hiển thị ở khối Thông tin nhanh."
     },
+    "person_photo": {
+      "type": "string",
+      "pattern": "^(/|https?://)",
+      "description": "Ảnh chân dung nhân vật hiện đầu namecard; path nội bộ hoặc URL https."
+    },
+    "person_photo_alt": { "type": "string", "description": "Alt cho ảnh chân dung; mặc định title bài." },
     "person_born": { "type": "string", "description": "Ngày/nơi sinh của nhân vật (namecard Thông tin nhanh)." },
     "person_died": { "type": "string", "description": "Ngày/nơi mất của nhân vật." },
     "person_occupation": { "type": "string", "description": "Nghề nghiệp/chức danh của nhân vật." },

@@ -107,6 +107,16 @@ layout: base
         <aside class="post-side-facts" aria-label="{{ s.facts.title }}">
           <details class="post-facts-toggle"{% if page.person_born or page.person_died or page.person_occupation or page.person_famous_for %} open{% endif %}>
           <summary class="post-facts-title" aria-label="{{ s.facts.title }}" title="{{ s.facts.title }}"><span class="post-facts-label">{{ s.facts.title }}</span><svg class="lucide lucide-play post-facts-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></summary>
+          {% if page.person_photo %}
+          {% if page.person_photo contains '://' %}
+          {% assign person_photo_src = page.person_photo %}
+          {% else %}
+          {% assign person_photo_src = page.person_photo | relative_url %}
+          {% endif %}
+          <div class="post-facts-photo">
+            <img src="{{ person_photo_src }}" alt="{{ page.person_photo_alt | default: page.title }}" loading="lazy">
+          </div>
+          {% endif %}
           <dl class="post-facts-list">
             {% if page.other_names %}
             <div class="post-facts-row">

@@ -7,6 +7,8 @@ banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Be%20Lake%
 cover-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Be%20National%20Park%20banner%20Ba%20Be%20Lake.jpg?width=1200"
 category: "Văn hóa"
 subcategory: "Nhạc sỹ"
+person_photo: "/posts/2026/12/26/ns-02-pho-duc-phuong/pho-duc-phuong.webp"
+person_photo_alt: "Chân dung nhạc sỹ Phó Đức Phương"
 person_born: "23/7/1944 · thôn Đa Ngưu, xã Tân Tiến, Văn Giang, Hưng Yên"
 person_died: "19/9/2020 · Hà Nội, 76 tuổi"
 person_occupation: "Nhạc sỹ · Tổng thư ký Trung tâm Bảo vệ quyền tác giả âm nhạc Việt Nam (VCPMC)"
@@ -20,7 +22,7 @@ series_url: "/posts/2026/12/26/nhac-sy/"
 
 Trong nhạc Phó Đức Phương, người nghe luôn thấy bóng dáng một miền quê, một ngôi làng, một cánh đồng, một dòng sông hay đỉnh núi nào đó. Ông là một trong số không nhiều người tạo nên dòng chảy **âm nhạc dân gian đương đại** tại Việt Nam: triết lý sâu sắc nhưng giai điệu dung dị, gần gũi, dễ đi vào lòng người.
 
-*Ảnh banner và ảnh bìa: hồ Ba Bể — gợi nhớ "Hồ trên núi". Ảnh: Ekrem Canli (bản cắt cho banner bởi Mx. Granger), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ba_Be_Lake_2014.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).*
+*Ảnh banner và ảnh bìa: hồ Ba Bể — gợi nhớ "Hồ trên núi". Ảnh: Ekrem Canli (bản cắt cho banner bởi Mx. Granger), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ba_Be_Lake_2014.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Ảnh chân dung ở khung Thông tin nhanh: [Wikipedia tiếng Việt](https://vi.wikipedia.org/wiki/Ph%C3%B3_%C4%90%E1%BB%A9c_Ph%C6%B0%C6%A1ng).*
 
 ## Con đường vào nhạc vòng qua khoa Toán
 

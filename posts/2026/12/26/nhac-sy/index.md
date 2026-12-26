@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Nhạc sỹ"
-subtitle: "Những người đã viết nên tiếng hát của một thời — mở đầu với Thuận Yến và Phó Đức Phương"
+subtitle: "Những người đã viết nên tiếng hát của một thời — Thuận Yến, Phó Đức Phương, Phan Huỳnh Điểu…"
 banner-img: "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Tinh%20lute%20from%20Vietnam.jpg?width=1200"
 ---
 
@@ -19,6 +19,10 @@ Mục này kể về họ — những nhạc sỹ Việt Nam đã để lại nh
   <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-02-pho-duc-phuong/' | relative_url }}">
     <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Be%20Lake%202014.jpg?width=960" alt="Hồ Ba Bể mờ sương" loading="lazy">
     <div class="menu-series-card-body"><span class="menu-series-num">Bài 02</span><h3 class="menu-series-title"><span>Phó Đức Phương</span>: người vẽ quê bằng nhạc</h3><p class="menu-series-desc">Từ khoa Toán đến nông trường Cửu Long rồi Nhạc viện — chất dân gian đương đại qua "Hồ trên núi", "Trên đỉnh Phù Vân".</p></div>
+  </a>
+  <a class="menu-series-card" href="{{ '/posts/2026/12/26/ns-03-phan-huynh-dieu/' | relative_url }}">
+    <img src="{{ '/posts/2026/12/26/ns-03-phan-huynh-dieu/phan-huynh-dieu.jpg' | relative_url }}" alt="Nhạc sỹ Phan Huỳnh Điểu" loading="lazy">
+    <div class="menu-series-card-body"><span class="menu-series-num">Bài 03</span><h3 class="menu-series-title"><span>Phan Huỳnh Điểu</span>: bậc thầy phổ thơ</h3><p class="menu-series-desc">"Con chim vàng" của nhạc Việt — 11 năm ôm "Bóng cây Kơ-nia", phổ "Cuộc đời vẫn đẹp sao" trên giường bệnh.</p></div>
   </a>
 </div>
 
